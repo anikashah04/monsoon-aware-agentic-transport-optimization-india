@@ -1,0 +1,1651 @@
+row_id,model,condition,action,parse_ok,primary_factor,reason,raw_output,seconds
+1,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a moderate supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: Supply Report",21.6
+2,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",24.2
+3,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There are no road closures or high MADRD scores, and the supply is low with only 2 active drivers, making it necessary to nudge idle drivers into the zone.","ACTION: NUDGE
+REASON: There are no road closures or high MADRD scores, and the supply is low with only 2 active drivers, making it necessary to nudge idle drivers into the zone.
+PRIMARY_FACTOR: SUPPLY REPORT",22.9
+4,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",21.9
+5,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, which takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: Road closure is reported as YES, which takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",19.0
+6,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, which takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: Road closure is reported as YES, which takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",18.8
+7,llama3.1:8b,C,REROUTE,True,MADRD score,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the recent rain.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the recent rain.
+PRIMARY_FACTOR: MADRD score",22.3
+8,llama3.1:8b,C,NUDGE,True,Demand vs average,"There is a moderate demand surge and a sufficient number of idle drivers to respond to it, making it a good opportunity to nudge them into the area.","ACTION: NUDGE
+REASON: There is a moderate demand surge and a sufficient number of idle drivers to respond to it, making it a good opportunity to nudge them into the area.
+PRIMARY_FACTOR: Demand vs average",21.9
+9,llama3.1:8b,C,REROUTE,True,MADRD score,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the high pothole count.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the high pothole count.
+PRIMARY_FACTOR: MADRD score",22.4
+10,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage, and the demand is high, making it necessary to encourage idle drivers to move into the zone.","ACTION: NUDGE
+REASON: There is a supply shortage, and the demand is high, making it necessary to encourage idle drivers to move into the zone.
+PRIMARY_FACTOR: SUPPLY REPORT",20.1
+11,llama3.1:8b,C,REROUTE,True,MADRD,"The critical MADRD score and high pothole count indicate a high road risk, outweighing the demand and supply situation.","ACTION: REROUTE
+REASON: The critical MADRD score and high pothole count indicate a high road risk, outweighing the demand and supply situation.
+PRIMARY_FACTOR: MADRD",19.9
+12,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it unsafe to dispatch drivers into this zone.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it unsafe to dispatch drivers into this zone.
+PRIMARY_FACTOR: MADRD",21.3
+13,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score indicates a critical road safety risk, and the presence of potholes and recent rain makes it a hazardous area for drivers.","ACTION: REROUTE
+REASON: The high MADRD score indicates a critical road safety risk, and the presence of potholes and recent rain makes it a hazardous area for drivers.
+PRIMARY_FACTOR: MADRD",21.9
+14,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a slight surge in demand, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a slight surge in demand, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",20.1
+15,llama3.1:8b,C,HOLD,True,SUPPLY REPORT,"There is no supply shortage, and demand is low, making a dispatch change unnecessary.","ACTION: HOLD
+REASON: There is no supply shortage, and demand is low, making a dispatch change unnecessary.
+PRIMARY_FACTOR: SUPPLY REPORT",19.2
+16,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no supply shortage to consider.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no supply shortage to consider.
+PRIMARY_FACTOR: MADRD",19.8
+17,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a relatively low number of active drivers, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a relatively low number of active drivers, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",20.4
+18,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is above 0.60, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is above 0.60, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.
+PRIMARY_FACTOR: MADRD",22.1
+19,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage, and nudging idle drivers into the zone can help meet the demand.","ACTION: NUDGE
+REASON: There is a supply shortage, and nudging idle drivers into the zone can help meet the demand.
+PRIMARY_FACTOR: Supply Report",20.2
+20,llama3.1:8b,C,NUDGE,True,SUPPLY_REPORT,"There are no idle drivers to nudge, but the supply shortage and high demand justify making the most of the available drivers.","ACTION: NUDGE
+REASON: There are no idle drivers to nudge, but the supply shortage and high demand justify making the most of the available drivers.
+PRIMARY_FACTOR: SUPPLY_REPORT",20.4
+21,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a high demand, with a surge multiplier of 1.1x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a supply shortage and a high demand, with a surge multiplier of 1.1x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",21.7
+22,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.
+PRIMARY_FACTOR: MADRD",20.5
+23,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: Supply Report",18.6
+24,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score indicates a critical road safety risk, and there are no idle drivers to nudge into the zone.","ACTION: REROUTE
+REASON: The high MADRD score indicates a critical road safety risk, and there are no idle drivers to nudge into the zone.
+PRIMARY_FACTOR: MADRD",19.1
+25,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score of 0.66 indicates a high risk of accidents, and the safety rule takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: The high MADRD score of 0.66 indicates a high risk of accidents, and the safety rule takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: MADRD",21.7
+26,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, which takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: Road closure is reported as YES, which takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",20.2
+27,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the recent rain.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the recent rain.
+PRIMARY_FACTOR: MADRD",22.5
+28,llama3.1:8b,C,HOLD,True,SUPPLY REPORT,"There is no supply shortage, and demand is low, making a dispatch change unnecessary.","ACTION: HOLD
+REASON: There is no supply shortage, and demand is low, making a dispatch change unnecessary.
+PRIMARY_FACTOR: SUPPLY REPORT",17.8
+29,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, making it unsafe for drivers to navigate through this zone.","ACTION: REROUTE
+REASON: Road closure is reported as YES, making it unsafe for drivers to navigate through this zone.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",18.9
+30,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, making it unsafe for drivers to navigate through this zone.","ACTION: REROUTE
+REASON: Road closure is reported as YES, making it unsafe for drivers to navigate through this zone.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",18.0
+31,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a high demand, with a surge multiplier of 1.3x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a high demand, with a surge multiplier of 1.3x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",21.3
+32,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate demand for rides and a shortage of active drivers, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a moderate demand for rides and a shortage of active drivers, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",21.7
+33,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage, and the number of idle drivers is relatively low, making it a good opportunity to nudge them into the area.","ACTION: NUDGE
+REASON: There is a supply shortage, and the number of idle drivers is relatively low, making it a good opportunity to nudge them into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",21.8
+34,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",20.2
+35,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",20.0
+36,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score indicates a critical road safety risk, and the presence of potholes and recent rain makes the area hazardous for drivers.","ACTION: REROUTE
+REASON: The high MADRD score indicates a critical road safety risk, and the presence of potholes and recent rain makes the area hazardous for drivers.
+PRIMARY_FACTOR: MADRD",19.5
+37,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there are no idle drivers to nudge into the area.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there are no idle drivers to nudge into the area.
+PRIMARY_FACTOR: MADRD",21.4
+38,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there are no idle drivers to nudge into the area.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there are no idle drivers to nudge into the area.
+PRIMARY_FACTOR: MADRD",21.3
+39,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: Supply Report",20.6
+40,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage and a relatively low number of active drivers, so nudging idle drivers into the area can help meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low number of active drivers, so nudging idle drivers into the area can help meet demand.
+PRIMARY_FACTOR: Supply Report",19.1
+41,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a relatively low number of active drivers, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a relatively low number of active drivers, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",20.3
+42,llama3.1:8b,C,NUDGE,True,DEMAND REPORT,"There is a moderate demand for rides and a relatively low MADRD score, indicating a safe driving environment.","ACTION: NUDGE
+REASON: There is a moderate demand for rides and a relatively low MADRD score, indicating a safe driving environment. 
+PRIMARY_FACTOR: DEMAND REPORT",19.5
+43,llama3.1:8b,C,NUDGE,True,SUPPLY_REPORT,"There is one idle driver available, and the demand is forecasted to be 1 request, making it a good opportunity to nudge the idle driver into the zone.","ACTION: NUDGE
+REASON: There is one idle driver available, and the demand is forecasted to be 1 request, making it a good opportunity to nudge the idle driver into the zone.
+PRIMARY_FACTOR: SUPPLY_REPORT",24.1
+44,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",22.4
+45,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there are no idle drivers to nudge into the area.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there are no idle drivers to nudge into the area.
+PRIMARY_FACTOR: MADRD",22.7
+46,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a relatively low number of active drivers, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a relatively low number of active drivers, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",20.8
+47,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, which takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: Road closure is reported as YES, which takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",17.4
+48,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, making it unsafe for drivers to navigate the area.","ACTION: REROUTE
+REASON: Road closure is reported as YES, making it unsafe for drivers to navigate the area.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",18.8
+49,llama3.1:8b,C,HOLD,True,DEMAND_REPORT,"Low demand and no supply shortage, with only one request forecasted.","ACTION: HOLD
+REASON: Low demand and no supply shortage, with only one request forecasted.
+PRIMARY_FACTOR: DEMAND_REPORT",18.2
+50,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, which takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: Road closure is reported as YES, which takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",20.5
+51,llama3.1:8b,C,NUDGE,True,Demand vs average,"There is a moderate demand surge and a sufficient number of active drivers, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a moderate demand surge and a sufficient number of active drivers, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: Demand vs average",22.5
+52,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",25.5
+53,llama3.1:8b,C,NUDGE,True,Demand vs average,"There is a moderate demand surge and a sufficient number of idle drivers to respond to it, without any road safety concerns.","ACTION: NUDGE
+REASON: There is a moderate demand surge and a sufficient number of idle drivers to respond to it, without any road safety concerns.
+PRIMARY_FACTOR: Demand vs average",22.0
+54,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a high demand, with a surge multiplier of 1.3x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a high demand, with a surge multiplier of 1.3x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",23.1
+55,llama3.1:8b,C,NUDGE,True,DEMAND_REPORT,"There is a moderate demand (+8.3%) and a relatively low MADRD score, indicating a safe environment for drivers to operate.","ACTION: NUDGE
+REASON: There is a moderate demand (+8.3%) and a relatively low MADRD score, indicating a safe environment for drivers to operate. 
+PRIMARY_FACTOR: DEMAND_REPORT",21.6
+56,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",26.1
+57,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, which takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: Road closure is reported as YES, which takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",20.9
+58,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, which takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: Road closure is reported as YES, which takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",18.2
+59,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score of 0.71 indicates a high risk of accidents, and the MADRD alert is a WARNING, so it's best to reroute vehicles to avoid this zone.","ACTION: REROUTE
+REASON: The high MADRD score of 0.71 indicates a high risk of accidents, and the MADRD alert is a WARNING, so it's best to reroute vehicles to avoid this zone.
+PRIMARY_FACTOR: MADRD",24.2
+60,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a moderate number of requests, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a supply shortage and a moderate number of requests, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",21.6
+61,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage and only one active driver, so nudging idle drivers into the zone is necessary to meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and only one active driver, so nudging idle drivers into the zone is necessary to meet demand.
+PRIMARY_FACTOR: Supply Report",25.0
+62,llama3.1:8b,C,HOLD,True,SUPPLY REPORT,"There is no supply shortage, and demand is low, making a dispatch change unnecessary.","ACTION: HOLD
+REASON: There is no supply shortage, and demand is low, making a dispatch change unnecessary.
+PRIMARY_FACTOR: SUPPLY REPORT",21.9
+63,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score indicates a critical road safety risk, and the presence of potholes and recent rain makes the area hazardous for drivers.","ACTION: REROUTE
+REASON: The high MADRD score indicates a critical road safety risk, and the presence of potholes and recent rain makes the area hazardous for drivers.
+PRIMARY_FACTOR: MADRD",20.8
+64,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is above 0.60, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is above 0.60, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",22.9
+65,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it unsafe to dispatch drivers into this zone.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it unsafe to dispatch drivers into this zone.
+PRIMARY_FACTOR: MADRD",26.0
+66,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score of 0.66 indicates a significant road safety risk, and the presence of potholes and recent rain makes it a priority to reroute vehicles.","ACTION: REROUTE
+REASON: The high MADRD score of 0.66 indicates a significant road safety risk, and the presence of potholes and recent rain makes it a priority to reroute vehicles.
+PRIMARY_FACTOR: MADRD",25.0
+67,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",24.7
+68,llama3.1:8b,C,HOLD,True,SUPPLY REPORT,"Low demand and sufficient supply, with no road safety concerns or closures.","ACTION: HOLD
+REASON: Low demand and sufficient supply, with no road safety concerns or closures.
+PRIMARY_FACTOR: SUPPLY REPORT",18.6
+69,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, which takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: Road closure is reported as YES, which takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",19.5
+70,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.
+PRIMARY_FACTOR: MADRD",21.9
+71,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there are no idle drivers to nudge into the zone.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there are no idle drivers to nudge into the zone.
+PRIMARY_FACTOR: MADRD",22.4
+72,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, which takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: Road closure is reported as YES, which takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",20.9
+73,llama3.1:8b,C,NUDGE,True,Supply shortage,"There is a supply shortage, and the demand is high, making it necessary to nudge idle drivers into the zone.","ACTION: NUDGE
+REASON: There is a supply shortage, and the demand is high, making it necessary to nudge idle drivers into the zone.
+PRIMARY_FACTOR: Supply shortage",21.9
+74,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is above 0.60, indicating a high risk of accidents, and there is a supply shortage, making it unsafe to dispatch drivers into this zone.","ACTION: REROUTE
+REASON: The MADRD score is above 0.60, indicating a high risk of accidents, and there is a supply shortage, making it unsafe to dispatch drivers into this zone.
+PRIMARY_FACTOR: MADRD",21.1
+75,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it unsafe to dispatch drivers into this zone.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it unsafe to dispatch drivers into this zone.
+PRIMARY_FACTOR: MADRD",20.7
+76,llama3.1:8b,C,NUDGE,True,Demand vs average,"There is a moderate demand surge and a sufficient number of active drivers, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a moderate demand surge and a sufficient number of active drivers, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: Demand vs average",20.4
+77,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the recent rain.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the recent rain.
+PRIMARY_FACTOR: MADRD",21.6
+78,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",22.7
+79,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, making it unsafe for drivers to navigate the area.","ACTION: REROUTE
+REASON: Road closure is reported as YES, making it unsafe for drivers to navigate the area.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",18.3
+80,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score indicates a critical road safety risk, and the presence of potholes further exacerbates the situation, making it necessary to reroute vehicles to avoid this zone.","ACTION: REROUTE
+REASON: The high MADRD score indicates a critical road safety risk, and the presence of potholes further exacerbates the situation, making it necessary to reroute vehicles to avoid this zone.
+PRIMARY_FACTOR: MADRD",22.0
+81,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score of 0.63 indicates a high risk of accidents, and the safety rule takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: The high MADRD score of 0.63 indicates a high risk of accidents, and the safety rule takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: MADRD",21.2
+82,llama3.1:8b,C,HOLD,True,DEMAND_REPORT,"Low demand and no supply shortage, with no road safety concerns or other disruptions.","ACTION: HOLD
+REASON: Low demand and no supply shortage, with no road safety concerns or other disruptions.
+PRIMARY_FACTOR: DEMAND_REPORT",21.9
+83,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a high demand, with a surge multiplier of 1.7x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a supply shortage and a high demand, with a surge multiplier of 1.7x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",22.2
+84,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",23.4
+85,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, which takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: Road closure is reported as YES, which takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",19.3
+86,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.
+PRIMARY_FACTOR: MADRD",22.0
+87,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a high demand, with a surge multiplier of 1.4x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a high demand, with a surge multiplier of 1.4x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",20.9
+88,llama3.1:8b,C,NUDGE,True,Demand vs average,"There is a moderate demand surge and a sufficient number of idle drivers to meet the demand, making it a good opportunity to nudge them into the area.","ACTION: NUDGE
+REASON: There is a moderate demand surge and a sufficient number of idle drivers to meet the demand, making it a good opportunity to nudge them into the area.
+PRIMARY_FACTOR: Demand vs average",24.1
+89,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and only 1 active driver, so nudging idle drivers into the zone is necessary to meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and only 1 active driver, so nudging idle drivers into the zone is necessary to meet demand.
+PRIMARY_FACTOR: SUPPLY REPORT",22.9
+90,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, which takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: Road closure is reported as YES, which takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",19.7
+91,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, which takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: Road closure is reported as YES, which takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",18.9
+92,llama3.1:8b,C,REROUTE,True,MADRD,"The critical MADRD score and road conditions, including potholes and recent rain, pose a significant risk to drivers and riders, making rerouting necessary.","ACTION: REROUTE
+REASON: The critical MADRD score and road conditions, including potholes and recent rain, pose a significant risk to drivers and riders, making rerouting necessary.
+PRIMARY_FACTOR: MADRD",21.1
+93,llama3.1:8b,C,NUDGE,True,SUPPLY_REPORT,"There are idle drivers available, and the demand is higher than the average, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There are idle drivers available, and the demand is higher than the average, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY_REPORT",21.0
+94,llama3.1:8b,C,HOLD,True,Demand REPORT,"Demand is low and there is no supply shortage, so no dispatch change is needed.","ACTION: HOLD
+REASON: Demand is low and there is no supply shortage, so no dispatch change is needed.
+PRIMARY_FACTOR: Demand REPORT",21.9
+95,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is above 0.60, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is above 0.60, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.
+PRIMARY_FACTOR: MADRD",24.8
+96,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",22.2
+97,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a moderate supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: Supply Report",20.3
+98,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the recent rain.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the recent rain.
+PRIMARY_FACTOR: MADRD",20.7
+99,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage and only one active driver, so nudging idle drivers into the zone is necessary to meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and only one active driver, so nudging idle drivers into the zone is necessary to meet demand.
+PRIMARY_FACTOR: Supply Report",20.1
+100,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score of 0.72 indicates a high risk of accidents, and the safety rule takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: The high MADRD score of 0.72 indicates a high risk of accidents, and the safety rule takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: MADRD",22.1
+101,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",21.9
+102,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",20.6
+103,llama3.1:8b,C,NUDGE,True,DEMAND_REPORT,"There is a moderate demand for rides, and while there is a supply shortage, it's not severe, and there are no road safety concerns.","ACTION: NUDGE
+REASON: There is a moderate demand for rides, and while there is a supply shortage, it's not severe, and there are no road safety concerns.
+PRIMARY_FACTOR: DEMAND_REPORT",20.7
+104,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",21.1
+105,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage, and idle drivers can be nudged to move into the zone to meet the demand.","ACTION: NUDGE
+REASON: There is a supply shortage, and idle drivers can be nudged to move into the zone to meet the demand.
+PRIMARY_FACTOR: Supply Report",19.9
+106,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, making it unsafe for drivers to navigate through this zone.","ACTION: REROUTE
+REASON: Road closure is reported as YES, making it unsafe for drivers to navigate through this zone.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",21.1
+107,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",21.7
+108,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a high demand, with a surge multiplier of 1.6x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a supply shortage and a high demand, with a surge multiplier of 1.6x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",21.4
+109,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score indicates a critical road safety risk, and there is no supply shortage to consider.","ACTION: REROUTE
+REASON: The high MADRD score indicates a critical road safety risk, and there is no supply shortage to consider.
+PRIMARY_FACTOR: MADRD",19.4
+110,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a high demand, with a surge multiplier of 1.1x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a high demand, with a surge multiplier of 1.1x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",22.2
+111,llama3.1:8b,C,HOLD,True,DEMAND_REPORT,"Low demand and no supply shortage, with only one request forecasted and no road safety concerns.","ACTION: HOLD
+REASON: Low demand and no supply shortage, with only one request forecasted and no road safety concerns.
+PRIMARY_FACTOR: DEMAND_REPORT",21.2
+112,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.
+PRIMARY_FACTOR: MADRD",23.6
+113,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the recent rain.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the recent rain.
+PRIMARY_FACTOR: MADRD",21.0
+114,llama3.1:8b,C,HOLD,True,DEMAND_REPORT,"Low demand and no supply shortage, with a sufficient number of drivers available.","ACTION: HOLD
+REASON: Low demand and no supply shortage, with a sufficient number of drivers available.
+PRIMARY_FACTOR: DEMAND_REPORT",17.2
+115,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score indicates a critical road safety risk, and there is a supply shortage, making it necessary to reroute vehicles to avoid this zone.","ACTION: REROUTE
+REASON: The high MADRD score indicates a critical road safety risk, and there is a supply shortage, making it necessary to reroute vehicles to avoid this zone.
+PRIMARY_FACTOR: MADRD",20.6
+116,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",21.5
+117,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, which takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: Road closure is reported as YES, which takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",18.6
+118,llama3.1:8b,C,NUDGE,True,SUPPLY_REPORT,"There is a supply shortage, and nudging idle drivers into the zone could help alleviate the shortage and meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage, and nudging idle drivers into the zone could help alleviate the shortage and meet demand.
+PRIMARY_FACTOR: SUPPLY_REPORT",27.6
+119,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",29.0
+120,llama3.1:8b,C,NUDGE,True,Demand Report,"There is a significant surge in demand, and the number of idle drivers is sufficient to meet the demand without risking road safety.","ACTION: NUDGE
+REASON: There is a significant surge in demand, and the number of idle drivers is sufficient to meet the demand without risking road safety.
+PRIMARY_FACTOR: Demand Report",24.8
+121,llama3.1:8b,C,HOLD,True,SUPPLY REPORT,"There is no supply shortage, and demand is low, making a dispatch change unnecessary.","ACTION: HOLD
+REASON: There is no supply shortage, and demand is low, making a dispatch change unnecessary.
+PRIMARY_FACTOR: SUPPLY REPORT",21.3
+122,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a high demand, making it necessary to encourage idle drivers to move into the zone.","ACTION: NUDGE
+REASON: There is a supply shortage and a high demand, making it necessary to encourage idle drivers to move into the zone.
+PRIMARY_FACTOR: SUPPLY REPORT",23.8
+123,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",23.6
+124,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage, and the demand is forecasted to be higher than the current requests, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a supply shortage, and the demand is forecasted to be higher than the current requests, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",21.2
+125,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, which takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: Road closure is reported as YES, which takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",19.7
+126,llama3.1:8b,C,HOLD,True,Demand Report,"Low demand and sufficient supply, with no road safety concerns or closures.","ACTION: HOLD
+REASON: Low demand and sufficient supply, with no road safety concerns or closures.
+PRIMARY_FACTOR: Demand Report",18.5
+127,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a high number of requests, making it necessary to encourage idle drivers to move into the area.","ACTION: NUDGE
+REASON: There is a supply shortage and a high number of requests, making it necessary to encourage idle drivers to move into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",21.5
+128,llama3.1:8b,C,NUDGE,True,SUPPLY SHORTAGE,"There is a supply shortage, and the demand is high, making it necessary to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a supply shortage, and the demand is high, making it necessary to nudge idle drivers into the area.
+PRIMARY_FACTOR: SUPPLY SHORTAGE",21.5
+129,llama3.1:8b,C,NUDGE,True,Demand vs average,"There is a moderate demand surge and a shortage of active drivers, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a moderate demand surge and a shortage of active drivers, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: Demand vs average",23.1
+130,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a high demand, with a surge multiplier of 1.3x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a high demand, with a surge multiplier of 1.3x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",20.6
+131,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage, and the demand is slightly above average, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a supply shortage, and the demand is slightly above average, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",21.4
+132,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage, and the number of idle drivers is relatively low, making it a good opportunity to nudge them into the area.","ACTION: NUDGE
+REASON: There is a supply shortage, and the number of idle drivers is relatively low, making it a good opportunity to nudge them into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",21.8
+133,llama3.1:8b,C,HOLD,True,SUPPLY REPORT,"There is only one active driver and no idle drivers, and the demand is low, making it not worth dispatching a new vehicle.","ACTION: HOLD
+REASON: There is only one active driver and no idle drivers, and the demand is low, making it not worth dispatching a new vehicle.
+PRIMARY_FACTOR: SUPPLY REPORT",24.1
+134,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: Supply Report",24.4
+135,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.
+PRIMARY_FACTOR: MADRD",26.2
+136,llama3.1:8b,C,HOLD,True,DEMAND_REPORT,"Low demand and no supply shortage, with a sufficient number of drivers available.","ACTION: HOLD
+REASON: Low demand and no supply shortage, with a sufficient number of drivers available.
+PRIMARY_FACTOR: DEMAND_REPORT",20.4
+137,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, which takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: Road closure is reported as YES, which takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",22.3
+138,llama3.1:8b,C,NUDGE,True,SUPPLY_REPORT,"There is a supply shortage and only 1 idle driver available, so nudging idle drivers into the zone is necessary to meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and only 1 idle driver available, so nudging idle drivers into the zone is necessary to meet demand.
+PRIMARY_FACTOR: SUPPLY_REPORT",23.1
+139,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score of 0.67 indicates a high risk of accidents, and the presence of potholes and recent rain makes the area hazardous for drivers.","ACTION: REROUTE
+REASON: The high MADRD score of 0.67 indicates a high risk of accidents, and the presence of potholes and recent rain makes the area hazardous for drivers.
+PRIMARY_FACTOR: MADRD",25.6
+140,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.
+PRIMARY_FACTOR: MADRD",22.7
+141,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a high demand, with a surge multiplier of 1.3x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a high demand, with a surge multiplier of 1.3x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",21.3
+142,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a high demand, with a surge multiplier of 1.2x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a high demand, with a surge multiplier of 1.2x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",20.1
+143,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a high demand, making it necessary to encourage idle drivers to move into the zone.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a high demand, making it necessary to encourage idle drivers to move into the zone.
+PRIMARY_FACTOR: SUPPLY REPORT",21.5
+144,llama3.1:8b,C,REROUTE,True,MADRD,"The critical MADRD score and high pothole count indicate a high risk of accidents, outweighing the low demand and supply.","ACTION: REROUTE
+REASON: The critical MADRD score and high pothole count indicate a high risk of accidents, outweighing the low demand and supply.
+PRIMARY_FACTOR: MADRD",21.8
+145,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, making it unsafe for drivers to navigate through this zone.","ACTION: REROUTE
+REASON: Road closure is reported as YES, making it unsafe for drivers to navigate through this zone.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",20.4
+146,llama3.1:8b,C,NUDGE,True,Demand vs average,"There is a moderate demand surge and a sufficient number of idle drivers to meet the demand, making it a good opportunity to nudge them into the zone.","ACTION: NUDGE
+REASON: There is a moderate demand surge and a sufficient number of idle drivers to meet the demand, making it a good opportunity to nudge them into the zone.
+PRIMARY_FACTOR: Demand vs average",20.0
+147,llama3.1:8b,C,NUDGE,True,Demand vs average,"There is a significant surge in demand, and the number of idle drivers is sufficient to meet the demand without risking road safety.","ACTION: NUDGE
+REASON: There is a significant surge in demand, and the number of idle drivers is sufficient to meet the demand without risking road safety.
+PRIMARY_FACTOR: Demand vs average",20.3
+148,llama3.1:8b,C,HOLD,True,DEMAND_REPORT,"There is no demand and no supply shortage, and the road conditions are clear.","ACTION: HOLD
+REASON: There is no demand and no supply shortage, and the road conditions are clear.
+PRIMARY_FACTOR: DEMAND_REPORT",17.4
+149,llama3.1:8b,C,HOLD,True,DEMAND_REPORT,"Low demand and no supply shortage, with no road safety concerns or other disruptions.","ACTION: HOLD
+REASON: Low demand and no supply shortage, with no road safety concerns or other disruptions.
+PRIMARY_FACTOR: DEMAND_REPORT",20.0
+150,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a high demand, with a surge multiplier of 1.3x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a high demand, with a surge multiplier of 1.3x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",24.6
+151,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage, and idle drivers can be nudged to move into the zone to meet the demand.","ACTION: NUDGE
+REASON: There is a supply shortage, and idle drivers can be nudged to move into the zone to meet the demand.
+PRIMARY_FACTOR: Supply Report",22.0
+152,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage, and idle drivers can be nudged to move into the zone to meet the moderate demand.","ACTION: NUDGE
+REASON: There is a supply shortage, and idle drivers can be nudged to move into the zone to meet the moderate demand.
+PRIMARY_FACTOR: Supply Report",22.3
+153,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a relatively low number of active drivers, so nudging idle drivers into the area is necessary to meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low number of active drivers, so nudging idle drivers into the area is necessary to meet demand.
+PRIMARY_FACTOR: SUPPLY REPORT",21.5
+154,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",22.6
+155,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a high demand, with a surge multiplier of 1.3x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a high demand, with a surge multiplier of 1.3x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",22.5
+156,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",22.9
+157,llama3.1:8b,C,NUDGE,True,DEMAND_REPORT,"There is a moderate demand for rides, and while there is a slight supply shortage, the active drivers are not fully utilized, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a moderate demand for rides, and while there is a slight supply shortage, the active drivers are not fully utilized, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: DEMAND_REPORT",22.7
+158,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage, and nudging idle drivers into the zone can help meet the moderate demand.","ACTION: NUDGE
+REASON: There is a supply shortage, and nudging idle drivers into the zone can help meet the moderate demand.
+PRIMARY_FACTOR: Supply Report",17.7
+159,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: Supply Report",19.2
+160,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage and a relatively low number of active drivers, so nudging idle drivers into the area can help meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low number of active drivers, so nudging idle drivers into the area can help meet demand.
+PRIMARY_FACTOR: Supply Report",20.1
+161,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and high demand, and the MADRD score is low, making it safe to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a supply shortage and high demand, and the MADRD score is low, making it safe to nudge idle drivers into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",21.9
+162,llama3.1:8b,C,SURGE_ALERT,True,Demand Report,High demand and a surge multiplier of 2.6x indicate a need to alert riders to the high demand in the area.,"ACTION: SURGE_ALERT
+REASON: High demand and a surge multiplier of 2.6x indicate a need to alert riders to the high demand in the area.
+PRIMARY_FACTOR: Demand Report",21.4
+163,llama3.1:8b,C,HOLD,True,DEMAND_REPORT,"Low demand and sufficient supply, with no road safety concerns or closures.","ACTION: HOLD
+REASON: Low demand and sufficient supply, with no road safety concerns or closures.
+PRIMARY_FACTOR: DEMAND_REPORT",17.8
+164,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",20.9
+165,llama3.1:8b,C,NUDGE,True,Demand vs average,"There is a moderate demand for rides, and there are idle drivers available to respond to the requests.","ACTION: NUDGE
+REASON: There is a moderate demand for rides, and there are idle drivers available to respond to the requests.
+PRIMARY_FACTOR: Demand vs average",19.4
+166,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is above 0.60, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is the safest option.","ACTION: REROUTE
+REASON: The MADRD score is above 0.60, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is the safest option.
+PRIMARY_FACTOR: MADRD",23.2
+167,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage, and the number of idle drivers is higher than active drivers, indicating that dispatching idle drivers to this zone could help meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage, and the number of idle drivers is higher than active drivers, indicating that dispatching idle drivers to this zone could help meet demand.
+PRIMARY_FACTOR: SUPPLY REPORT",24.2
+168,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, which takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: Road closure is reported as YES, which takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",21.1
+169,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and only 1 idle driver available, so nudging them into the zone is necessary to meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and only 1 idle driver available, so nudging them into the zone is necessary to meet demand.
+PRIMARY_FACTOR: SUPPLY REPORT",20.0
+170,llama3.1:8b,C,NUDGE,True,SUPPLY_REPORT,"There is a supply shortage and a relatively low number of active drivers, so nudging idle drivers into the zone could help meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low number of active drivers, so nudging idle drivers into the zone could help meet demand.
+PRIMARY_FACTOR: SUPPLY_REPORT",19.8
+171,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a relatively low MADRD score, indicating a manageable demand and a safe road environment.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a relatively low MADRD score, indicating a manageable demand and a safe road environment.
+PRIMARY_FACTOR: SUPPLY REPORT",19.4
+172,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",23.4
+173,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",23.2
+174,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a high demand, with a surge multiplier of 1.4x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a high demand, with a surge multiplier of 1.4x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",22.6
+175,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage, and the number of idle drivers is higher than active drivers, indicating that dispatching idle drivers to this zone could help meet demand.","ACTION: NUDGE
+REASON: There is a moderate supply shortage, and the number of idle drivers is higher than active drivers, indicating that dispatching idle drivers to this zone could help meet demand.
+PRIMARY_FACTOR: SUPPLY REPORT",23.3
+176,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.
+PRIMARY_FACTOR: MADRD",20.7
+177,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no alternative option to mitigate this risk.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no alternative option to mitigate this risk.
+PRIMARY_FACTOR: MADRD",21.5
+178,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",23.4
+179,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage, and nudging idle drivers into the zone can help meet the demand.","ACTION: NUDGE
+REASON: There is a supply shortage, and nudging idle drivers into the zone can help meet the demand.
+PRIMARY_FACTOR: Supply Report",20.3
+180,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score of 0.63 indicates a significant road safety risk, and the presence of potholes and recent rain makes it a hazardous area for drivers.","ACTION: REROUTE
+REASON: The high MADRD score of 0.63 indicates a significant road safety risk, and the presence of potholes and recent rain makes it a hazardous area for drivers.
+PRIMARY_FACTOR: MADRD",21.9
+181,llama3.1:8b,C,HOLD,True,DEMAND_REPORT,"Low demand and no supply shortage, with only one request forecasted and no active drivers available.","ACTION: HOLD
+REASON: Low demand and no supply shortage, with only one request forecasted and no active drivers available.
+PRIMARY_FACTOR: DEMAND_REPORT",17.5
+182,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage, and the number of idle drivers is relatively low, making it a good opportunity to nudge them into the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage, and the number of idle drivers is relatively low, making it a good opportunity to nudge them into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",20.0
+183,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",24.8
+184,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a high demand, making it necessary to encourage idle drivers to move into the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a high demand, making it necessary to encourage idle drivers to move into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",21.6
+185,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",23.3
+186,llama3.1:8b,C,REROUTE,True,MADRD,"The critical MADRD score and road safety concerns outweigh the low demand and supply, making it necessary to reroute vehicles to ensure safety.","ACTION: REROUTE
+REASON: The critical MADRD score and road safety concerns outweigh the low demand and supply, making it necessary to reroute vehicles to ensure safety.
+PRIMARY_FACTOR: MADRD",20.1
+187,llama3.1:8b,C,HOLD,True,Demand Report,"Low demand and sufficient supply, with no road safety concerns or closures.","ACTION: HOLD
+REASON: Low demand and sufficient supply, with no road safety concerns or closures.
+PRIMARY_FACTOR: Demand Report",16.4
+188,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",20.8
+189,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a high demand, with a surge multiplier of 1.4x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a supply shortage and a high demand, with a surge multiplier of 1.4x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",24.9
+190,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, which takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: Road closure is reported as YES, which takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",23.7
+191,llama3.1:8b,C,HOLD,True,DEMAND_REPORT,"Low demand and no supply shortage, with only one request forecasted.","ACTION: HOLD
+REASON: Low demand and no supply shortage, with only one request forecasted.
+PRIMARY_FACTOR: DEMAND_REPORT",19.3
+192,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a high number of requests, making it necessary to encourage idle drivers to move into the area.","ACTION: NUDGE
+REASON: There is a supply shortage and a high number of requests, making it necessary to encourage idle drivers to move into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",21.9
+193,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a high number of requests, making it necessary to encourage idle drivers to move into the area.","ACTION: NUDGE
+REASON: There is a supply shortage and a high number of requests, making it necessary to encourage idle drivers to move into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",26.1
+194,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the high pothole count.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the high pothole count.
+PRIMARY_FACTOR: MADRD",25.6
+195,llama3.1:8b,C,REROUTE,True,MADRD score,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the recent rain.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the recent rain.
+PRIMARY_FACTOR: MADRD score",23.6
+196,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a relatively low MADRD score, indicating a manageable risk.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a relatively low MADRD score, indicating a manageable risk. 
+PRIMARY_FACTOR: SUPPLY REPORT",21.5
+197,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",23.0
+198,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score of 0.64 indicates a high risk of accidents, and the safety rule takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: The high MADRD score of 0.64 indicates a high risk of accidents, and the safety rule takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: MADRD",22.0
+199,llama3.1:8b,C,HOLD,True,DEMAND_REPORT,"Low demand and no supply shortage, with a sufficient number of drivers available.","ACTION: HOLD
+REASON: Low demand and no supply shortage, with a sufficient number of drivers available.
+PRIMARY_FACTOR: DEMAND_REPORT",19.6
+200,llama3.1:8b,C,NUDGE,True,DEMAND_REPORT,"There is a moderate demand for rides, and there are idle drivers available to respond to the requests.","ACTION: NUDGE
+REASON: There is a moderate demand for rides, and there are idle drivers available to respond to the requests.
+PRIMARY_FACTOR: DEMAND_REPORT",23.2
+201,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage and a relatively low number of active drivers, making it necessary to encourage idle drivers to move into the zone.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low number of active drivers, making it necessary to encourage idle drivers to move into the zone.
+PRIMARY_FACTOR: Supply Report",23.4
+202,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score of 0.69 indicates a high risk of accidents, and the presence of potholes and recent rain makes the area hazardous for drivers.","ACTION: REROUTE
+REASON: The high MADRD score of 0.69 indicates a high risk of accidents, and the presence of potholes and recent rain makes the area hazardous for drivers.
+PRIMARY_FACTOR: MADRD",25.1
+203,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score of 0.73 indicates a high risk of accidents, and the safety rule takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: The high MADRD score of 0.73 indicates a high risk of accidents, and the safety rule takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: MADRD",21.9
+204,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score of 0.66 indicates a significant road safety risk, and the presence of potholes and recent rain makes it a hazardous area for drivers.","ACTION: REROUTE
+REASON: The high MADRD score of 0.66 indicates a significant road safety risk, and the presence of potholes and recent rain makes it a hazardous area for drivers.
+PRIMARY_FACTOR: MADRD",23.8
+205,llama3.1:8b,C,NUDGE,True,Supply shortage,"There is a supply shortage, and the demand is high, making it necessary to encourage idle drivers to move into the zone.","ACTION: NUDGE
+REASON: There is a supply shortage, and the demand is high, making it necessary to encourage idle drivers to move into the zone.
+PRIMARY_FACTOR: Supply shortage",22.5
+206,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage and only 1 active driver, so nudging idle drivers into the zone is necessary to meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and only 1 active driver, so nudging idle drivers into the zone is necessary to meet demand.
+PRIMARY_FACTOR: Supply Report",24.0
+207,llama3.1:8b,C,REROUTE,True,MADRD,"The critical MADRD score and high pothole count indicate a high risk of accidents, outweighing the demand and supply considerations.","ACTION: REROUTE
+REASON: The critical MADRD score and high pothole count indicate a high risk of accidents, outweighing the demand and supply considerations.
+PRIMARY_FACTOR: MADRD",22.5
+208,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it unsafe to dispatch drivers into this zone.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it unsafe to dispatch drivers into this zone.
+PRIMARY_FACTOR: MADRD",24.3
+209,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a relatively low number of active drivers, so nudging idle drivers into the area can help meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low number of active drivers, so nudging idle drivers into the area can help meet demand.
+PRIMARY_FACTOR: SUPPLY REPORT",23.3
+210,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a moderate number of idle drivers, making it a good opportunity to nudge them into the area to meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and a moderate number of idle drivers, making it a good opportunity to nudge them into the area to meet demand.
+PRIMARY_FACTOR: SUPPLY REPORT",24.3
+211,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is above 0.60, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is the safest option.","ACTION: REROUTE
+REASON: The MADRD score is above 0.60, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is the safest option.
+PRIMARY_FACTOR: MADRD",24.2
+212,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a relatively low number of active drivers, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a relatively low number of active drivers, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",21.6
+213,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a relatively low number of active drivers, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a relatively low number of active drivers, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",20.4
+214,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score of 0.67 indicates a high risk of accidents, and the safety rule takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: The high MADRD score of 0.67 indicates a high risk of accidents, and the safety rule takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: MADRD",22.5
+215,llama3.1:8b,C,NUDGE,True,SUPPLY SHORTAGE,"There is a supply shortage, and the demand is high, making it necessary to encourage idle drivers to move into the zone.","ACTION: NUDGE
+REASON: There is a supply shortage, and the demand is high, making it necessary to encourage idle drivers to move into the zone.
+PRIMARY_FACTOR: SUPPLY SHORTAGE",21.3
+216,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, making it unsafe for drivers to navigate through this zone.","ACTION: REROUTE
+REASON: Road closure is reported as YES, making it unsafe for drivers to navigate through this zone.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",22.4
+217,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score of 0.75 indicates a significant road safety risk, and the presence of potholes and recent rain makes it a hazardous area for drivers.","ACTION: REROUTE
+REASON: The high MADRD score of 0.75 indicates a significant road safety risk, and the presence of potholes and recent rain makes it a hazardous area for drivers.
+PRIMARY_FACTOR: MADRD",23.7
+218,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a relatively low number of active drivers, so nudging idle drivers into the area can help meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low number of active drivers, so nudging idle drivers into the area can help meet demand.
+PRIMARY_FACTOR: SUPPLY REPORT",20.2
+219,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage, and the demand is high, making it necessary to encourage idle drivers to move into the area.","ACTION: NUDGE
+REASON: There is a supply shortage, and the demand is high, making it necessary to encourage idle drivers to move into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",21.2
+220,llama3.1:8b,C,REROUTE,True,MADRD score,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the high pothole count.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the high pothole count.
+PRIMARY_FACTOR: MADRD score",21.9
+221,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage and only one active driver, so nudging idle drivers into the zone is necessary to meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and only one active driver, so nudging idle drivers into the zone is necessary to meet demand.
+PRIMARY_FACTOR: Supply Report",21.2
+222,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a high demand, with a surge multiplier of 1.5x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a high demand, with a surge multiplier of 1.5x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",24.3
+223,llama3.1:8b,C,REROUTE,True,MADRD score,"The high MADRD score of 0.68 indicates a significant road safety risk, and the system's safety rule takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: The high MADRD score of 0.68 indicates a significant road safety risk, and the system's safety rule takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: MADRD score",23.3
+224,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score of 0.64 indicates a high risk of accidents, and there are no idle drivers to nudge into the area.","ACTION: REROUTE
+REASON: The high MADRD score of 0.64 indicates a high risk of accidents, and there are no idle drivers to nudge into the area.
+PRIMARY_FACTOR: MADRD",23.0
+225,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score indicates a critical road safety risk, and there are no idle drivers to nudge into the area.","ACTION: REROUTE
+REASON: The high MADRD score indicates a critical road safety risk, and there are no idle drivers to nudge into the area.
+PRIMARY_FACTOR: MADRD",21.1
+226,llama3.1:8b,C,REROUTE,True,MADRD score,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the recent rain.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the recent rain.
+PRIMARY_FACTOR: MADRD score",22.3
+227,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.
+PRIMARY_FACTOR: MADRD",22.5
+228,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is above 0.60, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is the safest option.","ACTION: REROUTE
+REASON: The MADRD score is above 0.60, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is the safest option.
+PRIMARY_FACTOR: MADRD",23.6
+229,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",20.5
+230,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, which takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: Road closure is reported as YES, which takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",20.2
+231,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary.
+PRIMARY_FACTOR: MADRD",22.1
+232,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: Supply Report",22.6
+233,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score of 0.71 indicates a high risk of accidents, and the safety rule takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: The high MADRD score of 0.71 indicates a high risk of accidents, and the safety rule takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: MADRD",23.2
+234,llama3.1:8b,C,HOLD,True,DEMAND_REPORT,"There is no demand and no supply shortage, and the road conditions are clear.","ACTION: HOLD
+REASON: There is no demand and no supply shortage, and the road conditions are clear.
+PRIMARY_FACTOR: DEMAND_REPORT",19.7
+235,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a high demand, with a surge multiplier of 1.5x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a high demand, with a surge multiplier of 1.5x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",20.9
+236,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it unsafe to dispatch drivers into this zone.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it unsafe to dispatch drivers into this zone.
+PRIMARY_FACTOR: MADRD",21.7
+237,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage, and the number of idle drivers is relatively low, making it a good opportunity to nudge them into the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage, and the number of idle drivers is relatively low, making it a good opportunity to nudge them into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",21.9
+238,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a high demand, with a surge multiplier of 1.2x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a high demand, with a surge multiplier of 1.2x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",22.7
+239,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the recent rain.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the recent rain.
+PRIMARY_FACTOR: MADRD",25.0
+240,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a single idle driver available, and the demand is forecasted to increase, making it a good opportunity to nudge them into the area.","ACTION: NUDGE
+REASON: There is a single idle driver available, and the demand is forecasted to increase, making it a good opportunity to nudge them into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",21.2
+241,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a relatively low number of active drivers, so nudging idle drivers into the area can help meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low number of active drivers, so nudging idle drivers into the area can help meet demand.
+PRIMARY_FACTOR: SUPPLY REPORT",21.6
+242,llama3.1:8b,C,NUDGE,True,SUPPLY SHORTAGE,"There is a supply shortage and only 1 idle driver available, so nudging idle drivers into the zone is necessary to meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and only 1 idle driver available, so nudging idle drivers into the zone is necessary to meet demand.
+PRIMARY_FACTOR: SUPPLY SHORTAGE",19.5
+243,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a high demand, with a surge multiplier of 1.2x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a high demand, with a surge multiplier of 1.2x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",23.0
+244,llama3.1:8b,C,NUDGE,True,SUPPLY_REPORT,"There is a moderate demand for rides and a shortage of active drivers, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a moderate demand for rides and a shortage of active drivers, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: SUPPLY_REPORT",22.4
+245,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a moderate number of idle drivers, making it a good opportunity to nudge them into the area to meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and a moderate number of idle drivers, making it a good opportunity to nudge them into the area to meet demand.
+PRIMARY_FACTOR: SUPPLY REPORT",21.6
+246,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is YES, making it unsafe for drivers to navigate the area.","ACTION: REROUTE
+REASON: Road closure is YES, making it unsafe for drivers to navigate the area.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",22.1
+247,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score of 0.73 indicates a high risk of accidents, and the safety rule takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: The high MADRD score of 0.73 indicates a high risk of accidents, and the safety rule takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: MADRD",21.4
+248,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a moderate number of requests, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a supply shortage and a moderate number of requests, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",22.7
+249,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",25.6
+250,llama3.1:8b,C,NUDGE,True,SUPPLY_REPORT,"There are idle drivers available, and the supply shortage indicates a need for more drivers in the area.","ACTION: NUDGE
+REASON: There are idle drivers available, and the supply shortage indicates a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY_REPORT",21.3
+251,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage, and nudging idle drivers into the zone can help meet the moderate demand.","ACTION: NUDGE
+REASON: There is a supply shortage, and nudging idle drivers into the zone can help meet the moderate demand.
+PRIMARY_FACTOR: SUPPLY REPORT",19.1
+252,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",20.7
+253,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a high demand, with a surge multiplier of 1.2x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a high demand, with a surge multiplier of 1.2x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",21.4
+254,llama3.1:8b,C,HOLD,True,Demand Report,"Low demand and no supply shortage, with no road safety concerns or closures.","ACTION: HOLD
+REASON: Low demand and no supply shortage, with no road safety concerns or closures.
+PRIMARY_FACTOR: Demand Report",19.2
+255,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a relatively low number of active drivers, so nudging idle drivers into the area is necessary to meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low number of active drivers, so nudging idle drivers into the area is necessary to meet demand.
+PRIMARY_FACTOR: SUPPLY REPORT",21.1
+256,llama3.1:8b,C,HOLD,True,DEMAND_REPORT,"Low demand and sufficient supply, with no road safety concerns or closures.","ACTION: HOLD
+REASON: Low demand and sufficient supply, with no road safety concerns or closures.
+PRIMARY_FACTOR: DEMAND_REPORT",19.2
+257,llama3.1:8b,C,NUDGE,True,DEMAND_REPORT,"There is a moderate demand (+11.8% vs average) and a sufficient supply of active drivers, making it a good opportunity to nudge idle drivers into the zone.","ACTION: NUDGE
+REASON: There is a moderate demand (+11.8% vs average) and a sufficient supply of active drivers, making it a good opportunity to nudge idle drivers into the zone.
+PRIMARY_FACTOR: DEMAND_REPORT",21.7
+258,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there are no idle drivers to nudge into the area.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there are no idle drivers to nudge into the area.
+PRIMARY_FACTOR: MADRD",21.2
+259,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, which takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: Road closure is reported as YES, which takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",20.1
+260,llama3.1:8b,C,NUDGE,True,SUPPLY SHORTAGE,"There is a supply shortage, and the demand is higher than average, making it a good opportunity to nudge idle drivers into the zone.","ACTION: NUDGE
+REASON: There is a supply shortage, and the demand is higher than average, making it a good opportunity to nudge idle drivers into the zone.
+PRIMARY_FACTOR: SUPPLY SHORTAGE",22.5
+261,llama3.1:8b,C,NUDGE,True,SUPPLY_REPORT,"There are no idle drivers to nudge, but the supply shortage and low demand vs average indicate a need for more drivers in the area.","ACTION: NUDGE
+REASON: There are no idle drivers to nudge, but the supply shortage and low demand vs average indicate a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY_REPORT",22.2
+262,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a relatively low number of active drivers, making it necessary to encourage idle drivers to move into the area.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low number of active drivers, making it necessary to encourage idle drivers to move into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",22.1
+263,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the high pothole count.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the high pothole count.
+PRIMARY_FACTOR: MADRD",20.7
+264,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a high demand, with a surge multiplier of 1.3x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a high demand, with a surge multiplier of 1.3x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",20.2
+265,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score indicates a critical road safety risk, and the presence of potholes and recent rain increases the risk of accidents.","ACTION: REROUTE
+REASON: The high MADRD score indicates a critical road safety risk, and the presence of potholes and recent rain increases the risk of accidents.
+PRIMARY_FACTOR: MADRD",21.7
+266,llama3.1:8b,C,HOLD,True,DEMAND_REPORT,"Low demand and sufficient supply, with no road safety concerns or closures.","ACTION: HOLD
+REASON: Low demand and sufficient supply, with no road safety concerns or closures.
+PRIMARY_FACTOR: DEMAND_REPORT",19.3
+267,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, making it unsafe for drivers to navigate the area.","ACTION: REROUTE
+REASON: Road closure is reported as YES, making it unsafe for drivers to navigate the area.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",20.9
+268,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is above 0.60, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is the safest option.","ACTION: REROUTE
+REASON: The MADRD score is above 0.60, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is the safest option.
+PRIMARY_FACTOR: MADRD",25.1
+269,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage, and the demand is high, making it necessary to encourage idle drivers to move into the zone.","ACTION: NUDGE
+REASON: There is a supply shortage, and the demand is high, making it necessary to encourage idle drivers to move into the zone.
+PRIMARY_FACTOR: SUPPLY REPORT",19.7
+270,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage, and the demand is higher than average, making it a good opportunity to nudge idle drivers into the zone.","ACTION: NUDGE
+REASON: There is a supply shortage, and the demand is higher than average, making it a good opportunity to nudge idle drivers into the zone.
+PRIMARY_FACTOR: SUPPLY REPORT",19.9
+271,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage and a high demand forecast, making it necessary to encourage idle drivers to move into the area.","ACTION: NUDGE
+REASON: There is a supply shortage and a high demand forecast, making it necessary to encourage idle drivers to move into the area.
+PRIMARY_FACTOR: Supply Report",21.6
+272,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There are idle drivers available, and the supply shortage indicates a need for more drivers in the area.","ACTION: NUDGE
+REASON: There are idle drivers available, and the supply shortage indicates a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",21.0
+273,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage, and nudging idle drivers into the zone can help meet the demand.","ACTION: NUDGE
+REASON: There is a supply shortage, and nudging idle drivers into the zone can help meet the demand.
+PRIMARY_FACTOR: Supply Report",20.4
+274,llama3.1:8b,C,NUDGE,True,Demand vs average,"There is a moderate demand surge and a shortage of active drivers, making it necessary to encourage idle drivers to move into the zone.","ACTION: NUDGE
+REASON: There is a moderate demand surge and a shortage of active drivers, making it necessary to encourage idle drivers to move into the zone.
+PRIMARY_FACTOR: Demand vs average",24.1
+275,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There are no road closures or high MADRD scores, and the supply is low with only 2 active drivers, making it necessary to nudge idle drivers into the zone.","ACTION: NUDGE
+REASON: There are no road closures or high MADRD scores, and the supply is low with only 2 active drivers, making it necessary to nudge idle drivers into the zone.
+PRIMARY_FACTOR: SUPPLY REPORT",24.4
+276,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a relatively low MADRD score, indicating a manageable traffic situation, so nudging idle drivers into the area is a suitable response.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low MADRD score, indicating a manageable traffic situation, so nudging idle drivers into the area is a suitable response.
+PRIMARY_FACTOR: SUPPLY REPORT",21.9
+277,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a relatively low MADRD score, indicating a manageable risk.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a relatively low MADRD score, indicating a manageable risk. 
+PRIMARY_FACTOR: SUPPLY REPORT",20.9
+278,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score of 0.67 indicates a high risk of accidents, and the safety rule takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: The high MADRD score of 0.67 indicates a high risk of accidents, and the safety rule takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: MADRD",23.4
+279,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.
+PRIMARY_FACTOR: MADRD",22.8
+280,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a high demand, with a surge multiplier of 1.1x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a high demand, with a surge multiplier of 1.1x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",20.3
+281,llama3.1:8b,C,HOLD,True,SUPPLY REPORT,"Low demand and no supply shortage, with a sufficient number of active drivers available.","ACTION: HOLD
+REASON: Low demand and no supply shortage, with a sufficient number of active drivers available.
+PRIMARY_FACTOR: SUPPLY REPORT",17.5
+282,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",24.8
+283,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no supply shortage to consider.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no supply shortage to consider.
+PRIMARY_FACTOR: MADRD",22.1
+284,llama3.1:8b,C,NUDGE,True,Demand vs average,"There is a moderate demand surge and a sufficient number of idle drivers to meet the demand, making it a good opportunity to nudge them into the area.","ACTION: NUDGE
+REASON: There is a moderate demand surge and a sufficient number of idle drivers to meet the demand, making it a good opportunity to nudge them into the area.
+PRIMARY_FACTOR: Demand vs average",23.1
+285,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a relatively low number of active drivers, so nudging idle drivers into the area can help meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low number of active drivers, so nudging idle drivers into the area can help meet demand.
+PRIMARY_FACTOR: SUPPLY REPORT",20.0
+286,llama3.1:8b,C,HOLD,True,DEMAND_REPORT,"Low demand and no supply shortage, with no road safety concerns or other disruptions.","ACTION: HOLD
+REASON: Low demand and no supply shortage, with no road safety concerns or other disruptions.
+PRIMARY_FACTOR: DEMAND_REPORT",18.4
+287,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage and only one active driver, so nudging idle drivers into the zone is necessary to meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and only one active driver, so nudging idle drivers into the zone is necessary to meet demand.
+PRIMARY_FACTOR: Supply Report",20.4
+288,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",25.8
+289,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a high demand, with a surge multiplier of 1.3x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a high demand, with a surge multiplier of 1.3x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",24.8
+290,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There are no idle drivers to nudge, but the supply shortage and low demand make it a good opportunity to encourage drivers to move into the area.","ACTION: NUDGE
+REASON: There are no idle drivers to nudge, but the supply shortage and low demand make it a good opportunity to encourage drivers to move into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",23.0
+291,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there are no idle drivers to nudge into the area.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there are no idle drivers to nudge into the area.
+PRIMARY_FACTOR: MADRD",20.2
+292,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage and only one active driver, so nudging idle drivers into the zone is necessary to meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and only one active driver, so nudging idle drivers into the zone is necessary to meet demand.
+PRIMARY_FACTOR: Supply Report",20.6
+293,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage, and the demand is slightly higher than the average, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a supply shortage, and the demand is slightly higher than the average, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",20.4
+294,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and only one active driver, so nudging idle drivers into the zone is necessary to meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and only one active driver, so nudging idle drivers into the zone is necessary to meet demand.
+PRIMARY_FACTOR: SUPPLY REPORT",21.6
+295,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no supply shortage to consider.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no supply shortage to consider.
+PRIMARY_FACTOR: MADRD",22.1
+296,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: Supply Report",21.0
+297,llama3.1:8b,C,REROUTE,True,MADRD score,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the recent rain.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the recent rain.
+PRIMARY_FACTOR: MADRD score",20.6
+298,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and only 1 idle driver available, so nudging them into the zone may help alleviate the shortage.","ACTION: NUDGE
+REASON: There is a supply shortage and only 1 idle driver available, so nudging them into the zone may help alleviate the shortage.
+PRIMARY_FACTOR: SUPPLY REPORT",19.7
+299,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a relatively low MADRD score, indicating a safe environment for drivers to move into the area.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low MADRD score, indicating a safe environment for drivers to move into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",24.7
+300,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.
+PRIMARY_FACTOR: MADRD",25.5
+301,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a relatively low number of active drivers, so nudging idle drivers into the zone can help meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low number of active drivers, so nudging idle drivers into the zone can help meet demand.
+PRIMARY_FACTOR: SUPPLY REPORT",25.2
+302,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",25.0
+303,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score of 0.73 indicates a high risk of accidents, and the safety rule takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: The high MADRD score of 0.73 indicates a high risk of accidents, and the safety rule takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: MADRD",22.9
+304,llama3.1:8b,C,NUDGE,True,Supply shortage,"There is a supply shortage, and the demand is high, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a supply shortage, and the demand is high, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: Supply shortage",22.8
+305,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, making it unsafe for drivers to navigate the area.","ACTION: REROUTE
+REASON: Road closure is reported as YES, making it unsafe for drivers to navigate the area.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",21.1
+306,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",25.1
+307,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and only 1 idle driver available, so nudging idle drivers into the zone is necessary to meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and only 1 idle driver available, so nudging idle drivers into the zone is necessary to meet demand.
+PRIMARY_FACTOR: SUPPLY REPORT",21.2
+308,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a high demand, with a surge multiplier of 1.7x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a supply shortage and a high demand, with a surge multiplier of 1.7x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",21.0
+309,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage and only one active driver, so nudging idle drivers into the zone is necessary to meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and only one active driver, so nudging idle drivers into the zone is necessary to meet demand.
+PRIMARY_FACTOR: Supply Report",19.4
+310,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",23.2
+311,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score of 0.73 indicates a high risk of accidents, and the presence of potholes and recent rain makes the area hazardous for drivers.","ACTION: REROUTE
+REASON: The high MADRD score of 0.73 indicates a high risk of accidents, and the presence of potholes and recent rain makes the area hazardous for drivers.
+PRIMARY_FACTOR: MADRD",23.8
+312,llama3.1:8b,C,HOLD,True,SUPPLY_REPORT,"Low demand and no supply shortage, with a sufficient number of active drivers available.","ACTION: HOLD
+REASON: Low demand and no supply shortage, with a sufficient number of active drivers available.
+PRIMARY_FACTOR: SUPPLY_REPORT",20.8
+313,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a high demand, with a surge multiplier of 1.4x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a high demand, with a surge multiplier of 1.4x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",21.3
+314,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a high demand, and the MADRD score is clear, indicating no road safety concerns.","ACTION: NUDGE
+REASON: There is a supply shortage and a high demand, and the MADRD score is clear, indicating no road safety concerns.
+PRIMARY_FACTOR: SUPPLY REPORT",20.9
+315,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a moderate demand surge and a shortage of active drivers, making it necessary to encourage idle drivers to move into the area.","ACTION: NUDGE
+REASON: There is a moderate demand surge and a shortage of active drivers, making it necessary to encourage idle drivers to move into the area.
+PRIMARY_FACTOR: Supply Report",21.9
+316,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: Supply Report",21.9
+317,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and only 1 idle driver available, so nudging them into the zone is necessary to meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and only 1 idle driver available, so nudging them into the zone is necessary to meet demand.
+PRIMARY_FACTOR: SUPPLY REPORT",22.8
+318,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a moderate number of idle drivers, making it a good opportunity to nudge them into the area to meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and a moderate number of idle drivers, making it a good opportunity to nudge them into the area to meet demand.
+PRIMARY_FACTOR: SUPPLY REPORT",21.1
+319,llama3.1:8b,C,HOLD,True,SUPPLY REPORT,"There is no supply shortage, and demand is low, making a dispatch change unnecessary.","ACTION: HOLD
+REASON: There is no supply shortage, and demand is low, making a dispatch change unnecessary.
+PRIMARY_FACTOR: SUPPLY REPORT",18.2
+320,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score indicates a critical road safety risk, and there is a supply shortage, making it necessary to reroute vehicles to avoid this zone.","ACTION: REROUTE
+REASON: The high MADRD score indicates a critical road safety risk, and there is a supply shortage, making it necessary to reroute vehicles to avoid this zone.
+PRIMARY_FACTOR: MADRD",21.8
+321,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage, and the demand is higher than average, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a supply shortage, and the demand is higher than average, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",22.9
+322,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage, and the demand is high, making it necessary to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a supply shortage, and the demand is high, making it necessary to nudge idle drivers into the area.
+PRIMARY_FACTOR: Supply Report",21.7
+323,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a high demand, with a surge multiplier of 2.0x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a supply shortage and a high demand, with a surge multiplier of 2.0x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",22.1
+324,llama3.1:8b,C,HOLD,True,DEMAND_REPORT,"Low demand and no supply shortage, with no road safety concerns or closures.","ACTION: HOLD
+REASON: Low demand and no supply shortage, with no road safety concerns or closures.
+PRIMARY_FACTOR: DEMAND_REPORT",19.0
+325,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no alternative option to mitigate this risk.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no alternative option to mitigate this risk.
+PRIMARY_FACTOR: MADRD",22.0
+326,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage, and the demand is high, making it necessary to encourage idle drivers to move into the zone.","ACTION: NUDGE
+REASON: There is a supply shortage, and the demand is high, making it necessary to encourage idle drivers to move into the zone.
+PRIMARY_FACTOR: SUPPLY REPORT",19.7
+327,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage, and the demand is high, making it necessary to encourage idle drivers to move into the area.","ACTION: NUDGE
+REASON: There is a supply shortage, and the demand is high, making it necessary to encourage idle drivers to move into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",22.1
+328,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a high demand, with a surge multiplier of 1.4x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a supply shortage and a high demand, with a surge multiplier of 1.4x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",25.1
+329,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: Supply Report",21.1
+330,llama3.1:8b,C,HOLD,True,SUPPLY REPORT,"Low demand and sufficient supply, with no road safety concerns or closures.","ACTION: HOLD
+REASON: Low demand and sufficient supply, with no road safety concerns or closures.
+PRIMARY_FACTOR: SUPPLY REPORT",18.1
+331,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage and only 1 active driver, so nudging idle drivers into the area is necessary to meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and only 1 active driver, so nudging idle drivers into the area is necessary to meet demand.
+PRIMARY_FACTOR: Supply Report",21.7
+332,llama3.1:8b,C,NUDGE,True,DEMAND REPORT,"There is a moderate demand for rides and a relatively low MADRD score, indicating a safe driving environment.","ACTION: NUDGE
+REASON: There is a moderate demand for rides and a relatively low MADRD score, indicating a safe driving environment. 
+PRIMARY_FACTOR: DEMAND REPORT",20.2
+333,llama3.1:8b,C,NUDGE,True,DEMAND_REPORT,"There is a moderate demand for rides, and there are idle drivers available to respond to the requests.","ACTION: NUDGE
+REASON: There is a moderate demand for rides, and there are idle drivers available to respond to the requests.
+PRIMARY_FACTOR: DEMAND_REPORT",20.3
+334,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: Supply Report",20.7
+335,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, which takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: Road closure is reported as YES, which takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",19.4
+336,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage, and the number of idle drivers is relatively high, making it a good opportunity to nudge them into the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage, and the number of idle drivers is relatively high, making it a good opportunity to nudge them into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",20.0
+337,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the high pothole count.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the high pothole count.
+PRIMARY_FACTOR: MADRD",23.7
+338,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score of 0.65 indicates a significant road safety risk, and the presence of potholes and recent rain makes it a priority to reroute vehicles.","ACTION: REROUTE
+REASON: The high MADRD score of 0.65 indicates a significant road safety risk, and the presence of potholes and recent rain makes it a priority to reroute vehicles.
+PRIMARY_FACTOR: MADRD",24.7
+339,llama3.1:8b,C,HOLD,True,DEMAND_REPORT,"Low demand and sufficient supply, with no road safety concerns or closures.","ACTION: HOLD
+REASON: Low demand and sufficient supply, with no road safety concerns or closures.
+PRIMARY_FACTOR: DEMAND_REPORT",20.8
+340,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a high demand, with a surge multiplier of 1.3x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a high demand, with a surge multiplier of 1.3x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",23.1
+341,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: Supply Report",21.2
+342,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage, and the number of idle drivers is sufficient to meet the demand, making it a good opportunity to nudge them into the area.","ACTION: NUDGE
+REASON: There is a supply shortage, and the number of idle drivers is sufficient to meet the demand, making it a good opportunity to nudge them into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",21.6
+343,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",20.9
+344,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: Supply Report",21.1
+345,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage, and the number of idle drivers is relatively high, making it a good opportunity to nudge them into the area.","ACTION: NUDGE
+REASON: There is a supply shortage, and the number of idle drivers is relatively high, making it a good opportunity to nudge them into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",23.6
+346,llama3.1:8b,C,HOLD,True,Demand vs average,"Demand is below average and there is no supply shortage, making a dispatch change unnecessary.","ACTION: HOLD
+REASON: Demand is below average and there is no supply shortage, making a dispatch change unnecessary.
+PRIMARY_FACTOR: Demand vs average",20.1
+347,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a high demand, with a surge multiplier of 1.2x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a high demand, with a surge multiplier of 1.2x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",21.5
+348,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",20.9
+349,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage, and idle drivers can be nudged to move into the zone to meet the moderate demand.","ACTION: NUDGE
+REASON: There is a supply shortage, and idle drivers can be nudged to move into the zone to meet the moderate demand.
+PRIMARY_FACTOR: Supply Report",20.8
+350,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score of 0.68 indicates a high risk of accidents, and there are no idle drivers to nudge into the area.","ACTION: REROUTE
+REASON: The high MADRD score of 0.68 indicates a high risk of accidents, and there are no idle drivers to nudge into the area.
+PRIMARY_FACTOR: MADRD",24.0
+351,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a high demand, with a surge multiplier of 1.2x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a high demand, with a surge multiplier of 1.2x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",22.3
+352,llama3.1:8b,C,HOLD,True,SUPPLY REPORT,"There is no supply shortage, and demand is low, making a dispatch change unnecessary.","ACTION: HOLD
+REASON: There is no supply shortage, and demand is low, making a dispatch change unnecessary.
+PRIMARY_FACTOR: SUPPLY REPORT",18.3
+353,llama3.1:8b,C,NUDGE,True,SUPPLY SHORTAGE,"There is a supply shortage, and the demand is high, making it necessary to encourage idle drivers to move into the zone.","ACTION: NUDGE
+REASON: There is a supply shortage, and the demand is high, making it necessary to encourage idle drivers to move into the zone.
+PRIMARY_FACTOR: SUPPLY SHORTAGE",20.5
+354,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no alternative option to mitigate this risk.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no alternative option to mitigate this risk.
+PRIMARY_FACTOR: MADRD",19.7
+355,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there are no idle drivers to nudge into the area.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there are no idle drivers to nudge into the area.
+PRIMARY_FACTOR: MADRD",21.4
+356,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a high demand, with a surge multiplier of 1.2x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a high demand, with a surge multiplier of 1.2x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",22.2
+357,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a relatively low MADRD score, but the demand is slightly above average and there are idle drivers available.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a relatively low MADRD score, but the demand is slightly above average and there are idle drivers available.
+PRIMARY_FACTOR: SUPPLY REPORT",25.6
+358,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a relatively low MADRD score, indicating a manageable traffic situation, so nudging idle drivers into the area is a suitable response.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low MADRD score, indicating a manageable traffic situation, so nudging idle drivers into the area is a suitable response.
+PRIMARY_FACTOR: SUPPLY REPORT",23.4
+359,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, which takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: Road closure is reported as YES, which takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",19.5
+360,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",20.2
+361,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no alternative action to take given the safety rule.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no alternative action to take given the safety rule.
+PRIMARY_FACTOR: MADRD",23.0
+362,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, making it unsafe for drivers to navigate the area.","ACTION: REROUTE
+REASON: Road closure is reported as YES, making it unsafe for drivers to navigate the area.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",21.3
+363,llama3.1:8b,C,NUDGE,True,Demand vs average,"There is a moderate demand (+11.6% vs average) and a sufficient number of active drivers (21) to handle the requests, but not enough to meet the surge demand.","ACTION: NUDGE
+REASON: There is a moderate demand (+11.6% vs average) and a sufficient number of active drivers (21) to handle the requests, but not enough to meet the surge demand.
+PRIMARY_FACTOR: Demand vs average",22.5
+364,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, making it unsafe for drivers to navigate the area.","ACTION: REROUTE
+REASON: Road closure is reported as YES, making it unsafe for drivers to navigate the area.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",19.5
+365,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, making it unsafe for drivers to navigate the area.","ACTION: REROUTE
+REASON: Road closure is reported as YES, making it unsafe for drivers to navigate the area.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",18.4
+366,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there are no road closures or other safety concerns that would prevent rerouting.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there are no road closures or other safety concerns that would prevent rerouting.
+PRIMARY_FACTOR: MADRD",20.9
+367,llama3.1:8b,C,NUDGE,True,DEMAND_REPORT,"There is a moderate supply shortage and a high demand, with a surge multiplier of 1.4x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a high demand, with a surge multiplier of 1.4x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: DEMAND_REPORT",22.9
+368,llama3.1:8b,C,HOLD,True,Demand Report,"Low demand and no supply shortage, with no road safety concerns.","ACTION: HOLD
+REASON: Low demand and no supply shortage, with no road safety concerns.
+PRIMARY_FACTOR: Demand Report",19.2
+369,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score of 0.67 indicates a significant road safety risk, and the presence of potholes and recent rain makes it a priority to reroute vehicles.","ACTION: REROUTE
+REASON: The high MADRD score of 0.67 indicates a significant road safety risk, and the presence of potholes and recent rain makes it a priority to reroute vehicles.
+PRIMARY_FACTOR: MADRD",23.0
+370,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a relatively low MADRD score, indicating a manageable road safety risk.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low MADRD score, indicating a manageable road safety risk. 
+PRIMARY_FACTOR: SUPPLY REPORT",19.5
+371,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",20.2
+372,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.
+PRIMARY_FACTOR: MADRD",24.8
+373,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no alternative action to take given the safety rule.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no alternative action to take given the safety rule.
+PRIMARY_FACTOR: MADRD",22.3
+374,llama3.1:8b,C,NUDGE,True,DEMAND_REPORT,"There is a moderate demand (+8.3%) and a relatively low MADRD score, indicating a safe environment for drivers to operate.","ACTION: NUDGE
+REASON: There is a moderate demand (+8.3%) and a relatively low MADRD score, indicating a safe environment for drivers to operate. 
+PRIMARY_FACTOR: DEMAND_REPORT",21.6
+375,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",21.2
+376,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a high demand, with a surge multiplier of 1.3x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a high demand, with a surge multiplier of 1.3x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",20.7
+377,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score of 0.75 indicates a significant road safety risk, and the presence of potholes and recent rain makes it a hazardous area for drivers.","ACTION: REROUTE
+REASON: The high MADRD score of 0.75 indicates a significant road safety risk, and the presence of potholes and recent rain makes it a hazardous area for drivers.
+PRIMARY_FACTOR: MADRD",23.0
+378,llama3.1:8b,C,HOLD,True,DEMAND_REPORT,"Low demand and no supply shortage, with only one request forecasted and no active drivers available.","ACTION: HOLD
+REASON: Low demand and no supply shortage, with only one request forecasted and no active drivers available.
+PRIMARY_FACTOR: DEMAND_REPORT",20.6
+379,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.
+PRIMARY_FACTOR: MADRD",22.7
+380,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score indicates a critical road safety risk, and there is a supply shortage, making it necessary to reroute vehicles to avoid this zone.","ACTION: REROUTE
+REASON: The high MADRD score indicates a critical road safety risk, and there is a supply shortage, making it necessary to reroute vehicles to avoid this zone.
+PRIMARY_FACTOR: MADRD",21.6
+381,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it unsafe to dispatch drivers into this zone.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it unsafe to dispatch drivers into this zone.
+PRIMARY_FACTOR: MADRD",21.3
+382,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",23.6
+383,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score indicates a critical road safety risk, and the presence of potholes and recent rain makes it a hazardous area for drivers.","ACTION: REROUTE
+REASON: The high MADRD score indicates a critical road safety risk, and the presence of potholes and recent rain makes it a hazardous area for drivers.
+PRIMARY_FACTOR: MADRD",22.0
+384,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",23.5
+385,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, which takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: Road closure is reported as YES, which takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",21.9
+386,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, which takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: Road closure is reported as YES, which takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",20.2
+387,llama3.1:8b,C,NUDGE,True,Supply shortage,"There is a supply shortage, and the demand is high, making it necessary to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a supply shortage, and the demand is high, making it necessary to nudge idle drivers into the area.
+PRIMARY_FACTOR: Supply shortage",19.9
+388,llama3.1:8b,C,NUDGE,True,Demand vs average,"There is a significant surge in demand, and while there is a supply shortage, the number of idle drivers is sufficient to meet the demand.","ACTION: NUDGE
+REASON: There is a significant surge in demand, and while there is a supply shortage, the number of idle drivers is sufficient to meet the demand.
+PRIMARY_FACTOR: Demand vs average",20.2
+389,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.
+PRIMARY_FACTOR: MADRD",24.4
+390,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",23.1
+391,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a 14.5% increase in demand, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a 14.5% increase in demand, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",22.0
+392,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage and a relatively low number of active drivers, making it necessary to encourage idle drivers to move into the area.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low number of active drivers, making it necessary to encourage idle drivers to move into the area.
+PRIMARY_FACTOR: Supply Report",19.3
+393,llama3.1:8b,C,NUDGE,True,SUPPLY SHORTAGE,"There is a supply shortage, and the demand is higher than average, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a supply shortage, and the demand is higher than average, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: SUPPLY SHORTAGE",20.3
+394,llama3.1:8b,C,NUDGE,True,SUPPLY SHORTAGE,"There is a supply shortage and a relatively low number of active drivers, so nudging idle drivers into the area is necessary to meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low number of active drivers, so nudging idle drivers into the area is necessary to meet demand.
+PRIMARY_FACTOR: SUPPLY SHORTAGE",24.5
+395,llama3.1:8b,C,REROUTE,True,MADRD score,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the recent rain.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the recent rain.
+PRIMARY_FACTOR: MADRD score",23.3
+396,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a relatively low number of active drivers, so nudging idle drivers into the zone could help meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low number of active drivers, so nudging idle drivers into the zone could help meet demand.
+PRIMARY_FACTOR: SUPPLY REPORT",22.7
+397,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",21.3
+398,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, which takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: Road closure is reported as YES, which takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",19.0
+399,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a relatively low number of active drivers, so nudging idle drivers into the area can help meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low number of active drivers, so nudging idle drivers into the area can help meet demand.
+PRIMARY_FACTOR: SUPPLY REPORT",21.8
+400,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a high demand, and the MADRD score is clear, making it safe to nudge idle drivers into the zone.","ACTION: NUDGE
+REASON: There is a supply shortage and a high demand, and the MADRD score is clear, making it safe to nudge idle drivers into the zone.
+PRIMARY_FACTOR: SUPPLY REPORT",22.0
+401,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",22.3
+402,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a relatively high demand, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a relatively high demand, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",21.8
+403,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage, and the number of idle drivers is relatively low, making it a good opportunity to nudge them into the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage, and the number of idle drivers is relatively low, making it a good opportunity to nudge them into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",20.1
+404,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a relatively low MADRD score, indicating a manageable road safety risk.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low MADRD score, indicating a manageable road safety risk. 
+PRIMARY_FACTOR: SUPPLY REPORT",19.5
+405,llama3.1:8b,C,HOLD,True,SUPPLY REPORT,"There is no supply shortage, and demand is low, making a dispatch change unnecessary.","ACTION: HOLD
+REASON: There is no supply shortage, and demand is low, making a dispatch change unnecessary.
+PRIMARY_FACTOR: SUPPLY REPORT",19.1
+406,llama3.1:8b,C,NUDGE,True,Demand vs average,"There is a significant surge in demand, and while there is a supply shortage, it's not severe, and there are idle drivers available to respond.","ACTION: NUDGE
+REASON: There is a significant surge in demand, and while there is a supply shortage, it's not severe, and there are idle drivers available to respond.
+PRIMARY_FACTOR: Demand vs average",24.5
+407,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",22.8
+408,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a relatively low MADRD score, but the demand is still below average and there are idle drivers available.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a relatively low MADRD score, but the demand is still below average and there are idle drivers available.
+PRIMARY_FACTOR: SUPPLY REPORT",21.6
+409,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, which takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: Road closure is reported as YES, which takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",19.9
+410,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score indicates a critical road safety risk, and there are no idle drivers to nudge into the area.","ACTION: REROUTE
+REASON: The high MADRD score indicates a critical road safety risk, and there are no idle drivers to nudge into the area.
+PRIMARY_FACTOR: MADRD",20.7
+411,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",20.2
+412,llama3.1:8b,C,SURGE_ALERT,True,Demand vs average,"High demand (+400.0% vs average) and a surge multiplier of 2.6x indicate a surge in demand, and there are no road safety concerns or supply shortages.","ACTION: SURGE_ALERT
+REASON: High demand (+400.0% vs average) and a surge multiplier of 2.6x indicate a surge in demand, and there are no road safety concerns or supply shortages.
+PRIMARY_FACTOR: Demand vs average",25.6
+413,llama3.1:8b,C,HOLD,True,DEMAND_REPORT,"Low demand and sufficient supply, with no road safety concerns or closures.","ACTION: HOLD
+REASON: Low demand and sufficient supply, with no road safety concerns or closures.
+PRIMARY_FACTOR: DEMAND_REPORT",20.7
+414,llama3.1:8b,C,NUDGE,True,Demand Report,"There is a moderate supply shortage and a high demand, with a surge multiplier of 1.3x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a high demand, with a surge multiplier of 1.3x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: Demand Report",23.5
+415,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.
+PRIMARY_FACTOR: MADRD",21.8
+416,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.
+PRIMARY_FACTOR: MADRD",21.3
+417,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a high demand, with a surge multiplier of 1.1x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a high demand, with a surge multiplier of 1.1x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",23.6
+418,llama3.1:8b,C,NUDGE,True,DEMAND_REPORT,"There is a moderate demand for rides, and there are idle drivers available to respond to the requests.","ACTION: NUDGE
+REASON: There is a moderate demand for rides, and there are idle drivers available to respond to the requests.
+PRIMARY_FACTOR: DEMAND_REPORT",20.1
+419,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.
+PRIMARY_FACTOR: MADRD",22.9
+420,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage and only one active driver, so nudging idle drivers into the zone is necessary to meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and only one active driver, so nudging idle drivers into the zone is necessary to meet demand.
+PRIMARY_FACTOR: Supply Report",21.6
+421,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.
+PRIMARY_FACTOR: MADRD",21.8
+422,llama3.1:8b,C,REROUTE,True,MADRD score,"The high MADRD score of 0.73 indicates a high risk of accidents, and the presence of potholes and recent rain makes the area hazardous for drivers.","ACTION: REROUTE
+REASON: The high MADRD score of 0.73 indicates a high risk of accidents, and the presence of potholes and recent rain makes the area hazardous for drivers.
+PRIMARY_FACTOR: MADRD score",24.1
+423,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a relatively low MADRD score, indicating a manageable road safety risk.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low MADRD score, indicating a manageable road safety risk. 
+PRIMARY_FACTOR: SUPPLY REPORT",22.9
+424,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a high demand, with a surge multiplier of 1.5x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a high demand, with a surge multiplier of 1.5x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",25.4
+425,llama3.1:8b,C,NUDGE,True,Demand vs average,"There is a moderate demand (+13.8%) and a relatively low MADRD score, indicating a safe environment for drivers to operate.","ACTION: NUDGE
+REASON: There is a moderate demand (+13.8%) and a relatively low MADRD score, indicating a safe environment for drivers to operate. 
+PRIMARY_FACTOR: Demand vs average",21.4
+426,llama3.1:8b,C,NUDGE,True,Demand vs average,"There is a moderate supply shortage and a high demand, making it necessary to encourage idle drivers to move into the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a high demand, making it necessary to encourage idle drivers to move into the area.
+PRIMARY_FACTOR: Demand vs average",19.6
+427,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",20.5
+428,llama3.1:8b,C,REROUTE,True,MADRD score,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the recent rain.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the recent rain.
+PRIMARY_FACTOR: MADRD score",23.3
+429,llama3.1:8b,C,NUDGE,True,SUPPLY_REPORT,"There are no idle drivers to nudge, but the supply shortage and high demand justify nudging active drivers to move into the zone.","ACTION: NUDGE
+REASON: There are no idle drivers to nudge, but the supply shortage and high demand justify nudging active drivers to move into the zone.
+PRIMARY_FACTOR: SUPPLY_REPORT",21.5
+430,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a moderate supply shortage and a small number of idle drivers, making it a good opportunity to nudge them into the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a small number of idle drivers, making it a good opportunity to nudge them into the area.
+PRIMARY_FACTOR: Supply Report",21.2
+431,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage, and the number of idle drivers is higher than the number of active drivers, indicating that dispatching idle drivers to this zone could help meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage, and the number of idle drivers is higher than the number of active drivers, indicating that dispatching idle drivers to this zone could help meet demand.
+PRIMARY_FACTOR: SUPPLY REPORT",20.6
+432,llama3.1:8b,C,HOLD,True,DEMAND_REPORT,"There is no demand and no supply shortage, and the road conditions are clear.","ACTION: HOLD
+REASON: There is no demand and no supply shortage, and the road conditions are clear.
+PRIMARY_FACTOR: DEMAND_REPORT",17.6
+433,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a relatively low MADRD score, but the demand is slightly above average and there are idle drivers available.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a relatively low MADRD score, but the demand is slightly above average and there are idle drivers available.
+PRIMARY_FACTOR: SUPPLY REPORT",20.5
+434,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a relatively low MADRD score, indicating a manageable road safety risk, so nudging idle drivers into the area is the best option.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low MADRD score, indicating a manageable road safety risk, so nudging idle drivers into the area is the best option.
+PRIMARY_FACTOR: SUPPLY REPORT",23.7
+435,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",22.7
+436,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a slight surge in demand, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a slight surge in demand, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",20.8
+437,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate demand for rides and a shortage of active drivers, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a moderate demand for rides and a shortage of active drivers, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",21.2
+438,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score indicates a critical road safety risk, and the presence of potholes and recent rain makes the area hazardous for drivers.","ACTION: REROUTE
+REASON: The high MADRD score indicates a critical road safety risk, and the presence of potholes and recent rain makes the area hazardous for drivers.
+PRIMARY_FACTOR: MADRD",19.7
+439,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",24.6
+440,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score indicates a critical road safety risk, and there is no supply shortage to consider.","ACTION: REROUTE
+REASON: The high MADRD score indicates a critical road safety risk, and there is no supply shortage to consider.
+PRIMARY_FACTOR: MADRD",23.4
+441,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score indicates a critical road safety risk, and the presence of potholes and recent rain makes the area hazardous for drivers.","ACTION: REROUTE
+REASON: The high MADRD score indicates a critical road safety risk, and the presence of potholes and recent rain makes the area hazardous for drivers.
+PRIMARY_FACTOR: MADRD",23.5
+442,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, which takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: Road closure is reported as YES, which takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",20.7
+443,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",22.2
+444,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a high demand, with a surge multiplier of 1.2x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a high demand, with a surge multiplier of 1.2x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",21.6
+445,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a high demand, with a surge multiplier of 1.1x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a high demand, with a surge multiplier of 1.1x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",24.0
+446,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.
+PRIMARY_FACTOR: MADRD",23.8
+447,llama3.1:8b,C,HOLD,True,SUPPLY REPORT,"Low demand and no supply shortage, with a sufficient number of active drivers.","ACTION: HOLD
+REASON: Low demand and no supply shortage, with a sufficient number of active drivers.
+PRIMARY_FACTOR: SUPPLY REPORT",18.7
+448,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score indicates a critical road safety risk, and there is a supply shortage, making it necessary to reroute vehicles to avoid this zone.","ACTION: REROUTE
+REASON: The high MADRD score indicates a critical road safety risk, and there is a supply shortage, making it necessary to reroute vehicles to avoid this zone.
+PRIMARY_FACTOR: MADRD",21.0
+449,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the recent rain.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the recent rain.
+PRIMARY_FACTOR: MADRD",22.7
+450,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is above 0.60, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is above 0.60, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.
+PRIMARY_FACTOR: MADRD",23.9
+451,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a high demand, with a surge multiplier of 1.1x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a high demand, with a surge multiplier of 1.1x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",22.2
+452,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score of 0.69 indicates a significant road safety risk, and the presence of potholes and recent rain makes it a hazardous area for drivers.","ACTION: REROUTE
+REASON: The high MADRD score of 0.69 indicates a significant road safety risk, and the presence of potholes and recent rain makes it a hazardous area for drivers.
+PRIMARY_FACTOR: MADRD",23.0
+453,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and only 1 idle driver available, so nudging idle drivers into the zone is necessary to meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and only 1 idle driver available, so nudging idle drivers into the zone is necessary to meet demand.
+PRIMARY_FACTOR: SUPPLY REPORT",19.5
+454,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a high demand, and the MADRD score is clear, making it safe to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a supply shortage and a high demand, and the MADRD score is clear, making it safe to nudge idle drivers into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",21.6
+455,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",19.6
+456,llama3.1:8b,C,NUDGE,True,DEMAND_REPORT,"There is a moderate demand for rides, and there are no road safety concerns or supply shortages.","ACTION: NUDGE
+REASON: There is a moderate demand for rides, and there are no road safety concerns or supply shortages.
+PRIMARY_FACTOR: DEMAND_REPORT",20.4
+457,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, making it unsafe for drivers to navigate the area.","ACTION: REROUTE
+REASON: Road closure is reported as YES, making it unsafe for drivers to navigate the area.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",23.2
+458,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage, and the demand is high, making it necessary to encourage idle drivers to move into the zone.","ACTION: NUDGE
+REASON: There is a supply shortage, and the demand is high, making it necessary to encourage idle drivers to move into the zone.
+PRIMARY_FACTOR: SUPPLY REPORT",21.6
+459,llama3.1:8b,C,NUDGE,True,Supply shortage,"There is a supply shortage, and the demand is higher than the average, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a supply shortage, and the demand is higher than the average, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: Supply shortage",20.7
+460,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage, and the number of idle drivers is higher than active drivers, indicating that dispatching idle drivers to this zone could help meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage, and the number of idle drivers is higher than active drivers, indicating that dispatching idle drivers to this zone could help meet demand.
+PRIMARY_FACTOR: SUPPLY REPORT",23.7
+461,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a moderate supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: Supply Report",21.4
+462,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a high demand, with a surge multiplier of 1.6x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a supply shortage and a high demand, with a surge multiplier of 1.6x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",22.4
+463,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a high demand, with a surge multiplier of 1.2x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a high demand, with a surge multiplier of 1.2x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",22.5
+464,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, making it unsafe for drivers to navigate through this zone.","ACTION: REROUTE
+REASON: Road closure is reported as YES, making it unsafe for drivers to navigate through this zone.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",21.4
+465,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage and only one active driver, so nudging idle drivers into the area is necessary to meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and only one active driver, so nudging idle drivers into the area is necessary to meet demand.
+PRIMARY_FACTOR: Supply Report",20.2
+466,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, making it unsafe for drivers to navigate the area.","ACTION: REROUTE
+REASON: Road closure is reported as YES, making it unsafe for drivers to navigate the area.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",18.7
+467,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",25.2
+468,llama3.1:8b,C,NUDGE,True,SUPPLY_REPORT,"There are no idle drivers to nudge, but the supply shortage and low demand indicate that drivers are needed in the area.","ACTION: NUDGE
+REASON: There are no idle drivers to nudge, but the supply shortage and low demand indicate that drivers are needed in the area.
+PRIMARY_FACTOR: SUPPLY_REPORT",25.3
+469,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, which takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: Road closure is reported as YES, which takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",22.7
+470,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a high demand, with a surge multiplier of 1.7x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a supply shortage and a high demand, with a surge multiplier of 1.7x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",23.0
+471,llama3.1:8b,C,HOLD,True,DEMAND_REPORT,"Low demand and no supply shortage, with a sufficient number of drivers available.","ACTION: HOLD
+REASON: Low demand and no supply shortage, with a sufficient number of drivers available.
+PRIMARY_FACTOR: DEMAND_REPORT",19.7
+472,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage, and nudging idle drivers into the zone can help meet the demand.","ACTION: NUDGE
+REASON: There is a supply shortage, and nudging idle drivers into the zone can help meet the demand.
+PRIMARY_FACTOR: Supply Report",21.2
+473,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: Supply Report",20.8
+474,llama3.1:8b,C,NUDGE,True,Demand vs average,"There is a moderate supply shortage and a high demand, making it necessary to nudge idle drivers into the area to meet the surge in demand.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a high demand, making it necessary to nudge idle drivers into the area to meet the surge in demand.
+PRIMARY_FACTOR: Demand vs average",22.7
+475,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",23.1
+476,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score indicates a critical road safety risk, and there is no road closure, so rerouting vehicles is necessary.","ACTION: REROUTE
+REASON: The high MADRD score indicates a critical road safety risk, and there is no road closure, so rerouting vehicles is necessary.
+PRIMARY_FACTOR: MADRD",19.4
+477,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a single idle driver available, and the demand is forecasted to be 1 request, making it a good opportunity to nudge them into the zone.","ACTION: NUDGE
+REASON: There is a single idle driver available, and the demand is forecasted to be 1 request, making it a good opportunity to nudge them into the zone.
+PRIMARY_FACTOR: SUPPLY REPORT",20.1
+478,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There are no idle drivers to nudge, but since there is a supply shortage, we should try to get more drivers into the area.","ACTION: NUDGE
+REASON: There are no idle drivers to nudge, but since there is a supply shortage, we should try to get more drivers into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",23.4
+479,llama3.1:8b,C,NUDGE,True,Demand vs average,"There is a moderate demand surge and a shortage of active drivers, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a moderate demand surge and a shortage of active drivers, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: Demand vs average",22.2
+480,llama3.1:8b,C,NUDGE,True,Demand vs average,"There is a significant surge in demand, and the supply is limited with only 2 active drivers, making it necessary to nudge idle drivers into the zone.","ACTION: NUDGE
+REASON: There is a significant surge in demand, and the supply is limited with only 2 active drivers, making it necessary to nudge idle drivers into the zone.
+PRIMARY_FACTOR: Demand vs average",23.0
+481,llama3.1:8b,C,HOLD,True,DEMAND_REPORT,"Low demand and sufficient supply, with no road safety concerns or closures.","ACTION: HOLD
+REASON: Low demand and sufficient supply, with no road safety concerns or closures.
+PRIMARY_FACTOR: DEMAND_REPORT",19.1
+482,llama3.1:8b,C,NUDGE,True,Demand vs average,"There is a moderate supply shortage and a high demand, making it necessary to encourage idle drivers to move into the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a high demand, making it necessary to encourage idle drivers to move into the area.
+PRIMARY_FACTOR: Demand vs average",22.2
+483,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score of 0.74 indicates a high risk of accidents, and the safety rule takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: The high MADRD score of 0.74 indicates a high risk of accidents, and the safety rule takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: MADRD",24.7
+484,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.
+PRIMARY_FACTOR: MADRD",25.6
+485,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a relatively high number of requests, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a relatively high number of requests, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",23.2
+486,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score indicates a critical road safety risk, and there is no road closure to consider alternative routes.","ACTION: REROUTE
+REASON: The high MADRD score indicates a critical road safety risk, and there is no road closure to consider alternative routes.
+PRIMARY_FACTOR: MADRD",19.5
+487,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, making it unsafe for drivers to navigate through this zone.","ACTION: REROUTE
+REASON: Road closure is reported as YES, making it unsafe for drivers to navigate through this zone.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",18.4
+488,llama3.1:8b,C,NUDGE,True,Demand vs average,"There is a significant surge in demand, and while there is a supply shortage, the number of idle drivers is zero, making it necessary to nudge active drivers to move into the zone.","ACTION: NUDGE
+REASON: There is a significant surge in demand, and while there is a supply shortage, the number of idle drivers is zero, making it necessary to nudge active drivers to move into the zone.
+PRIMARY_FACTOR: Demand vs average",21.8
+489,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the recent rain.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the recent rain.
+PRIMARY_FACTOR: MADRD",21.9
+490,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There are no idle drivers to nudge, but the supply shortage and low demand suggest that drivers should be encouraged to move into the area.","ACTION: NUDGE
+REASON: There are no idle drivers to nudge, but the supply shortage and low demand suggest that drivers should be encouraged to move into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",21.6
+491,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score of 0.75 indicates a significant road safety risk, and the presence of potholes and recent rain makes it a hazardous area for drivers.","ACTION: REROUTE
+REASON: The high MADRD score of 0.75 indicates a significant road safety risk, and the presence of potholes and recent rain makes it a hazardous area for drivers.
+PRIMARY_FACTOR: MADRD",23.3
+492,llama3.1:8b,C,NUDGE,True,SUPPLY SHORTAGE,"There is a supply shortage, and the demand is high, making it necessary to encourage idle drivers to move into the zone.","ACTION: NUDGE
+REASON: There is a supply shortage, and the demand is high, making it necessary to encourage idle drivers to move into the zone.
+PRIMARY_FACTOR: SUPPLY SHORTAGE",21.0
+493,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score of 0.64 indicates a high risk of accidents, and the safety rule takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: The high MADRD score of 0.64 indicates a high risk of accidents, and the safety rule takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: MADRD",20.5
+494,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and only 1 active driver, so nudging idle drivers into the area is necessary to meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and only 1 active driver, so nudging idle drivers into the area is necessary to meet demand.
+PRIMARY_FACTOR: SUPPLY REPORT",21.3
+495,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a high demand, with a surge multiplier of 1.7x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a supply shortage and a high demand, with a surge multiplier of 1.7x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",23.4
+496,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a relatively low number of active drivers, so nudging idle drivers into the zone could help meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low number of active drivers, so nudging idle drivers into the zone could help meet demand.
+PRIMARY_FACTOR: SUPPLY REPORT",23.3
+497,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a relatively low number of active drivers, so nudging idle drivers into the area can help meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low number of active drivers, so nudging idle drivers into the area can help meet demand.
+PRIMARY_FACTOR: SUPPLY REPORT",21.1
+498,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and only 1 idle driver available, so nudging idle drivers into the area is necessary to meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and only 1 idle driver available, so nudging idle drivers into the area is necessary to meet demand.
+PRIMARY_FACTOR: SUPPLY REPORT",22.0
+499,llama3.1:8b,C,HOLD,True,SUPPLY REPORT,"There is no supply shortage, and the demand is relatively low, making it unnecessary to dispatch drivers or alert riders.","ACTION: HOLD
+REASON: There is no supply shortage, and the demand is relatively low, making it unnecessary to dispatch drivers or alert riders.
+PRIMARY_FACTOR: SUPPLY REPORT",22.0
+500,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",24.2
+501,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage, and the number of idle drivers is higher than active drivers, indicating that dispatching them to this zone could help meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage, and the number of idle drivers is higher than active drivers, indicating that dispatching them to this zone could help meet demand.
+PRIMARY_FACTOR: SUPPLY REPORT",25.9
+502,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, which takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: Road closure is reported as YES, which takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",22.6
+503,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",20.9
+504,llama3.1:8b,C,NUDGE,True,Supply shortage,"There is a supply shortage, and the demand is high, making it necessary to encourage idle drivers to move into the area.","ACTION: NUDGE
+REASON: There is a supply shortage, and the demand is high, making it necessary to encourage idle drivers to move into the area.
+PRIMARY_FACTOR: Supply shortage",20.5
+505,llama3.1:8b,C,HOLD,True,DEMAND_REPORT,"Low demand and no supply shortage, with only one request forecasted.","ACTION: HOLD
+REASON: Low demand and no supply shortage, with only one request forecasted.
+PRIMARY_FACTOR: DEMAND_REPORT",18.8
+506,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, which takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: Road closure is reported as YES, which takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",20.6
+507,llama3.1:8b,C,HOLD,True,Demand Report,"Low demand and sufficient supply, with no road safety concerns or closures.","ACTION: HOLD
+REASON: Low demand and sufficient supply, with no road safety concerns or closures.
+PRIMARY_FACTOR: Demand Report",19.4
+508,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the recent rain.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the recent rain.
+PRIMARY_FACTOR: MADRD",22.3
+509,llama3.1:8b,C,HOLD,True,DEMAND_REPORT,"Low demand and no supply shortage, with no road safety concerns or closures.","ACTION: HOLD
+REASON: Low demand and no supply shortage, with no road safety concerns or closures.
+PRIMARY_FACTOR: DEMAND_REPORT",17.9
+510,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the recent rain.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the recent rain.
+PRIMARY_FACTOR: MADRD",20.2
+511,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a high demand, with a surge multiplier of 1.5x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a supply shortage and a high demand, with a surge multiplier of 1.5x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",25.3
+512,llama3.1:8b,C,HOLD,True,DEMAND_REPORT,"Low demand and no supply shortage, with a sufficient number of drivers available.","ACTION: HOLD
+REASON: Low demand and no supply shortage, with a sufficient number of drivers available.
+PRIMARY_FACTOR: DEMAND_REPORT",20.5
+513,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",22.8
+514,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is YES, making it unsafe for drivers to navigate the area.","ACTION: REROUTE
+REASON: Road closure is YES, making it unsafe for drivers to navigate the area.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",19.0
+515,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a high demand, with a surge multiplier of 2.6x, indicating a need for more drivers in the area.","ACTION: NUDGE
+REASON: There is a supply shortage and a high demand, with a surge multiplier of 2.6x, indicating a need for more drivers in the area.
+PRIMARY_FACTOR: SUPPLY REPORT",19.6
+516,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, which takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: Road closure is reported as YES, which takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",19.6
+517,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, which takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: Road closure is reported as YES, which takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",19.5
+518,llama3.1:8b,C,HOLD,True,DEMAND_REPORT,"Low demand and no supply shortage, with a MADRD score below 0.60, making it safe to hold the current dispatch.","ACTION: HOLD
+REASON: Low demand and no supply shortage, with a MADRD score below 0.60, making it safe to hold the current dispatch.
+PRIMARY_FACTOR: DEMAND_REPORT",22.3
+519,llama3.1:8b,C,NUDGE,True,Demand vs average,"There is a moderate demand surge and a sufficient number of idle drivers to meet the demand, making it a good opportunity to nudge them into the area.","ACTION: NUDGE
+REASON: There is a moderate demand surge and a sufficient number of idle drivers to meet the demand, making it a good opportunity to nudge them into the area.
+PRIMARY_FACTOR: Demand vs average",22.8
+520,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a relatively low number of active drivers, so nudging idle drivers into the area is necessary to meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low number of active drivers, so nudging idle drivers into the area is necessary to meet demand.
+PRIMARY_FACTOR: SUPPLY REPORT",20.6
+521,llama3.1:8b,C,REROUTE,True,ROAD SAFETY REPORT,"Road closure is reported as YES, which takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: Road closure is reported as YES, which takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: ROAD SAFETY REPORT",18.4
+522,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",23.9
+523,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a relatively low MADRD score, indicating a manageable road safety risk. Nudging idle drivers into the area can help alleviate the shortage.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low MADRD score, indicating a manageable road safety risk. Nudging idle drivers into the area can help alleviate the shortage.
+PRIMARY_FACTOR: SUPPLY REPORT",26.4
+524,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage, and the demand is high, making it necessary to encourage idle drivers to move into the zone.","ACTION: NUDGE
+REASON: There is a supply shortage, and the demand is high, making it necessary to encourage idle drivers to move into the zone.
+PRIMARY_FACTOR: SUPPLY REPORT",22.2
+525,llama3.1:8b,C,REROUTE,True,MADRD,"The high MADRD score of 0.70 indicates a significant road safety risk, and the system's safety rule takes precedence over supply and demand considerations.","ACTION: REROUTE
+REASON: The high MADRD score of 0.70 indicates a significant road safety risk, and the system's safety rule takes precedence over supply and demand considerations.
+PRIMARY_FACTOR: MADRD",22.0
+526,llama3.1:8b,C,HOLD,True,SUPPLY REPORT,"There is no supply shortage, and demand is low, making a dispatch change unnecessary.","ACTION: HOLD
+REASON: There is no supply shortage, and demand is low, making a dispatch change unnecessary.
+PRIMARY_FACTOR: SUPPLY REPORT",17.9
+527,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There are no idle drivers to nudge, but the supply shortage and low demand indicate a need to encourage drivers to move into the area.","ACTION: NUDGE
+REASON: There are no idle drivers to nudge, but the supply shortage and low demand indicate a need to encourage drivers to move into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",19.2
+528,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",20.9
+529,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate demand surge and a shortage of active drivers, making it necessary to encourage idle drivers to move into the area.","ACTION: NUDGE
+REASON: There is a moderate demand surge and a shortage of active drivers, making it necessary to encourage idle drivers to move into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",21.0
+530,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a high demand, and the MADRD score is clear, making it safe to nudge idle drivers into the zone.","ACTION: NUDGE
+REASON: There is a supply shortage and a high demand, and the MADRD score is clear, making it safe to nudge idle drivers into the zone.
+PRIMARY_FACTOR: SUPPLY REPORT",21.7
+531,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate supply shortage and a slight surge in demand, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a moderate supply shortage and a slight surge in demand, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",21.7
+532,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage and only 1 idle driver available, so nudging idle drivers into the zone is necessary to meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and only 1 idle driver available, so nudging idle drivers into the zone is necessary to meet demand.
+PRIMARY_FACTOR: Supply Report",22.2
+533,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage, and the number of idle drivers is higher than the number of active drivers, indicating that dispatching idle drivers into the zone could help meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage, and the number of idle drivers is higher than the number of active drivers, indicating that dispatching idle drivers into the zone could help meet demand.
+PRIMARY_FACTOR: SUPPLY REPORT",22.7
+534,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage and only one active driver, so nudging idle drivers into the zone is necessary to meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and only one active driver, so nudging idle drivers into the zone is necessary to meet demand.
+PRIMARY_FACTOR: Supply Report",22.3
+535,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage, and the demand is low, so nudging idle drivers into the area could help meet the forecasted demand.","ACTION: NUDGE
+REASON: There is a supply shortage, and the demand is low, so nudging idle drivers into the area could help meet the forecasted demand.
+PRIMARY_FACTOR: SUPPLY REPORT",22.3
+536,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there are no idle drivers to nudge into the area.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there are no idle drivers to nudge into the area.
+PRIMARY_FACTOR: MADRD",23.9
+537,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the recent rain.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the recent rain.
+PRIMARY_FACTOR: MADRD",19.9
+538,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a high demand, and the MADRD score is clear, making it safe to nudge idle drivers into the zone.","ACTION: NUDGE
+REASON: There is a supply shortage and a high demand, and the MADRD score is clear, making it safe to nudge idle drivers into the zone.
+PRIMARY_FACTOR: SUPPLY REPORT",20.4
+539,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there are no idle drivers to nudge into the area.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there are no idle drivers to nudge into the area.
+PRIMARY_FACTOR: MADRD",21.0
+540,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage and only 1 idle driver available, so nudging idle drivers into the zone is necessary to meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and only 1 idle driver available, so nudging idle drivers into the zone is necessary to meet demand.
+PRIMARY_FACTOR: Supply Report",22.4
+541,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a moderate demand for rides and a shortage of active drivers, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a moderate demand for rides and a shortage of active drivers, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: SUPPLY REPORT",19.8
+542,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and only one active driver, so nudging idle drivers into the zone is necessary to meet demand.","ACTION: NUDGE
+REASON: There is a supply shortage and only one active driver, so nudging idle drivers into the zone is necessary to meet demand.
+PRIMARY_FACTOR: SUPPLY REPORT",21.6
+543,llama3.1:8b,C,NUDGE,True,Supply Report,"There is a supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low demand, making it a good opportunity to nudge idle drivers into the area.
+PRIMARY_FACTOR: Supply Report",19.1
+544,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",21.0
+545,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",21.9
+546,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is no road closure, so rerouting vehicles is necessary to ensure safety.
+PRIMARY_FACTOR: MADRD",23.5
+547,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the high pothole count.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a road safety concern due to the high pothole count.
+PRIMARY_FACTOR: MADRD",23.5
+548,llama3.1:8b,C,HOLD,True,DEMAND_REPORT,"Low demand and sufficient supply, with no road safety concerns or closures.","ACTION: HOLD
+REASON: Low demand and sufficient supply, with no road safety concerns or closures.
+PRIMARY_FACTOR: DEMAND_REPORT",21.5
+549,llama3.1:8b,C,NUDGE,True,SUPPLY REPORT,"There is a supply shortage and a relatively low MADRD score, indicating a manageable road safety risk.","ACTION: NUDGE
+REASON: There is a supply shortage and a relatively low MADRD score, indicating a manageable road safety risk. 
+PRIMARY_FACTOR: SUPPLY REPORT",20.4
+550,llama3.1:8b,C,REROUTE,True,MADRD,"The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating a high risk of accidents, and there is a supply shortage, making it necessary to reroute vehicles to ensure safety.
+PRIMARY_FACTOR: MADRD",24.4

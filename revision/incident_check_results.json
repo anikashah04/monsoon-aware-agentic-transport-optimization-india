@@ -1,0 +1,40 @@
+{
+ "reported_zone_dates": 16,
+ "by_city": {
+  "Mumbai": 15,
+  "Bengaluru": 1
+ },
+ "madrd_gt_0.60": 15,
+ "madrd_br_gt_0.60": 15,
+ "static_gt_0.60": 0,
+ "rain_gt_2.5": 16,
+ "missed_by_madrd": [
+  {
+   "ward_name": "Whitefield",
+   "date": "2023-06-12",
+   "M": "0.5528345579589666"
+  }
+ ],
+ "auc_zones": [
+  "Andheri East",
+  "Dadar",
+  "Ghatkopar East",
+  "Kurla",
+  "Sion"
+ ],
+ "auc_zone_days": [
+  15,
+  610
+ ],
+ "auc": {
+  "M": 0.826,
+  "M_br": 0.827,
+  "rain": 0.808,
+  "S": 0.656
+ },
+ "flagged_zone_days_no_report": {
+  "five_mumbai_zones": 206,
+  "six_reported_zones_incl_whitefield": 208,
+  "all_zones": 353
+ }
+}
