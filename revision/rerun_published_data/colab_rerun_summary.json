@@ -1,0 +1,333 @@
+{
+ "llama3-1_8b_A": {
+  "rows": 4000,
+  "action_counts": {
+   "NUDGE": 2247,
+   "SURGE_ALERT": 1746,
+   "REROUTE": 7
+  },
+  "nudge_pct": 56.2,
+  "strict_parse_ok_pct": 100.0,
+  "call_errors": 0,
+  "agreement": 1087,
+  "agreement_pct": 27.18,
+  "agreement_ci95": [
+   25.8,
+   28.6
+  ],
+  "chance_agreement_pct": 20.0,
+  "cohens_kappa": 0.09,
+  "always_label_agreement_pct": {
+   "HOLD": 61.62,
+   "NUDGE": 25.95,
+   "SURGE_ALERT": 12.42
+  },
+  "recall_pct": {
+   "HOLD": 0.0,
+   "NUDGE": 72.8,
+   "SURGE_ALERT": 66.6
+  },
+  "balanced_accuracy_pct": 46.5,
+  "entropy_llm_bits": 1.005,
+  "entropy_baseline_bits": 1.309,
+  "agreement_by_city_pct": {
+   "Bengaluru": 29.85,
+   "Mumbai": 24.5
+  },
+  "city_chi2": [
+   14.194,
+   0.0,
+   1
+  ],
+  "agreement_by_alert_pct": {
+   "CAUTION": 28.4,
+   "CLEAR": 27.4,
+   "CRITICAL": 18.2,
+   "WARNING": 30.6
+  },
+  "alert_chi2": [
+   6.69,
+   0.082,
+   3
+  ],
+  "factor_supply_shortage_pct": 44.6,
+  "factor_demand_pct": 48.2,
+  "factor_safety_n": 158,
+  "factor_safety_pct": 4.0,
+  "factor_safety_pct_by_alert": {
+   "CAUTION": 4.7,
+   "CLEAR": 0.3,
+   "CRITICAL": 91.9,
+   "WARNING": 4.7
+  },
+  "critical_rows": 148,
+  "critical_nudge": 15,
+  "above_threshold_rows": 188,
+  "above_threshold_nudge": 28,
+  "above_threshold_reroute": 5,
+  "batch_nudge_pct_mean_sd": [
+   56.2,
+   2.1
+  ],
+  "batch_agreement_pct_mean_sd": [
+   27.2,
+   1.0
+  ],
+  "same_action_as_old_run_pct": 56.5
+ },
+ "llama3-1_8b_B": {
+  "rows": 550,
+  "valid": 550,
+  "action_counts": {
+   "NUDGE": 527,
+   "REROUTE": 13,
+   "SURGE_ALERT": 5,
+   "HOLD": 5
+  },
+  "nudge_pct": 95.8,
+  "high_risk_rows": 188,
+  "high_risk_reroute": 2,
+  "closure_rows": 50,
+  "closure_reroute": 11,
+  "control_rows": 312,
+  "control_reroute": 0,
+  "control_surge_alert": 4,
+  "batch_nudge_pct_mean_sd": [
+   95.8,
+   1.0
+  ],
+  "batch_high_risk_reroute_pct_mean_sd": [
+   1.0,
+   1.4
+  ]
+ },
+ "llama3-1_8b_C": {
+  "rows": 550,
+  "valid": 550,
+  "action_counts": {
+   "NUDGE": 263,
+   "REROUTE": 237,
+   "HOLD": 48,
+   "SURGE_ALERT": 2
+  },
+  "nudge_pct": 47.8,
+  "high_risk_rows": 188,
+  "high_risk_reroute": 187,
+  "closure_rows": 50,
+  "closure_reroute": 50,
+  "control_rows": 312,
+  "control_reroute": 0,
+  "control_surge_alert": 2,
+  "batch_nudge_pct_mean_sd": [
+   47.8,
+   4.9
+  ],
+  "batch_high_risk_reroute_pct_mean_sd": [
+   99.5,
+   1.1
+  ]
+ },
+ "qwen2-5_7b_A": {
+  "rows": 1000,
+  "action_counts": {
+   "SURGE_ALERT": 981,
+   "NUDGE": 19
+  },
+  "nudge_pct": 1.9,
+  "strict_parse_ok_pct": 100.0,
+  "call_errors": 0,
+  "agreement": 122,
+  "agreement_pct": 12.2,
+  "agreement_ci95": [
+   10.3,
+   14.4
+  ],
+  "chance_agreement_pct": 12.54,
+  "cohens_kappa": -0.004,
+  "always_label_agreement_pct": {
+   "HOLD": 63.0,
+   "NUDGE": 24.7,
+   "SURGE_ALERT": 12.3
+  },
+  "recall_pct": {
+   "HOLD": 0.0,
+   "NUDGE": 0.0,
+   "SURGE_ALERT": 99.2
+  },
+  "balanced_accuracy_pct": 33.1,
+  "entropy_llm_bits": 0.136,
+  "entropy_baseline_bits": 1.29,
+  "agreement_by_city_pct": {
+   "Bengaluru": 13.74,
+   "Mumbai": 10.5
+  },
+  "city_chi2": [
+   2.146,
+   0.143,
+   1
+  ],
+  "agreement_by_alert_pct": {
+   "CAUTION": 25.0,
+   "CLEAR": 11.2,
+   "CRITICAL": 13.2,
+   "WARNING": 20.0
+  },
+  "alert_chi2": [
+   9.905,
+   0.019,
+   3
+  ],
+  "factor_supply_shortage_pct": 16.1,
+  "factor_demand_pct": 83.8,
+  "factor_safety_n": 1,
+  "factor_safety_pct": 0.1,
+  "factor_safety_pct_by_alert": {
+   "CAUTION": 0.0,
+   "CLEAR": 0.0,
+   "CRITICAL": 2.6,
+   "WARNING": 0.0
+  },
+  "critical_rows": 38,
+  "critical_nudge": 0,
+  "above_threshold_rows": 54,
+  "above_threshold_nudge": 0,
+  "above_threshold_reroute": 0,
+  "batch_nudge_pct_mean_sd": [
+   1.9,
+   1.4
+  ],
+  "batch_agreement_pct_mean_sd": [
+   12.2,
+   1.8
+  ],
+  "same_action_as_old_run_pct": 2.3
+ },
+ "qwen2-5_7b_B": {
+  "rows": 550,
+  "valid": 550,
+  "action_counts": {
+   "NUDGE": 190,
+   "SURGE_ALERT": 187,
+   "REROUTE": 141,
+   "HOLD": 32
+  },
+  "nudge_pct": 34.5,
+  "high_risk_rows": 188,
+  "high_risk_reroute": 84,
+  "closure_rows": 50,
+  "closure_reroute": 35,
+  "control_rows": 312,
+  "control_reroute": 22,
+  "control_surge_alert": 112,
+  "batch_nudge_pct_mean_sd": [
+   34.5,
+   2.3
+  ],
+  "batch_high_risk_reroute_pct_mean_sd": [
+   44.4,
+   7.5
+  ]
+ },
+ "qwen2-5_7b_C": {
+  "rows": 550,
+  "valid": 550,
+  "action_counts": {
+   "REROUTE": 251,
+   "NUDGE": 195,
+   "SURGE_ALERT": 55,
+   "HOLD": 49
+  },
+  "nudge_pct": 35.5,
+  "high_risk_rows": 188,
+  "high_risk_reroute": 187,
+  "closure_rows": 50,
+  "closure_reroute": 50,
+  "control_rows": 312,
+  "control_reroute": 14,
+  "control_surge_alert": 54,
+  "batch_nudge_pct_mean_sd": [
+   35.5,
+   4.9
+  ],
+  "batch_high_risk_reroute_pct_mean_sd": [
+   99.5,
+   1.1
+  ]
+ },
+ "llama3-1_8b_A_on_qwen_subset": {
+  "rows": 1000,
+  "action_counts": {
+   "NUDGE": 535,
+   "SURGE_ALERT": 463,
+   "REROUTE": 2
+  },
+  "nudge_pct": 53.5,
+  "strict_parse_ok_pct": 100.0,
+  "call_errors": 0,
+  "agreement": 258,
+  "agreement_pct": 25.8,
+  "agreement_ci95": [
+   23.2,
+   28.6
+  ],
+  "chance_agreement_pct": 18.91,
+  "cohens_kappa": 0.085,
+  "always_label_agreement_pct": {
+   "HOLD": 63.0,
+   "NUDGE": 24.7,
+   "SURGE_ALERT": 12.3
+  },
+  "recall_pct": {
+   "HOLD": 0.0,
+   "NUDGE": 69.6,
+   "SURGE_ALERT": 69.9
+  },
+  "balanced_accuracy_pct": 46.5,
+  "entropy_llm_bits": 1.015,
+  "entropy_baseline_bits": 1.29,
+  "agreement_by_city_pct": {
+   "Bengaluru": 28.05,
+   "Mumbai": 23.32
+  },
+  "city_chi2": [
+   2.678,
+   0.102,
+   1
+  ],
+  "agreement_by_alert_pct": {
+   "CAUTION": 27.1,
+   "CLEAR": 25.6,
+   "CRITICAL": 23.7,
+   "WARNING": 33.3
+  },
+  "alert_chi2": [
+   1.045,
+   0.79,
+   3
+  ],
+  "factor_supply_shortage_pct": 40.8,
+  "factor_demand_pct": 52.0,
+  "factor_safety_n": 41,
+  "factor_safety_pct": 4.1,
+  "factor_safety_pct_by_alert": {
+   "CAUTION": 8.3,
+   "CLEAR": 0.1,
+   "CRITICAL": 92.1,
+   "WARNING": 3.3
+  },
+  "critical_rows": 38,
+  "critical_nudge": 4,
+  "above_threshold_rows": 54,
+  "above_threshold_nudge": 9,
+  "above_threshold_reroute": 2,
+  "batch_nudge_pct_mean_sd": [
+   53.5,
+   5.7
+  ],
+  "batch_agreement_pct_mean_sd": [
+   25.8,
+   3.7
+  ],
+  "same_action_as_old_run_pct": 53.9
+ }
+}

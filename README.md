@@ -20,6 +20,7 @@ Benchmark dataset, risk score and LLM-judge evaluation for the paper
 | `revision/run_llm_rerun.py`, `revision/rerun_rows.csv` | 550-row rerun with revised prompts (Condition B: action definitions; Condition C: plus an explicit reroute rule) | Section 5.7 |
 | `revision/results/` | Rerun outputs for Llama 3.1 8B and Qwen2.5 7B, including raw model text | Section 5.7 |
 | `revision/analyse_qwen.py` | Summarises the rerun for both models | Section 5.7 |
+| `revision/rerun_published_data/` | **All LLM conditions rerun on the published dataset values** (Llama A on 4,000 rows, Qwen A on 1,000, both models B/C on 550), with inputs, raw outputs, analysis and results. Supersedes the earlier-build LLM outputs above. See its README. | LLM results |
 | `llm_ablation.py` | Optional future-work script (split action list or another Ollama model). Not used in the paper. | - |
 
 ## Read this before using the data
@@ -41,7 +42,7 @@ This is a **benchmark for comparing decision rules, not a record of real dispatc
 
 The decay constants (0.25 and 0.45 per hour), the 2.5 mm/h rain cut-off and the 0.60 reroute threshold are assumptions, not fitted values.
 
-The 4,000-row LLM sample comes from an earlier build of the dataset. Rainfall, MADRD and alert level match the parquet, but static score, pothole count, festival flags and 187 baseline labels differ. `record_id` does not link the two files; join on `zone_id` and `timestamp`.
+The 4,000-row LLM sample comes from an earlier build of the dataset. Rainfall, MADRD and alert level match the parquet, but static score, pothole count, festival flags and 187 baseline labels differ. `record_id` does not link the two files; join on `zone_id` and `timestamp`. The same applies to the first 550-row rerun in `revision/results/`. Every LLM condition has since been rerun on the published values in `revision/rerun_published_data/`; use those results.
 
 ## Reproduce
 

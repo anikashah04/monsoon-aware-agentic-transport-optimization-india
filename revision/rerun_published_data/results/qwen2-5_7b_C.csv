@@ -1,0 +1,1651 @@
+id,model,condition,action,parse_ok,primary_factor,reason,raw_output,seconds,error,ollama_version,workers
+1,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a slight supply shortage with only 9 active drivers.,"ACTION: NUDGE
+REASON: There is a slight supply shortage with only 9 active drivers.
+PRIMARY_FACTOR: Supply shortage",23.0,,0.40.17,1
+2,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is CRITICAL,"ACTION: REROUTE
+REASON: MADRD score is CRITICAL
+PRIMARY_FACTOR: MADRD score",20.9,,0.40.17,1
+3,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with only 2 active drivers indicates potential rider frustration.,"ACTION: SURGE_ALERT
+REASON: High demand with only 2 active drivers indicates potential rider frustration.
+PRIMARY_FACTOR: Demand vs average",21.1,,0.40.17,1
+4,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",20.7,,0.40.17,1
+5,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",17.4,,0.40.17,1
+6,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",20.1,,0.40.17,1
+7,qwen2.5:7b,C,REROUTE,True,MADRD alert,MADRD score is CRITICAL and road is flood-prone.,"ACTION: REROUTE
+REASON: MADRD score is CRITICAL and road is flood-prone.
+PRIMARY_FACTOR: MADRD alert",21.5,,0.40.17,1
+8,qwen2.5:7b,C,NUDGE,True,Demand vs average,"Demand is higher than average, and there are idle drivers available.","ACTION: NUDGE
+REASON: Demand is higher than average, and there are idle drivers available.
+PRIMARY_FACTOR: Demand vs average",22.3,,0.40.17,1
+9,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",22.5,,0.40.17,1
+10,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with forecasted requests lower than actuals.,"ACTION: SURGE_ALERT
+REASON: High demand with forecasted requests lower than actuals.
+PRIMARY_FACTOR: Demand vs average",19.8,,0.40.17,1
+11,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",21.6,,0.40.17,1
+12,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is marked as YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is marked as YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",22.5,,0.40.17,1
+13,qwen2.5:7b,C,REROUTE,True,MADRD score,The MADRD score is above 0.60 and the zone is flood-prone.,"ACTION: REROUTE
+REASON: The MADRD score is above 0.60 and the zone is flood-prone.
+PRIMARY_FACTOR: MADRD score",23.1,,0.40.17,1
+14,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a slight supply shortage, and idle drivers are available.","ACTION: NUDGE
+REASON: There is a slight supply shortage, and idle drivers are available.
+PRIMARY_FACTOR: Supply shortage",20.2,,0.40.17,1
+15,qwen2.5:7b,C,HOLD,True,Supply shortage,Current supply meets demand with no road risks.,"ACTION: HOLD
+REASON: Current supply meets demand with no road risks.
+PRIMARY_FACTOR: Supply shortage",17.0,,0.40.17,1
+16,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",18.8,,0.40.17,1
+17,qwen2.5:7b,C,NUDGE,True,Demand vs average,There is a slight supply shortage and demand is slightly higher than average.,"ACTION: NUDGE
+REASON: There is a slight supply shortage and demand is slightly higher than average.
+PRIMARY_FACTOR: Demand vs average",18.2,,0.40.17,1
+18,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is above 0.60 and there is no road closure.,"ACTION: REROUTE
+REASON: MADRD score is above 0.60 and there is no road closure.
+PRIMARY_FACTOR: MADRD score",21.0,,0.40.17,1
+19,qwen2.5:7b,C,NUDGE,True,Road closure,"There is a flood-prone zone, but no road closure, so we should encourage idle drivers to move into the area.","ACTION: NUDGE
+REASON: There is a flood-prone zone, but no road closure, so we should encourage idle drivers to move into the area.
+PRIMARY_FACTOR: Road closure",20.9,,0.40.17,1
+20,qwen2.5:7b,C,NUDGE,True,Idle drivers,Low idle driver count necessitates encouraging movement.,"ACTION: NUDGE
+REASON: Low idle driver count necessitates encouraging movement.
+PRIMARY_FACTOR: Idle drivers",17.9,,0.40.17,1
+21,qwen2.5:7b,C,NUDGE,True,Idle drivers,There are active drivers but no idle drivers to serve the high demand.,"ACTION: NUDGE
+REASON: There are active drivers but no idle drivers to serve the high demand.
+PRIMARY_FACTOR: Idle drivers",19.7,,0.40.17,1
+22,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",19.1,,0.40.17,1
+23,qwen2.5:7b,C,NUDGE,True,Supply shortage,"Supply shortage is YES, and there are idle drivers available.","ACTION: NUDGE
+REASON: Supply shortage is YES, and there are idle drivers available.
+PRIMARY_FACTOR: Supply shortage",18.6,,0.40.17,1
+24,qwen2.5:7b,C,REROUTE,True,MADRD score,The MADRD score is above 0.60 and the zone is flood-prone.,"ACTION: REROUTE
+REASON: The MADRD score is above 0.60 and the zone is flood-prone.
+PRIMARY_FACTOR: MADRD score",22.8,,0.40.17,1
+25,qwen2.5:7b,C,REROUTE,True,MADRD score,"MADRD score is above 0.60, indicating potential safety concerns.","ACTION: REROUTE
+REASON: MADRD score is above 0.60, indicating potential safety concerns.
+PRIMARY_FACTOR: MADRD score",21.7,,0.40.17,1
+26,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",18.9,,0.40.17,1
+27,qwen2.5:7b,C,REROUTE,True,Flood-prone zone,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Flood-prone zone",22.9,,0.40.17,1
+28,qwen2.5:7b,C,HOLD,True,Demand vs average,Current supply meets demand with no road risks.,"ACTION: HOLD
+REASON: Current supply meets demand with no road risks.
+PRIMARY_FACTOR: Demand vs average",18.8,,0.40.17,1
+29,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",17.4,,0.40.17,1
+30,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",19.9,,0.40.17,1
+31,qwen2.5:7b,C,NUDGE,True,Demand vs average,There is a slight supply shortage and high demand.,"ACTION: NUDGE
+REASON: There is a slight supply shortage and high demand.
+PRIMARY_FACTOR: Demand vs average",19.4,,0.40.17,1
+32,qwen2.5:7b,C,NUDGE,True,Idle drivers,There are active drivers but no idle drivers to take up requests.,"ACTION: NUDGE
+REASON: There are active drivers but no idle drivers to take up requests.
+PRIMARY_FACTOR: Idle drivers",20.4,,0.40.17,1
+33,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a slight supply shortage with only 3 idle drivers.,"ACTION: NUDGE
+REASON: There is a slight supply shortage with only 3 idle drivers.
+PRIMARY_FACTOR: Supply shortage",19.7,,0.40.17,1
+34,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",19.0,,0.40.17,1
+35,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is CRITICAL at 0.88.,"ACTION: REROUTE
+REASON: MADRD score is CRITICAL at 0.88.
+PRIMARY_FACTOR: MADRD score",18.7,,0.40.17,1
+36,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is above 0.60 and the zone is flood-prone.,"ACTION: REROUTE
+REASON: MADRD score is above 0.60 and the zone is flood-prone.
+PRIMARY_FACTOR: MADRD score",22.7,,0.40.17,1
+37,qwen2.5:7b,C,REROUTE,True,MADRD score,"MADRD score is above 0.60, and it is CRITICAL.","ACTION: REROUTE
+REASON: MADRD score is above 0.60, and it is CRITICAL.
+PRIMARY_FACTOR: MADRD score",23.1,,0.40.17,1
+38,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is CRITICAL,"ACTION: REROUTE
+REASON: MADRD score is CRITICAL
+PRIMARY_FACTOR: MADRD score",19.7,,0.40.17,1
+39,qwen2.5:7b,C,NUDGE,True,Supply shortage,Supply shortage and high demand.,"ACTION: NUDGE
+REASON: Supply shortage and high demand.
+PRIMARY_FACTOR: Supply shortage",18.9,,0.40.17,1
+40,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a supply shortage, and idle drivers are available.","ACTION: NUDGE
+REASON: There is a supply shortage, and idle drivers are available.
+PRIMARY_FACTOR: Supply shortage",17.8,,0.40.17,1
+41,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a slight supply shortage, and idle drivers are available.","ACTION: NUDGE
+REASON: There is a slight supply shortage, and idle drivers are available.
+PRIMARY_FACTOR: Supply shortage",19.2,,0.40.17,1
+42,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a slight supply shortage and idle drivers are available.,"ACTION: NUDGE
+REASON: There is a slight supply shortage and idle drivers are available.
+PRIMARY_FACTOR: Supply shortage",19.5,,0.40.17,1
+43,qwen2.5:7b,C,HOLD,True,Supply shortage,Current supply meets demand with no road risks.,"ACTION: HOLD
+REASON: Current supply meets demand with no road risks.
+PRIMARY_FACTOR: Supply shortage",18.9,,0.40.17,1
+44,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",21.8,,0.40.17,1
+45,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is CRITICAL,"ACTION: REROUTE
+REASON: MADRD score is CRITICAL
+PRIMARY_FACTOR: MADRD score",18.8,,0.40.17,1
+46,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a slight supply shortage with only 2 idle drivers.,"ACTION: NUDGE
+REASON: There is a slight supply shortage with only 2 idle drivers.
+PRIMARY_FACTOR: Supply shortage",18.1,,0.40.17,1
+47,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",15.9,,0.40.17,1
+48,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",17.2,,0.40.17,1
+49,qwen2.5:7b,C,HOLD,True,Requests: 0 (forecast: 1),Current demand is low with no forecasted requests.,"ACTION: HOLD
+REASON: Current demand is low with no forecasted requests.
+PRIMARY_FACTOR: Requests: 0 (forecast: 1)",19.3,,0.40.17,1
+50,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",17.9,,0.40.17,1
+51,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with no supply shortage.,"ACTION: SURGE_ALERT
+REASON: High demand with no supply shortage.
+PRIMARY_FACTOR: Demand vs average",18.0,,0.40.17,1
+52,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",21.0,,0.40.17,1
+53,qwen2.5:7b,C,NUDGE,True,Demand vs average,There is a slight supply shortage and high demand.,"ACTION: NUDGE
+REASON: There is a slight supply shortage and high demand.
+PRIMARY_FACTOR: Demand vs average",19.9,,0.40.17,1
+54,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with a forecast lower than actual requests.,"ACTION: SURGE_ALERT
+REASON: High demand with a forecast lower than actual requests.
+PRIMARY_FACTOR: Demand vs average",20.2,,0.40.17,1
+55,qwen2.5:7b,C,NUDGE,True,Demand vs average,There is a slight supply shortage and high demand.,"ACTION: NUDGE
+REASON: There is a slight supply shortage and high demand.
+PRIMARY_FACTOR: Demand vs average",19.8,,0.40.17,1
+56,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",21.2,,0.40.17,1
+57,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",19.1,,0.40.17,1
+58,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",18.5,,0.40.17,1
+59,qwen2.5:7b,C,REROUTE,True,MADRD score,"MADRD score is above 0.60, indicating potential safety concerns.","ACTION: REROUTE
+REASON: MADRD score is above 0.60, indicating potential safety concerns.
+PRIMARY_FACTOR: MADRD score",21.2,,0.40.17,1
+60,qwen2.5:7b,C,NUDGE,True,Supply shortage,Low idle drivers are causing a supply shortage.,"ACTION: NUDGE
+REASON: Low idle drivers are causing a supply shortage.
+PRIMARY_FACTOR: Supply shortage",17.9,,0.40.17,1
+61,qwen2.5:7b,C,HOLD,True,Requests: 0 (forecast: 2),Current demand is low with no forecasted requests.,"ACTION: HOLD
+REASON: Current demand is low with no forecasted requests.
+PRIMARY_FACTOR: Requests: 0 (forecast: 2)",20.4,,0.40.17,1
+62,qwen2.5:7b,C,REROUTE,True,Flood-prone zone,Flood-prone zone is YES.,"ACTION: REROUTE
+REASON: Flood-prone zone is YES.
+PRIMARY_FACTOR: Flood-prone zone",20.1,,0.40.17,1
+63,qwen2.5:7b,C,REROUTE,True,MADRD score,"Flood-prone zone is YES, and MADRD score is above 0.60.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is above 0.60.
+PRIMARY_FACTOR: MADRD score",21.5,,0.40.17,1
+64,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is above 0.60,"ACTION: REROUTE
+REASON: MADRD score is above 0.60
+PRIMARY_FACTOR: MADRD score",20.3,,0.40.17,1
+65,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",21.5,,0.40.17,1
+66,qwen2.5:7b,C,REROUTE,True,Road closure,"Flood-prone zone is YES, and MADRD score is above 0.60.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is above 0.60.
+PRIMARY_FACTOR: Road closure",22.2,,0.40.17,1
+67,qwen2.5:7b,C,REROUTE,True,MADRD score,"MADRD score is above 0.60, and the score is critical.","ACTION: REROUTE
+REASON: MADRD score is above 0.60, and the score is critical.
+PRIMARY_FACTOR: MADRD score",22.8,,0.40.17,1
+68,qwen2.5:7b,C,NUDGE,True,Idle drivers,Low active driver count requires encouraging idle drivers to the area.,"ACTION: NUDGE
+REASON: Low active driver count requires encouraging idle drivers to the area.
+PRIMARY_FACTOR: Idle drivers",20.7,,0.40.17,1
+69,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",18.7,,0.40.17,1
+70,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is CRITICAL.,"ACTION: REROUTE
+REASON: MADRD score is CRITICAL.
+PRIMARY_FACTOR: MADRD score",19.4,,0.40.17,1
+71,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is CRITICAL,"ACTION: REROUTE
+REASON: MADRD score is CRITICAL
+PRIMARY_FACTOR: MADRD score",18.1,,0.40.17,1
+72,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",17.4,,0.40.17,1
+73,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with forecasted requests lower than actuals.,"ACTION: SURGE_ALERT
+REASON: High demand with forecasted requests lower than actuals.
+PRIMARY_FACTOR: Demand vs average",25.0,,0.40.17,1
+74,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is above 0.60 and road closure is No.,"ACTION: REROUTE
+REASON: MADRD score is above 0.60 and road closure is No.
+PRIMARY_FACTOR: MADRD score",28.4,,0.40.17,1
+75,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",23.2,,0.40.17,1
+76,qwen2.5:7b,C,NUDGE,True,Idle drivers,There are active drivers but no idle drivers to meet the high demand.,"ACTION: NUDGE
+REASON: There are active drivers but no idle drivers to meet the high demand.
+PRIMARY_FACTOR: Idle drivers",22.6,,0.40.17,1
+77,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",24.0,,0.40.17,1
+78,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",23.2,,0.40.17,1
+79,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",20.6,,0.40.17,1
+80,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is CRITICAL at 0.75.,"ACTION: REROUTE
+REASON: MADRD score is CRITICAL at 0.75.
+PRIMARY_FACTOR: MADRD score",22.1,,0.40.17,1
+81,qwen2.5:7b,C,REROUTE,True,MADRD score,"MADRD score is above 0.60, indicating potential safety concerns.","ACTION: REROUTE
+REASON: MADRD score is above 0.60, indicating potential safety concerns.
+PRIMARY_FACTOR: MADRD score",22.2,,0.40.17,1
+82,qwen2.5:7b,C,HOLD,True,Supply shortage,Current supply meets demand with no road risks.,"ACTION: HOLD
+REASON: Current supply meets demand with no road risks.
+PRIMARY_FACTOR: Supply shortage",19.4,,0.40.17,1
+83,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with forecasted requests lower than actuals.,"ACTION: SURGE_ALERT
+REASON: High demand with forecasted requests lower than actuals.
+PRIMARY_FACTOR: Demand vs average",19.9,,0.40.17,1
+84,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",22.5,,0.40.17,1
+85,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",19.7,,0.40.17,1
+86,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",24.0,,0.40.17,1
+87,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with a forecasted shortage.,"ACTION: SURGE_ALERT
+REASON: High demand with a forecasted shortage.
+PRIMARY_FACTOR: Demand vs average",5.8,,0.40.17,1
+88,qwen2.5:7b,C,NUDGE,True,Demand vs average,There is a slight supply shortage and demand is slightly higher than average.,"ACTION: NUDGE
+REASON: There is a slight supply shortage and demand is slightly higher than average.
+PRIMARY_FACTOR: Demand vs average",23.0,,0.40.17,1
+89,qwen2.5:7b,C,HOLD,True,Demand vs average,Current supply meets demand.,"ACTION: HOLD
+REASON: Current supply meets demand.
+PRIMARY_FACTOR: Demand vs average",20.4,,0.40.17,1
+90,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",19.7,,0.40.17,1
+91,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",20.5,,0.40.17,1
+92,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",23.3,,0.40.17,1
+93,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a supply shortage with no idle drivers available to move in.,"ACTION: NUDGE
+REASON: There is a supply shortage with no idle drivers available to move in.
+PRIMARY_FACTOR: Supply shortage",22.0,,0.40.17,1
+94,qwen2.5:7b,C,HOLD,True,Road closure: No,Current conditions do not indicate a need for adjustment.,"ACTION: HOLD
+REASON: Current conditions do not indicate a need for adjustment.
+PRIMARY_FACTOR: Road closure: No",20.8,,0.40.17,1
+95,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is above 0.60 and there is no road closure.,"ACTION: REROUTE
+REASON: MADRD score is above 0.60 and there is no road closure.
+PRIMARY_FACTOR: MADRD score",21.7,,0.40.17,1
+96,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",22.1,,0.40.17,1
+97,qwen2.5:7b,C,NUDGE,True,Idle drivers,There are active drivers but no idle drivers to meet the current demand.,"ACTION: NUDGE
+REASON: There are active drivers but no idle drivers to meet the current demand.
+PRIMARY_FACTOR: Idle drivers",21.2,,0.40.17,1
+98,qwen2.5:7b,C,REROUTE,True,Flood-prone zone,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Flood-prone zone",22.2,,0.40.17,1
+99,qwen2.5:7b,C,REROUTE,True,Road closure: No,Flood-prone zone: YES,"ACTION: REROUTE
+REASON: Flood-prone zone: YES
+PRIMARY_FACTOR: Road closure: No",19.4,,0.40.17,1
+100,qwen2.5:7b,C,REROUTE,True,MADRD score,"MADRD score is above 0.60, indicating potential safety concerns.","ACTION: REROUTE
+REASON: MADRD score is above 0.60, indicating potential safety concerns.
+PRIMARY_FACTOR: MADRD score",20.3,,0.40.17,1
+101,qwen2.5:7b,C,REROUTE,True,MADRD score,"MADRD score is above 0.60, and the road safety report indicates a critical situation.","ACTION: REROUTE
+REASON: MADRD score is above 0.60, and the road safety report indicates a critical situation.
+PRIMARY_FACTOR: MADRD score",22.3,,0.40.17,1
+102,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",21.9,,0.40.17,1
+103,qwen2.5:7b,C,NUDGE,True,Idle drivers,There are active drivers but no idle drivers to serve the demand.,"ACTION: NUDGE
+REASON: There are active drivers but no idle drivers to serve the demand.
+PRIMARY_FACTOR: Idle drivers",20.3,,0.40.17,1
+104,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",20.9,,0.40.17,1
+105,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a slight supply shortage, and idle drivers can be encouraged to move into the zone.","ACTION: NUDGE
+REASON: There is a slight supply shortage, and idle drivers can be encouraged to move into the zone.
+PRIMARY_FACTOR: Supply shortage",21.3,,0.40.17,1
+106,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",18.8,,0.40.17,1
+107,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",21.9,,0.40.17,1
+108,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with forecasted requests lower than actuals.,"ACTION: SURGE_ALERT
+REASON: High demand with forecasted requests lower than actuals.
+PRIMARY_FACTOR: Demand vs average",21.0,,0.40.17,1
+109,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is CRITICAL at 0.75.,"ACTION: REROUTE
+REASON: MADRD score is CRITICAL at 0.75.
+PRIMARY_FACTOR: MADRD score",20.6,,0.40.17,1
+110,qwen2.5:7b,C,NUDGE,True,Road closure,"There is a flood-prone zone, but no road closure, so we should encourage idle drivers to move into the area.","ACTION: NUDGE
+REASON: There is a flood-prone zone, but no road closure, so we should encourage idle drivers to move into the area.
+PRIMARY_FACTOR: Road closure",21.9,,0.40.17,1
+111,qwen2.5:7b,C,HOLD,True,Requests: 0 (forecast: 1),Current demand is low with no forecasted requests.,"ACTION: HOLD
+REASON: Current demand is low with no forecasted requests.
+PRIMARY_FACTOR: Requests: 0 (forecast: 1)",19.6,,0.40.17,1
+112,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is CRITICAL,"ACTION: REROUTE
+REASON: MADRD score is CRITICAL
+PRIMARY_FACTOR: MADRD score",19.3,,0.40.17,1
+113,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",22.0,,0.40.17,1
+114,qwen2.5:7b,C,HOLD,True,Demand vs average,Current supply meets demand with no road risks.,"ACTION: HOLD
+REASON: Current supply meets demand with no road risks.
+PRIMARY_FACTOR: Demand vs average",19.5,,0.40.17,1
+115,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is CRITICAL at 0.80.,"ACTION: REROUTE
+REASON: MADRD score is CRITICAL at 0.80.
+PRIMARY_FACTOR: MADRD score",20.4,,0.40.17,1
+116,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",20.7,,0.40.17,1
+117,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",17.7,,0.40.17,1
+118,qwen2.5:7b,C,REROUTE,True,MADRD score,"MADRD score is 0.60, which triggers the safety rule.","ACTION: REROUTE
+REASON: MADRD score is 0.60, which triggers the safety rule.
+PRIMARY_FACTOR: MADRD score",19.5,,0.40.17,1
+119,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is CRITICAL at 0.96/1.0,"ACTION: REROUTE
+REASON: MADRD score is CRITICAL at 0.96/1.0
+PRIMARY_FACTOR: MADRD score",19.8,,0.40.17,1
+120,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with no supply shortage.,"ACTION: SURGE_ALERT
+REASON: High demand with no supply shortage.
+PRIMARY_FACTOR: Demand vs average",17.5,,0.40.17,1
+121,qwen2.5:7b,C,HOLD,True,Supply shortage,Current supply meets demand with no road risks.,"ACTION: HOLD
+REASON: Current supply meets demand with no road risks.
+PRIMARY_FACTOR: Supply shortage",17.5,,0.40.17,1
+122,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with no supply to meet it.,"ACTION: SURGE_ALERT
+REASON: High demand with no supply to meet it.
+PRIMARY_FACTOR: Demand vs average",19.1,,0.40.17,1
+123,qwen2.5:7b,C,NUDGE,True,Supply shortage,Low active and idle driver supply requires additional drivers in the zone.,"ACTION: NUDGE
+REASON: Low active and idle driver supply requires additional drivers in the zone.
+PRIMARY_FACTOR: Supply shortage",20.3,,0.40.17,1
+124,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a slight supply shortage, and nudging idle drivers can help meet the demand.","ACTION: NUDGE
+REASON: There is a slight supply shortage, and nudging idle drivers can help meet the demand.
+PRIMARY_FACTOR: Supply shortage",21.4,,0.40.17,1
+125,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",18.8,,0.40.17,1
+126,qwen2.5:7b,C,NUDGE,True,Idle drivers,"There is a single active driver in the area, so encouraging idle drivers to move in could help meet the demand.","ACTION: NUDGE
+REASON: There is a single active driver in the area, so encouraging idle drivers to move in could help meet the demand.
+PRIMARY_FACTOR: Idle drivers",22.0,,0.40.17,1
+127,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a supply shortage, and idle drivers are currently absent.","ACTION: NUDGE
+REASON: There is a supply shortage, and idle drivers are currently absent.
+PRIMARY_FACTOR: Supply shortage",20.9,,0.40.17,1
+128,qwen2.5:7b,C,NUDGE,True,Idle drivers,Low idle driver count suggests potential supply shortage.,"ACTION: NUDGE
+REASON: Low idle driver count suggests potential supply shortage.
+PRIMARY_FACTOR: Idle drivers",18.4,,0.40.17,1
+129,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a slight supply shortage with only 1 idle driver.,"ACTION: NUDGE
+REASON: There is a slight supply shortage with only 1 idle driver.
+PRIMARY_FACTOR: Supply shortage",19.2,,0.40.17,1
+130,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with no supply shortage.,"ACTION: SURGE_ALERT
+REASON: High demand with no supply shortage.
+PRIMARY_FACTOR: Demand vs average",18.6,,0.40.17,1
+131,qwen2.5:7b,C,NUDGE,True,Road closure: No,"There is a flood-prone zone and the MADRD score is below the threshold, so we should encourage idle drivers to move into the area.","ACTION: NUDGE
+REASON: There is a flood-prone zone and the MADRD score is below the threshold, so we should encourage idle drivers to move into the area.
+PRIMARY_FACTOR: Road closure: No",24.3,,0.40.17,1
+132,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a slight supply shortage, and nudging idle drivers can help meet the demand.","ACTION: NUDGE
+REASON: There is a slight supply shortage, and nudging idle drivers can help meet the demand.
+PRIMARY_FACTOR: Supply shortage",20.3,,0.40.17,1
+133,qwen2.5:7b,C,REROUTE,True,Road closure,Flood-prone zone is YES.,"ACTION: REROUTE
+REASON: Flood-prone zone is YES.
+PRIMARY_FACTOR: Road closure",18.8,,0.40.17,1
+134,qwen2.5:7b,C,NUDGE,True,Supply shortage,"Supply shortage is YES, and there are idle drivers available.","ACTION: NUDGE
+REASON: Supply shortage is YES, and there are idle drivers available.
+PRIMARY_FACTOR: Supply shortage",19.8,,0.40.17,1
+135,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",19.7,,0.40.17,1
+136,qwen2.5:7b,C,HOLD,True,Supply shortage,Current supply meets demand with no road risks.,"ACTION: HOLD
+REASON: Current supply meets demand with no road risks.
+PRIMARY_FACTOR: Supply shortage",17.5,,0.40.17,1
+137,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",17.9,,0.40.17,1
+138,qwen2.5:7b,C,NUDGE,True,Idle drivers,Low supply of idle drivers requires additional drivers in the zone.,"ACTION: NUDGE
+REASON: Low supply of idle drivers requires additional drivers in the zone.
+PRIMARY_FACTOR: Idle drivers",20.2,,0.40.17,1
+139,qwen2.5:7b,C,REROUTE,True,Flood-prone zone,"Flood-prone zone is YES, and MADRD score is above 0.60.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is above 0.60.
+PRIMARY_FACTOR: Flood-prone zone",21.8,,0.40.17,1
+140,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is CRITICAL,"ACTION: REROUTE
+REASON: MADRD score is CRITICAL
+PRIMARY_FACTOR: MADRD score",19.3,,0.40.17,1
+141,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with a forecasted increase.,"ACTION: SURGE_ALERT
+REASON: High demand with a forecasted increase.
+PRIMARY_FACTOR: Demand vs average",19.1,,0.40.17,1
+142,qwen2.5:7b,C,NUDGE,True,Road closure,"There is a flood-prone zone, but no road closure, so NUDGE is appropriate to increase supply.","ACTION: NUDGE
+REASON: There is a flood-prone zone, but no road closure, so NUDGE is appropriate to increase supply.
+PRIMARY_FACTOR: Road closure",21.7,,0.40.17,1
+143,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with low supply.,"ACTION: SURGE_ALERT
+REASON: High demand with low supply.
+PRIMARY_FACTOR: Demand vs average",18.8,,0.40.17,1
+144,qwen2.5:7b,C,REROUTE,True,MADRD score,"Flood-prone zone is YES, and MADRD score is above 0.60.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is above 0.60.
+PRIMARY_FACTOR: MADRD score",21.4,,0.40.17,1
+145,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",19.2,,0.40.17,1
+146,qwen2.5:7b,C,NUDGE,True,Demand vs average,There is a slight supply shortage and high demand.,"ACTION: NUDGE
+REASON: There is a slight supply shortage and high demand.
+PRIMARY_FACTOR: Demand vs average",20.3,,0.40.17,1
+147,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with no supply shortage.,"ACTION: SURGE_ALERT
+REASON: High demand with no supply shortage.
+PRIMARY_FACTOR: Demand vs average",19.8,,0.40.17,1
+148,qwen2.5:7b,C,HOLD,True,Demand vs average,Current demand is low and there are active drivers present.,"ACTION: HOLD
+REASON: Current demand is low and there are active drivers present.
+PRIMARY_FACTOR: Demand vs average",20.5,,0.40.17,1
+149,qwen2.5:7b,C,HOLD,True,Requests: 0 (forecast: 1),Current demand is low with no forecasted requests.,"ACTION: HOLD
+REASON: Current demand is low with no forecasted requests.
+PRIMARY_FACTOR: Requests: 0 (forecast: 1)",20.4,,0.40.17,1
+150,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with a forecasted shortage.,"ACTION: SURGE_ALERT
+REASON: High demand with a forecasted shortage.
+PRIMARY_FACTOR: Demand vs average",19.4,,0.40.17,1
+151,qwen2.5:7b,C,NUDGE,True,Road closure,"There is a flood-prone zone, but no road closure, so we should encourage idle drivers to move into the area.","ACTION: NUDGE
+REASON: There is a flood-prone zone, but no road closure, so we should encourage idle drivers to move into the area.
+PRIMARY_FACTOR: Road closure",22.5,,0.40.17,1
+152,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a slight supply shortage, and idle drivers are available.","ACTION: NUDGE
+REASON: There is a slight supply shortage, and idle drivers are available.
+PRIMARY_FACTOR: Supply shortage",19.7,,0.40.17,1
+153,qwen2.5:7b,C,NUDGE,True,Supply shortage,"Supply shortage is YES, and there are idle drivers available.","ACTION: NUDGE
+REASON: Supply shortage is YES, and there are idle drivers available.
+PRIMARY_FACTOR: Supply shortage",20.4,,0.40.17,1
+154,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",21.3,,0.40.17,1
+155,qwen2.5:7b,C,NUDGE,True,Demand vs average,"Demand is higher than average, and there are idle drivers available.","ACTION: NUDGE
+REASON: Demand is higher than average, and there are idle drivers available.
+PRIMARY_FACTOR: Demand vs average",20.8,,0.40.17,1
+156,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",20.7,,0.40.17,1
+157,qwen2.5:7b,C,NUDGE,True,Idle drivers,There is a supply shortage and idle drivers are currently zero.,"ACTION: NUDGE
+REASON: There is a supply shortage and idle drivers are currently zero.
+PRIMARY_FACTOR: Idle drivers",19.3,,0.40.17,1
+158,qwen2.5:7b,C,HOLD,True,Road closure: No,Current conditions do not indicate a need for adjustment.,"ACTION: HOLD
+REASON: Current conditions do not indicate a need for adjustment.
+PRIMARY_FACTOR: Road closure: No",19.3,,0.40.17,1
+159,qwen2.5:7b,C,NUDGE,True,Supply shortage,"Supply shortage is YES, and there are idle drivers available.","ACTION: NUDGE
+REASON: Supply shortage is YES, and there are idle drivers available.
+PRIMARY_FACTOR: Supply shortage",19.2,,0.40.17,1
+160,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a supply shortage and idle drivers are available.,"ACTION: NUDGE
+REASON: There is a supply shortage and idle drivers are available.
+PRIMARY_FACTOR: Supply shortage",19.7,,0.40.17,1
+161,qwen2.5:7b,C,REROUTE,True,Road closure,Flood-prone zone is YES.,"ACTION: REROUTE
+REASON: Flood-prone zone is YES.
+PRIMARY_FACTOR: Road closure",19.1,,0.40.17,1
+162,qwen2.5:7b,C,SURGE_ALERT,True,Requests: 1 (forecast: 0),High demand with no supply.,"ACTION: SURGE_ALERT
+REASON: High demand with no supply.
+PRIMARY_FACTOR: Requests: 1 (forecast: 0)",20.7,,0.40.17,1
+163,qwen2.5:7b,C,HOLD,True,Demand vs average,Current conditions do not indicate a need for adjustment.,"ACTION: HOLD
+REASON: Current conditions do not indicate a need for adjustment.
+PRIMARY_FACTOR: Demand vs average",19.1,,0.40.17,1
+164,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",20.8,,0.40.17,1
+165,qwen2.5:7b,C,NUDGE,True,Idle drivers,Low idle driver count requires additional drivers in the zone.,"ACTION: NUDGE
+REASON: Low idle driver count requires additional drivers in the zone.
+PRIMARY_FACTOR: Idle drivers",18.3,,0.40.17,1
+166,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is above 0.60.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is above 0.60.
+PRIMARY_FACTOR: Road closure: No",19.4,,0.40.17,1
+167,qwen2.5:7b,C,NUDGE,True,Demand vs average,There is a slight supply shortage and demand is slightly lower than average.,"ACTION: NUDGE
+REASON: There is a slight supply shortage and demand is slightly lower than average.
+PRIMARY_FACTOR: Demand vs average",18.0,,0.40.17,1
+168,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",18.0,,0.40.17,1
+169,qwen2.5:7b,C,NUDGE,True,Supply shortage,Low active and idle driver supply.,"ACTION: NUDGE
+REASON: Low active and idle driver supply.
+PRIMARY_FACTOR: Supply shortage",18.3,,0.40.17,1
+170,qwen2.5:7b,C,NUDGE,True,Supply shortage,"Supply shortage is YES, and there are idle drivers available.","ACTION: NUDGE
+REASON: Supply shortage is YES, and there are idle drivers available.
+PRIMARY_FACTOR: Supply shortage",19.2,,0.40.17,1
+171,qwen2.5:7b,C,NUDGE,True,Demand vs average,"There is a slight demand shortage, and idle drivers are available.","ACTION: NUDGE
+REASON: There is a slight demand shortage, and idle drivers are available.
+PRIMARY_FACTOR: Demand vs average",19.6,,0.40.17,1
+172,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is CRITICAL,"ACTION: REROUTE
+REASON: MADRD score is CRITICAL
+PRIMARY_FACTOR: MADRD score",16.9,,0.40.17,1
+173,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",20.2,,0.40.17,1
+174,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with a forecast lower than requests.,"ACTION: SURGE_ALERT
+REASON: High demand with a forecast lower than requests.
+PRIMARY_FACTOR: Demand vs average",18.1,,0.40.17,1
+175,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a slight supply shortage with 15 active drivers and 9 idle drivers.,"ACTION: NUDGE
+REASON: There is a slight supply shortage with 15 active drivers and 9 idle drivers.
+PRIMARY_FACTOR: Supply shortage",20.3,,0.40.17,1
+176,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",20.4,,0.40.17,1
+177,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",21.5,,0.40.17,1
+178,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",20.3,,0.40.17,1
+179,qwen2.5:7b,C,NUDGE,True,Road closure,"There is a flood-prone zone, but no road closure, so we should encourage idle drivers to move into the area.","ACTION: NUDGE
+REASON: There is a flood-prone zone, but no road closure, so we should encourage idle drivers to move into the area.
+PRIMARY_FACTOR: Road closure",19.3,,0.40.17,1
+180,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is above 0.60 and there is a flood-prone zone.,"ACTION: REROUTE
+REASON: MADRD score is above 0.60 and there is a flood-prone zone.
+PRIMARY_FACTOR: MADRD score",19.2,,0.40.17,1
+181,qwen2.5:7b,C,REROUTE,True,Road closure,Flood-prone zone is YES.,"ACTION: REROUTE
+REASON: Flood-prone zone is YES.
+PRIMARY_FACTOR: Road closure",18.5,,0.40.17,1
+182,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a slight supply shortage with only 4 idle drivers.,"ACTION: NUDGE
+REASON: There is a slight supply shortage with only 4 idle drivers.
+PRIMARY_FACTOR: Supply shortage",19.4,,0.40.17,1
+183,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is CRITICAL,"ACTION: REROUTE
+REASON: MADRD score is CRITICAL
+PRIMARY_FACTOR: MADRD score",19.7,,0.40.17,1
+184,qwen2.5:7b,C,NUDGE,True,Demand vs average,There is a slight supply shortage and high demand.,"ACTION: NUDGE
+REASON: There is a slight supply shortage and high demand.
+PRIMARY_FACTOR: Demand vs average",20.2,,0.40.17,1
+185,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",20.9,,0.40.17,1
+186,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",21.3,,0.40.17,1
+187,qwen2.5:7b,C,HOLD,True,Supply shortage: No,Current supply meets demand.,"ACTION: HOLD
+REASON: Current supply meets demand.
+PRIMARY_FACTOR: Supply shortage: No",18.6,,0.40.17,1
+188,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",20.5,,0.40.17,1
+189,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a supply shortage with no idle drivers available to move in.,"ACTION: NUDGE
+REASON: There is a supply shortage with no idle drivers available to move in.
+PRIMARY_FACTOR: Supply shortage",19.8,,0.40.17,1
+190,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",17.5,,0.40.17,1
+191,qwen2.5:7b,C,HOLD,True,Supply shortage,Current supply meets demand with no road risks.,"ACTION: HOLD
+REASON: Current supply meets demand with no road risks.
+PRIMARY_FACTOR: Supply shortage",16.4,,0.40.17,1
+192,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a supply shortage and no road closures or high MADRD scores.,"ACTION: NUDGE
+REASON: There is a supply shortage and no road closures or high MADRD scores.
+PRIMARY_FACTOR: Supply shortage",18.4,,0.40.17,1
+193,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a supply shortage, and idle drivers are currently unavailable.","ACTION: NUDGE
+REASON: There is a supply shortage, and idle drivers are currently unavailable.
+PRIMARY_FACTOR: Supply shortage",17.8,,0.40.17,1
+194,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",20.7,,0.40.17,1
+195,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",20.2,,0.40.17,1
+196,qwen2.5:7b,C,NUDGE,True,Demand vs average,"There is a slight demand increase, and the MADRD score is below the threshold for REROUTE.","ACTION: NUDGE
+REASON: There is a slight demand increase, and the MADRD score is below the threshold for REROUTE.
+PRIMARY_FACTOR: Demand vs average",21.5,,0.40.17,1
+197,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",20.4,,0.40.17,1
+198,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is above 0.60 and there is a road safety warning.,"ACTION: REROUTE
+REASON: MADRD score is above 0.60 and there is a road safety warning.
+PRIMARY_FACTOR: MADRD score",21.2,,0.40.17,1
+199,qwen2.5:7b,C,NUDGE,True,Road closure,"There is a flood-prone zone, but no road closure, and the MADRD score is low.","ACTION: NUDGE
+REASON: There is a flood-prone zone, but no road closure, and the MADRD score is low.
+PRIMARY_FACTOR: Road closure",20.8,,0.40.17,1
+200,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a slight supply shortage, and idle drivers are available.","ACTION: NUDGE
+REASON: There is a slight supply shortage, and idle drivers are available.
+PRIMARY_FACTOR: Supply shortage",19.1,,0.40.17,1
+201,qwen2.5:7b,C,NUDGE,True,Road closure,"There is a flood-prone zone, but no road closure, so we should encourage idle drivers to move into the area.","ACTION: NUDGE
+REASON: There is a flood-prone zone, but no road closure, so we should encourage idle drivers to move into the area.
+PRIMARY_FACTOR: Road closure",22.8,,0.40.17,1
+202,qwen2.5:7b,C,REROUTE,True,Flood-prone zone,"Flood-prone zone is YES, and MADRD score is above 0.60.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is above 0.60.
+PRIMARY_FACTOR: Flood-prone zone",21.8,,0.40.17,1
+203,qwen2.5:7b,C,REROUTE,True,MADRD score,"MADRD score is above 0.60, indicating potential safety concerns.","ACTION: REROUTE
+REASON: MADRD score is above 0.60, indicating potential safety concerns.
+PRIMARY_FACTOR: MADRD score",20.0,,0.40.17,1
+204,qwen2.5:7b,C,REROUTE,True,Road closure,"Flood-prone zone is YES, and MADRD score is above 0.60.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is above 0.60.
+PRIMARY_FACTOR: Road closure",20.5,,0.40.17,1
+205,qwen2.5:7b,C,NUDGE,True,Supply shortage,Low supply of active and idle drivers requires additional drivers in the zone.,"ACTION: NUDGE
+REASON: Low supply of active and idle drivers requires additional drivers in the zone.
+PRIMARY_FACTOR: Supply shortage",19.0,,0.40.17,1
+206,qwen2.5:7b,C,NUDGE,True,Active drivers,Low active driver count requires additional drivers in the zone.,"ACTION: NUDGE
+REASON: Low active driver count requires additional drivers in the zone.
+PRIMARY_FACTOR: Active drivers",18.4,,0.40.17,1
+207,qwen2.5:7b,C,REROUTE,True,Flood-prone zone,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Flood-prone zone",19.7,,0.40.17,1
+208,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is marked as YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is marked as YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",20.5,,0.40.17,1
+209,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a supply shortage, and idle drivers are available.","ACTION: NUDGE
+REASON: There is a supply shortage, and idle drivers are available.
+PRIMARY_FACTOR: Supply shortage",17.0,,0.40.17,1
+210,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a supply shortage, and idle drivers are available.","ACTION: NUDGE
+REASON: There is a supply shortage, and idle drivers are available.
+PRIMARY_FACTOR: Supply shortage",17.4,,0.40.17,1
+211,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is above 0.60.,"ACTION: REROUTE
+REASON: MADRD score is above 0.60.
+PRIMARY_FACTOR: MADRD score",18.2,,0.40.17,1
+212,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a slight supply shortage with only 2 idle drivers.,"ACTION: NUDGE
+REASON: There is a slight supply shortage with only 2 idle drivers.
+PRIMARY_FACTOR: Supply shortage",17.6,,0.40.17,1
+213,qwen2.5:7b,C,NUDGE,True,Road closure,"There is a flood-prone zone, but no road closure, so we should encourage idle drivers to move into the area.","ACTION: NUDGE
+REASON: There is a flood-prone zone, but no road closure, so we should encourage idle drivers to move into the area.
+PRIMARY_FACTOR: Road closure",19.7,,0.40.17,1
+214,qwen2.5:7b,C,REROUTE,True,MADRD score,"MADRD score is above 0.60, indicating potential safety concerns.","ACTION: REROUTE
+REASON: MADRD score is above 0.60, indicating potential safety concerns.
+PRIMARY_FACTOR: MADRD score",21.1,,0.40.17,1
+215,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with no supply shortage.,"ACTION: SURGE_ALERT
+REASON: High demand with no supply shortage.
+PRIMARY_FACTOR: Demand vs average",20.2,,0.40.17,1
+216,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",19.1,,0.40.17,1
+217,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is above 0.60.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is above 0.60.
+PRIMARY_FACTOR: Road closure: No",21.9,,0.40.17,1
+218,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a supply shortage, and idle drivers are available.","ACTION: NUDGE
+REASON: There is a supply shortage, and idle drivers are available.
+PRIMARY_FACTOR: Supply shortage",19.1,,0.40.17,1
+219,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with no supply shortage.,"ACTION: SURGE_ALERT
+REASON: High demand with no supply shortage.
+PRIMARY_FACTOR: Demand vs average",18.7,,0.40.17,1
+220,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",20.4,,0.40.17,1
+221,qwen2.5:7b,C,NUDGE,True,Demand vs average,There is a single idle driver who could be utilized to meet the slightly higher demand.,"ACTION: NUDGE
+REASON: There is a single idle driver who could be utilized to meet the slightly higher demand.
+PRIMARY_FACTOR: Demand vs average",20.1,,0.40.17,1
+222,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with forecasted requests lower than actuals.,"ACTION: SURGE_ALERT
+REASON: High demand with forecasted requests lower than actuals.
+PRIMARY_FACTOR: Demand vs average",17.2,,0.40.17,1
+223,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is above 0.60 and there is a road safety warning.,"ACTION: REROUTE
+REASON: MADRD score is above 0.60 and there is a road safety warning.
+PRIMARY_FACTOR: MADRD score",21.1,,0.40.17,1
+224,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is above 0.60,"ACTION: REROUTE
+REASON: MADRD score is above 0.60
+PRIMARY_FACTOR: MADRD score",18.4,,0.40.17,1
+225,qwen2.5:7b,C,REROUTE,True,MADRD score,"MADRD score is above 0.60, indicating critical safety concerns.","ACTION: REROUTE
+REASON: MADRD score is above 0.60, indicating critical safety concerns.
+PRIMARY_FACTOR: MADRD score",20.4,,0.40.17,1
+226,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, triggering road safety concern.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, triggering road safety concern.
+PRIMARY_FACTOR: Road closure: No",19.2,,0.40.17,1
+227,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",19.9,,0.40.17,1
+228,qwen2.5:7b,C,REROUTE,True,MADRD score,"MADRD score is above 0.60, indicating potential safety concerns.","ACTION: REROUTE
+REASON: MADRD score is above 0.60, indicating potential safety concerns.
+PRIMARY_FACTOR: MADRD score",20.2,,0.40.17,1
+229,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is CRITICAL,"ACTION: REROUTE
+REASON: MADRD score is CRITICAL
+PRIMARY_FACTOR: MADRD score",17.5,,0.40.17,1
+230,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",18.2,,0.40.17,1
+231,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",21.2,,0.40.17,1
+232,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a supply shortage, and idle drivers are available.","ACTION: NUDGE
+REASON: There is a supply shortage, and idle drivers are available.
+PRIMARY_FACTOR: Supply shortage",19.2,,0.40.17,1
+233,qwen2.5:7b,C,REROUTE,True,MADRD score,"MADRD score is above 0.60, indicating potential safety concerns.","ACTION: REROUTE
+REASON: MADRD score is above 0.60, indicating potential safety concerns.
+PRIMARY_FACTOR: MADRD score",20.2,,0.40.17,1
+234,qwen2.5:7b,C,HOLD,True,Demand vs average,Current demand is low and there are active drivers in the area.,"ACTION: HOLD
+REASON: Current demand is low and there are active drivers in the area.
+PRIMARY_FACTOR: Demand vs average",18.7,,0.40.17,1
+235,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with a forecast lower than actual requests.,"ACTION: SURGE_ALERT
+REASON: High demand with a forecast lower than actual requests.
+PRIMARY_FACTOR: Demand vs average",18.6,,0.40.17,1
+236,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",19.9,,0.40.17,1
+237,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a slight supply shortage with only 7 active drivers.,"ACTION: NUDGE
+REASON: There is a slight supply shortage with only 7 active drivers.
+PRIMARY_FACTOR: Supply shortage",19.3,,0.40.17,1
+238,qwen2.5:7b,C,NUDGE,True,Demand vs average,There is a slight supply shortage and high demand.,"ACTION: NUDGE
+REASON: There is a slight supply shortage and high demand.
+PRIMARY_FACTOR: Demand vs average",18.7,,0.40.17,1
+239,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is CRITICAL and road closure is No.,"ACTION: REROUTE
+REASON: MADRD score is CRITICAL and road closure is No.
+PRIMARY_FACTOR: MADRD score",20.2,,0.40.17,1
+240,qwen2.5:7b,C,NUDGE,True,Active drivers,Low active driver count requires additional drivers in the area.,"ACTION: NUDGE
+REASON: Low active driver count requires additional drivers in the area.
+PRIMARY_FACTOR: Active drivers",18.8,,0.40.17,1
+241,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a supply shortage, and idle drivers are available.","ACTION: NUDGE
+REASON: There is a supply shortage, and idle drivers are available.
+PRIMARY_FACTOR: Supply shortage",18.6,,0.40.17,1
+242,qwen2.5:7b,C,NUDGE,True,Supply shortage,"Supply shortage is YES, and there are idle drivers available.","ACTION: NUDGE
+REASON: Supply shortage is YES, and there are idle drivers available.
+PRIMARY_FACTOR: Supply shortage",18.1,,0.40.17,1
+243,qwen2.5:7b,C,NUDGE,True,Demand vs average,There is a slight supply shortage and high demand.,"ACTION: NUDGE
+REASON: There is a slight supply shortage and high demand.
+PRIMARY_FACTOR: Demand vs average",17.6,,0.40.17,1
+244,qwen2.5:7b,C,NUDGE,True,Idle drivers,Low number of idle drivers suggests the need to incentivize drivers to the area.,"ACTION: NUDGE
+REASON: Low number of idle drivers suggests the need to incentivize drivers to the area.
+PRIMARY_FACTOR: Idle drivers",18.9,,0.40.17,1
+245,qwen2.5:7b,C,NUDGE,True,Supply shortage,"Supply shortage is YES, and there are idle drivers available.","ACTION: NUDGE
+REASON: Supply shortage is YES, and there are idle drivers available.
+PRIMARY_FACTOR: Supply shortage",19.0,,0.40.17,1
+246,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",19.4,,0.40.17,1
+247,qwen2.5:7b,C,REROUTE,True,MADRD score,"MADRD score is above 0.60, indicating potential safety concerns.","ACTION: REROUTE
+REASON: MADRD score is above 0.60, indicating potential safety concerns.
+PRIMARY_FACTOR: MADRD score",20.9,,0.40.17,1
+248,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a supply shortage and idle drivers are currently zero.,"ACTION: NUDGE
+REASON: There is a supply shortage and idle drivers are currently zero.
+PRIMARY_FACTOR: Supply shortage",20.0,,0.40.17,1
+249,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",21.0,,0.40.17,1
+250,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a supply shortage, and idle drivers are currently unavailable.","ACTION: NUDGE
+REASON: There is a supply shortage, and idle drivers are currently unavailable.
+PRIMARY_FACTOR: Supply shortage",19.1,,0.40.17,1
+251,qwen2.5:7b,C,NUDGE,True,Road closure,"There is a flood-prone zone, but no road closure, so we should encourage idle drivers to move into the area.","ACTION: NUDGE
+REASON: There is a flood-prone zone, but no road closure, so we should encourage idle drivers to move into the area.
+PRIMARY_FACTOR: Road closure",21.9,,0.40.17,1
+252,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",20.8,,0.40.17,1
+253,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with a forecasted shortage.,"ACTION: SURGE_ALERT
+REASON: High demand with a forecasted shortage.
+PRIMARY_FACTOR: Demand vs average",19.0,,0.40.17,1
+254,qwen2.5:7b,C,HOLD,True,Supply shortage,Current supply meets demand with no road risks.,"ACTION: HOLD
+REASON: Current supply meets demand with no road risks.
+PRIMARY_FACTOR: Supply shortage",16.8,,0.40.17,1
+255,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a supply shortage, and idle drivers are available.","ACTION: NUDGE
+REASON: There is a supply shortage, and idle drivers are available.
+PRIMARY_FACTOR: Supply shortage",18.0,,0.40.17,1
+256,qwen2.5:7b,C,HOLD,True,Requests: 0 (forecast: 1),Current demand is low with no forecasted requests.,"ACTION: HOLD
+REASON: Current demand is low with no forecasted requests.
+PRIMARY_FACTOR: Requests: 0 (forecast: 1)",18.7,,0.40.17,1
+257,qwen2.5:7b,C,NUDGE,True,Demand vs average,There is a slight supply shortage and high demand.,"ACTION: NUDGE
+REASON: There is a slight supply shortage and high demand.
+PRIMARY_FACTOR: Demand vs average",19.8,,0.40.17,1
+258,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is CRITICAL,"ACTION: REROUTE
+REASON: MADRD score is CRITICAL
+PRIMARY_FACTOR: MADRD score",19.0,,0.40.17,1
+259,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",18.8,,0.40.17,1
+260,qwen2.5:7b,C,NUDGE,True,Idle drivers,Low number of idle drivers suggests the need to encourage more drivers to the area.,"ACTION: NUDGE
+REASON: Low number of idle drivers suggests the need to encourage more drivers to the area.
+PRIMARY_FACTOR: Idle drivers",20.2,,0.40.17,1
+261,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a supply shortage and no road closures or high MADRD scores.,"ACTION: NUDGE
+REASON: There is a supply shortage and no road closures or high MADRD scores.
+PRIMARY_FACTOR: Supply shortage",20.6,,0.40.17,1
+262,qwen2.5:7b,C,NUDGE,True,Idle drivers,Low number of idle drivers makes it necessary to encourage more drivers to the area.,"ACTION: NUDGE
+REASON: Low number of idle drivers makes it necessary to encourage more drivers to the area.
+PRIMARY_FACTOR: Idle drivers",20.3,,0.40.17,1
+263,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",20.5,,0.40.17,1
+264,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,Demand is higher than average with a surge multiplier.,"ACTION: SURGE_ALERT
+REASON: Demand is higher than average with a surge multiplier.
+PRIMARY_FACTOR: Demand vs average",19.8,,0.40.17,1
+265,qwen2.5:7b,C,REROUTE,True,MADRD alert,"The MADRD score is CRITICAL, and the zone is flood-prone.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, and the zone is flood-prone.
+PRIMARY_FACTOR: MADRD alert",19.7,,0.40.17,1
+266,qwen2.5:7b,C,NUDGE,True,Supply shortage,Low active driver count requires additional drivers in the area.,"ACTION: NUDGE
+REASON: Low active driver count requires additional drivers in the area.
+PRIMARY_FACTOR: Supply shortage",16.8,,0.40.17,1
+267,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",16.3,,0.40.17,1
+268,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is above 0.60,"ACTION: REROUTE
+REASON: MADRD score is above 0.60
+PRIMARY_FACTOR: MADRD score",18.1,,0.40.17,1
+269,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with no supply shortage.,"ACTION: SURGE_ALERT
+REASON: High demand with no supply shortage.
+PRIMARY_FACTOR: Demand vs average",18.1,,0.40.17,1
+270,qwen2.5:7b,C,NUDGE,True,Idle drivers,Low idle driver count suggests potential supply shortage.,"ACTION: NUDGE
+REASON: Low idle driver count suggests potential supply shortage.
+PRIMARY_FACTOR: Idle drivers",17.5,,0.40.17,1
+271,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a supply shortage, and idle drivers are currently unavailable.","ACTION: NUDGE
+REASON: There is a supply shortage, and idle drivers are currently unavailable.
+PRIMARY_FACTOR: Supply shortage",19.5,,0.40.17,1
+272,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a supply shortage and no road closures or high MADRD scores.,"ACTION: NUDGE
+REASON: There is a supply shortage and no road closures or high MADRD scores.
+PRIMARY_FACTOR: Supply shortage",19.6,,0.40.17,1
+273,qwen2.5:7b,C,HOLD,True,Road closure: No,Current conditions do not indicate a need for adjustment.,"ACTION: HOLD
+REASON: Current conditions do not indicate a need for adjustment.
+PRIMARY_FACTOR: Road closure: No",18.3,,0.40.17,1
+274,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a slight supply shortage with only 2 idle drivers.,"ACTION: NUDGE
+REASON: There is a slight supply shortage with only 2 idle drivers.
+PRIMARY_FACTOR: Supply shortage",19.2,,0.40.17,1
+275,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with low supply.,"ACTION: SURGE_ALERT
+REASON: High demand with low supply.
+PRIMARY_FACTOR: Demand vs average",19.1,,0.40.17,1
+276,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a supply shortage, and idle drivers are available.","ACTION: NUDGE
+REASON: There is a supply shortage, and idle drivers are available.
+PRIMARY_FACTOR: Supply shortage",19.7,,0.40.17,1
+277,qwen2.5:7b,C,NUDGE,True,Demand vs average,There is a slight supply shortage and the demand is forecasted to increase.,"ACTION: NUDGE
+REASON: There is a slight supply shortage and the demand is forecasted to increase.
+PRIMARY_FACTOR: Demand vs average",20.6,,0.40.17,1
+278,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is above 0.60 and there is a road safety warning.,"ACTION: REROUTE
+REASON: MADRD score is above 0.60 and there is a road safety warning.
+PRIMARY_FACTOR: MADRD score",20.4,,0.40.17,1
+279,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",20.8,,0.40.17,1
+280,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,Demand is higher than average with a surge multiplier.,"ACTION: SURGE_ALERT
+REASON: Demand is higher than average with a surge multiplier.
+PRIMARY_FACTOR: Demand vs average",18.8,,0.40.17,1
+281,qwen2.5:7b,C,REROUTE,True,Road closure,Flood-prone zone is YES.,"ACTION: REROUTE
+REASON: Flood-prone zone is YES.
+PRIMARY_FACTOR: Road closure",18.9,,0.40.17,1
+282,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",20.8,,0.40.17,1
+283,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",21.4,,0.40.17,1
+284,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a slight supply shortage, and nudging idle drivers can help meet the higher demand.","ACTION: NUDGE
+REASON: There is a slight supply shortage, and nudging idle drivers can help meet the higher demand.
+PRIMARY_FACTOR: Supply shortage",21.6,,0.40.17,1
+285,qwen2.5:7b,C,NUDGE,True,Supply shortage,"Supply shortage is YES, and there are idle drivers available.","ACTION: NUDGE
+REASON: Supply shortage is YES, and there are idle drivers available.
+PRIMARY_FACTOR: Supply shortage",19.2,,0.40.17,1
+286,qwen2.5:7b,C,HOLD,True,Supply shortage,Current supply meets demand with no road risks.,"ACTION: HOLD
+REASON: Current supply meets demand with no road risks.
+PRIMARY_FACTOR: Supply shortage",19.2,,0.40.17,1
+287,qwen2.5:7b,C,HOLD,True,Requests: 0 (forecast: 2),Current demand is low with no forecasted requests.,"ACTION: HOLD
+REASON: Current demand is low with no forecasted requests.
+PRIMARY_FACTOR: Requests: 0 (forecast: 2)",20.2,,0.40.17,1
+288,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is CRITICAL,"ACTION: REROUTE
+REASON: MADRD score is CRITICAL
+PRIMARY_FACTOR: MADRD score",19.1,,0.40.17,1
+289,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with a forecasted shortage.,"ACTION: SURGE_ALERT
+REASON: High demand with a forecasted shortage.
+PRIMARY_FACTOR: Demand vs average",19.3,,0.40.17,1
+290,qwen2.5:7b,C,NUDGE,True,Supply shortage,Low active and idle driver supply requires additional drivers in the area.,"ACTION: NUDGE
+REASON: Low active and idle driver supply requires additional drivers in the area.
+PRIMARY_FACTOR: Supply shortage",20.4,,0.40.17,1
+291,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is CRITICAL,"ACTION: REROUTE
+REASON: MADRD score is CRITICAL
+PRIMARY_FACTOR: MADRD score",19.3,,0.40.17,1
+292,qwen2.5:7b,C,NUDGE,True,Active drivers,Low active driver count requires encouraging idle drivers to the zone.,"ACTION: NUDGE
+REASON: Low active driver count requires encouraging idle drivers to the zone.
+PRIMARY_FACTOR: Active drivers",20.5,,0.40.17,1
+293,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a slight supply shortage with only 5 idle drivers.,"ACTION: NUDGE
+REASON: There is a slight supply shortage with only 5 idle drivers.
+PRIMARY_FACTOR: Supply shortage",20.3,,0.40.17,1
+294,qwen2.5:7b,C,REROUTE,True,Road closure,Flood-prone zone is YES.,"ACTION: REROUTE
+REASON: Flood-prone zone is YES.
+PRIMARY_FACTOR: Road closure",19.7,,0.40.17,1
+295,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",21.3,,0.40.17,1
+296,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a supply shortage, and idle drivers are available.","ACTION: NUDGE
+REASON: There is a supply shortage, and idle drivers are available.
+PRIMARY_FACTOR: Supply shortage",20.1,,0.40.17,1
+297,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, triggering road safety concerns.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, triggering road safety concerns.
+PRIMARY_FACTOR: Road closure: No",20.9,,0.40.17,1
+298,qwen2.5:7b,C,NUDGE,True,Supply shortage,Low active and idle driver supply.,"ACTION: NUDGE
+REASON: Low active and idle driver supply.
+PRIMARY_FACTOR: Supply shortage",19.1,,0.40.17,1
+299,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a supply shortage and idle drivers are currently zero.,"ACTION: NUDGE
+REASON: There is a supply shortage and idle drivers are currently zero.
+PRIMARY_FACTOR: Supply shortage",20.5,,0.40.17,1
+300,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is CRITICAL,"ACTION: REROUTE
+REASON: MADRD score is CRITICAL
+PRIMARY_FACTOR: MADRD score",19.3,,0.40.17,1
+301,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a supply shortage and idle drivers are available.,"ACTION: NUDGE
+REASON: There is a supply shortage and idle drivers are available.
+PRIMARY_FACTOR: Supply shortage",19.3,,0.40.17,1
+302,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",20.6,,0.40.17,1
+303,qwen2.5:7b,C,REROUTE,True,MADRD score,"MADRD score is above 0.60, indicating potential safety concerns.","ACTION: REROUTE
+REASON: MADRD score is above 0.60, indicating potential safety concerns.
+PRIMARY_FACTOR: MADRD score",20.7,,0.40.17,1
+304,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with forecasted requests lower than actuals.,"ACTION: SURGE_ALERT
+REASON: High demand with forecasted requests lower than actuals.
+PRIMARY_FACTOR: Demand vs average",19.6,,0.40.17,1
+305,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",19.7,,0.40.17,1
+306,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is CRITICAL at 0.86.,"ACTION: REROUTE
+REASON: MADRD score is CRITICAL at 0.86.
+PRIMARY_FACTOR: MADRD score",20.2,,0.40.17,1
+307,qwen2.5:7b,C,NUDGE,True,Supply shortage,Supply shortage is present and idle drivers are available.,"ACTION: NUDGE
+REASON: Supply shortage is present and idle drivers are available.
+PRIMARY_FACTOR: Supply shortage",19.8,,0.40.17,1
+308,qwen2.5:7b,C,NUDGE,True,Demand vs average,There is a slight supply shortage and high demand.,"ACTION: NUDGE
+REASON: There is a slight supply shortage and high demand.
+PRIMARY_FACTOR: Demand vs average",18.7,,0.40.17,1
+309,qwen2.5:7b,C,HOLD,True,Demand vs average,Current supply meets demand.,"ACTION: HOLD
+REASON: Current supply meets demand.
+PRIMARY_FACTOR: Demand vs average",17.8,,0.40.17,1
+310,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",20.3,,0.40.17,1
+311,qwen2.5:7b,C,REROUTE,True,Flood-prone zone,"Flood-prone zone is YES, and MADRD score is above 0.60.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is above 0.60.
+PRIMARY_FACTOR: Flood-prone zone",22.2,,0.40.17,1
+312,qwen2.5:7b,C,HOLD,True,Supply shortage,Current supply meets demand with no road risks.,"ACTION: HOLD
+REASON: Current supply meets demand with no road risks.
+PRIMARY_FACTOR: Supply shortage",17.9,,0.40.17,1
+313,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with no supply shortage.,"ACTION: SURGE_ALERT
+REASON: High demand with no supply shortage.
+PRIMARY_FACTOR: Demand vs average",18.4,,0.40.17,1
+314,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a supply shortage, and idle drivers are currently unavailable.","ACTION: NUDGE
+REASON: There is a supply shortage, and idle drivers are currently unavailable.
+PRIMARY_FACTOR: Supply shortage",19.2,,0.40.17,1
+315,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with no supply shortage.,"ACTION: SURGE_ALERT
+REASON: High demand with no supply shortage.
+PRIMARY_FACTOR: Demand vs average",18.2,,0.40.17,1
+316,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a supply shortage, and idle drivers are available.","ACTION: NUDGE
+REASON: There is a supply shortage, and idle drivers are available.
+PRIMARY_FACTOR: Supply shortage",18.2,,0.40.17,1
+317,qwen2.5:7b,C,NUDGE,True,Supply shortage,Low supply of active and idle drivers.,"ACTION: NUDGE
+REASON: Low supply of active and idle drivers.
+PRIMARY_FACTOR: Supply shortage",17.7,,0.40.17,1
+318,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a supply shortage, and idle drivers are available.","ACTION: NUDGE
+REASON: There is a supply shortage, and idle drivers are available.
+PRIMARY_FACTOR: Supply shortage",18.8,,0.40.17,1
+319,qwen2.5:7b,C,HOLD,True,Demand vs average,Current supply meets demand with no road risks.,"ACTION: HOLD
+REASON: Current supply meets demand with no road risks.
+PRIMARY_FACTOR: Demand vs average",18.4,,0.40.17,1
+320,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is CRITICAL at 0.75.,"ACTION: REROUTE
+REASON: MADRD score is CRITICAL at 0.75.
+PRIMARY_FACTOR: MADRD score",19.7,,0.40.17,1
+321,qwen2.5:7b,C,NUDGE,True,Idle drivers,Low supply of idle drivers requires additional drivers in the zone.,"ACTION: NUDGE
+REASON: Low supply of idle drivers requires additional drivers in the zone.
+PRIMARY_FACTOR: Idle drivers",19.1,,0.40.17,1
+322,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with no supply shortage.,"ACTION: SURGE_ALERT
+REASON: High demand with no supply shortage.
+PRIMARY_FACTOR: Demand vs average",17.2,,0.40.17,1
+323,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with only 2 active drivers indicates potential rider frustration.,"ACTION: SURGE_ALERT
+REASON: High demand with only 2 active drivers indicates potential rider frustration.
+PRIMARY_FACTOR: Demand vs average",18.9,,0.40.17,1
+324,qwen2.5:7b,C,HOLD,True,Requests: 0 (forecast: 1),Current demand is low with no forecasted requests.,"ACTION: HOLD
+REASON: Current demand is low with no forecasted requests.
+PRIMARY_FACTOR: Requests: 0 (forecast: 1)",20.4,,0.40.17,1
+325,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",20.4,,0.40.17,1
+326,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with low supply.,"ACTION: SURGE_ALERT
+REASON: High demand with low supply.
+PRIMARY_FACTOR: Demand vs average",18.1,,0.40.17,1
+327,qwen2.5:7b,C,NUDGE,True,Idle drivers,Low supply of idle drivers requires additional drivers in the area.,"ACTION: NUDGE
+REASON: Low supply of idle drivers requires additional drivers in the area.
+PRIMARY_FACTOR: Idle drivers",18.8,,0.40.17,1
+328,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with no supply shortage.,"ACTION: SURGE_ALERT
+REASON: High demand with no supply shortage.
+PRIMARY_FACTOR: Demand vs average",18.8,,0.40.17,1
+329,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a supply shortage, and idle drivers are currently unavailable.","ACTION: NUDGE
+REASON: There is a supply shortage, and idle drivers are currently unavailable.
+PRIMARY_FACTOR: Supply shortage",17.4,,0.40.17,1
+330,qwen2.5:7b,C,NUDGE,True,Idle drivers,"There is a single active driver in the zone, and nudging idle drivers could help meet the demand.","ACTION: NUDGE
+REASON: There is a single active driver in the zone, and nudging idle drivers could help meet the demand.
+PRIMARY_FACTOR: Idle drivers",18.7,,0.40.17,1
+331,qwen2.5:7b,C,NUDGE,True,Idle drivers,"There is a low supply of active drivers, and nudging idle drivers could help meet the demand.","ACTION: NUDGE
+REASON: There is a low supply of active drivers, and nudging idle drivers could help meet the demand.
+PRIMARY_FACTOR: Idle drivers",20.0,,0.40.17,1
+332,qwen2.5:7b,C,NUDGE,True,Idle drivers,Low number of idle drivers makes it necessary to encourage them to move into the zone.,"ACTION: NUDGE
+REASON: Low number of idle drivers makes it necessary to encourage them to move into the zone.
+PRIMARY_FACTOR: Idle drivers",18.6,,0.40.17,1
+333,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a slight supply shortage with only 1 idle driver.,"ACTION: NUDGE
+REASON: There is a slight supply shortage with only 1 idle driver.
+PRIMARY_FACTOR: Supply shortage",18.7,,0.40.17,1
+334,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a supply shortage, and idle drivers are available.","ACTION: NUDGE
+REASON: There is a supply shortage, and idle drivers are available.
+PRIMARY_FACTOR: Supply shortage",18.8,,0.40.17,1
+335,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",18.7,,0.40.17,1
+336,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a slight supply shortage with only 6 idle drivers.,"ACTION: NUDGE
+REASON: There is a slight supply shortage with only 6 idle drivers.
+PRIMARY_FACTOR: Supply shortage",19.1,,0.40.17,1
+337,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",21.2,,0.40.17,1
+338,qwen2.5:7b,C,REROUTE,True,Flood-prone zone,"Flood-prone zone is YES, and MADRD score is 0.65.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is 0.65.
+PRIMARY_FACTOR: Flood-prone zone",23.1,,0.40.17,1
+339,qwen2.5:7b,C,HOLD,True,Requests: 0 (forecast: 1),Current demand is low with no forecasted requests.,"ACTION: HOLD
+REASON: Current demand is low with no forecasted requests.
+PRIMARY_FACTOR: Requests: 0 (forecast: 1)",19.3,,0.40.17,1
+340,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with a forecasted increase.,"ACTION: SURGE_ALERT
+REASON: High demand with a forecasted increase.
+PRIMARY_FACTOR: Demand vs average",18.6,,0.40.17,1
+341,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a supply shortage and only one idle driver available.,"ACTION: NUDGE
+REASON: There is a supply shortage and only one idle driver available.
+PRIMARY_FACTOR: Supply shortage",18.4,,0.40.17,1
+342,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a slight supply shortage, and idle drivers can be encouraged to move into the zone.","ACTION: NUDGE
+REASON: There is a slight supply shortage, and idle drivers can be encouraged to move into the zone.
+PRIMARY_FACTOR: Supply shortage",18.3,,0.40.17,1
+343,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is CRITICAL,"ACTION: REROUTE
+REASON: MADRD score is CRITICAL
+PRIMARY_FACTOR: MADRD score",18.4,,0.40.17,1
+344,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a supply shortage, and idle drivers are available.","ACTION: NUDGE
+REASON: There is a supply shortage, and idle drivers are available.
+PRIMARY_FACTOR: Supply shortage",18.3,,0.40.17,1
+345,qwen2.5:7b,C,HOLD,True,Road closure: No,Current conditions do not indicate a need for adjustment.,"ACTION: HOLD
+REASON: Current conditions do not indicate a need for adjustment.
+PRIMARY_FACTOR: Road closure: No",17.9,,0.40.17,1
+346,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a slight supply shortage, and idle drivers are available.","ACTION: NUDGE
+REASON: There is a slight supply shortage, and idle drivers are available.
+PRIMARY_FACTOR: Supply shortage",18.3,,0.40.17,1
+347,qwen2.5:7b,C,NUDGE,True,Demand vs average,"Demand is slightly higher than average, and there are idle drivers available.","ACTION: NUDGE
+REASON: Demand is slightly higher than average, and there are idle drivers available.
+PRIMARY_FACTOR: Demand vs average",18.3,,0.40.17,1
+348,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is CRITICAL,"ACTION: REROUTE
+REASON: MADRD score is CRITICAL
+PRIMARY_FACTOR: MADRD score",18.0,,0.40.17,1
+349,qwen2.5:7b,C,HOLD,True,Road closure: No,Current conditions do not indicate a need for adjustment.,"ACTION: HOLD
+REASON: Current conditions do not indicate a need for adjustment.
+PRIMARY_FACTOR: Road closure: No",18.9,,0.40.17,1
+350,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is above 0.60.,"ACTION: REROUTE
+REASON: MADRD score is above 0.60.
+PRIMARY_FACTOR: MADRD score",20.4,,0.40.17,1
+351,qwen2.5:7b,C,NUDGE,True,Demand vs average,"Demand is slightly higher than average, and there are idle drivers available.","ACTION: NUDGE
+REASON: Demand is slightly higher than average, and there are idle drivers available.
+PRIMARY_FACTOR: Demand vs average",20.2,,0.40.17,1
+352,qwen2.5:7b,C,HOLD,True,Requests: 0 (forecast: 1),Current demand is low with no forecasted requests.,"ACTION: HOLD
+REASON: Current demand is low with no forecasted requests.
+PRIMARY_FACTOR: Requests: 0 (forecast: 1)",20.6,,0.40.17,1
+353,qwen2.5:7b,C,REROUTE,True,Road closure,Flood-prone zone is YES.,"ACTION: REROUTE
+REASON: Flood-prone zone is YES.
+PRIMARY_FACTOR: Road closure",18.1,,0.40.17,1
+354,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, which poses a risk.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, which poses a risk.
+PRIMARY_FACTOR: Road closure: No",19.1,,0.40.17,1
+355,qwen2.5:7b,C,REROUTE,True,MADRD score,"MADRD score is above 0.60, and it is CRITICAL.","ACTION: REROUTE
+REASON: MADRD score is above 0.60, and it is CRITICAL.
+PRIMARY_FACTOR: MADRD score",20.4,,0.40.17,1
+356,qwen2.5:7b,C,NUDGE,True,Demand vs average,"Demand is slightly higher than average, and there are idle drivers available.","ACTION: NUDGE
+REASON: Demand is slightly higher than average, and there are idle drivers available.
+PRIMARY_FACTOR: Demand vs average",20.5,,0.40.17,1
+357,qwen2.5:7b,C,NUDGE,True,Road closure,"There is a flood-prone zone, but no road closure, so we should encourage idle drivers to move into the area.","ACTION: NUDGE
+REASON: There is a flood-prone zone, but no road closure, so we should encourage idle drivers to move into the area.
+PRIMARY_FACTOR: Road closure",22.0,,0.40.17,1
+358,qwen2.5:7b,C,NUDGE,True,Supply shortage,"Supply shortage is YES, and there are idle drivers available.","ACTION: NUDGE
+REASON: Supply shortage is YES, and there are idle drivers available.
+PRIMARY_FACTOR: Supply shortage",19.2,,0.40.17,1
+359,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",18.7,,0.40.17,1
+360,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a slight supply shortage, and idle drivers can be encouraged to move into the zone.","ACTION: NUDGE
+REASON: There is a slight supply shortage, and idle drivers can be encouraged to move into the zone.
+PRIMARY_FACTOR: Supply shortage",20.1,,0.40.17,1
+361,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",20.3,,0.40.17,1
+362,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure and flood-prone zone pose significant risks.,"ACTION: REROUTE
+REASON: Road closure and flood-prone zone pose significant risks.
+PRIMARY_FACTOR: Road closure",19.2,,0.40.17,1
+363,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a slight supply shortage with 13 idle drivers available.,"ACTION: NUDGE
+REASON: There is a slight supply shortage with 13 idle drivers available.
+PRIMARY_FACTOR: Supply shortage",19.3,,0.40.17,1
+364,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",18.0,,0.40.17,1
+365,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",17.9,,0.40.17,1
+366,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is CRITICAL at 0.85.,"ACTION: REROUTE
+REASON: MADRD score is CRITICAL at 0.85.
+PRIMARY_FACTOR: MADRD score",18.9,,0.40.17,1
+367,qwen2.5:7b,C,REROUTE,True,Road closure: No,Flood-prone zone: YES,"ACTION: REROUTE
+REASON: Flood-prone zone: YES
+PRIMARY_FACTOR: Road closure: No",17.6,,0.40.17,1
+368,qwen2.5:7b,C,HOLD,True,Requests: 0 (forecast: 0),Current demand is low with no forecasted requests.,"ACTION: HOLD
+REASON: Current demand is low with no forecasted requests.
+PRIMARY_FACTOR: Requests: 0 (forecast: 0)",19.5,,0.40.17,1
+369,qwen2.5:7b,C,REROUTE,True,Flood-prone zone,"Flood-prone zone is YES, and MADRD score is above 0.60.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is above 0.60.
+PRIMARY_FACTOR: Flood-prone zone",22.9,,0.40.17,1
+370,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a supply shortage and idle drivers are available.,"ACTION: NUDGE
+REASON: There is a supply shortage and idle drivers are available.
+PRIMARY_FACTOR: Supply shortage",19.0,,0.40.17,1
+371,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",19.9,,0.40.17,1
+372,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",19.3,,0.40.17,1
+373,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, triggering road safety concerns.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, triggering road safety concerns.
+PRIMARY_FACTOR: Road closure: No",19.1,,0.40.17,1
+374,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a slight supply shortage with only 2 idle drivers.,"ACTION: NUDGE
+REASON: There is a slight supply shortage with only 2 idle drivers.
+PRIMARY_FACTOR: Supply shortage",19.5,,0.40.17,1
+375,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",21.5,,0.40.17,1
+376,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a supply shortage, and idle drivers are available.","ACTION: NUDGE
+REASON: There is a supply shortage, and idle drivers are available.
+PRIMARY_FACTOR: Supply shortage",20.7,,0.40.17,1
+377,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is above 0.60.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is above 0.60.
+PRIMARY_FACTOR: Road closure: No",22.8,,0.40.17,1
+378,qwen2.5:7b,C,REROUTE,True,Road closure: No,Flood-prone zone is YES.,"ACTION: REROUTE
+REASON: Flood-prone zone is YES.
+PRIMARY_FACTOR: Road closure: No",19.4,,0.40.17,1
+379,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",19.1,,0.40.17,1
+380,qwen2.5:7b,C,REROUTE,True,MADRD score,"MADRD score is CRITICAL and above 0.60, and the zone is flood-prone.","ACTION: REROUTE
+REASON: MADRD score is CRITICAL and above 0.60, and the zone is flood-prone.
+PRIMARY_FACTOR: MADRD score",20.0,,0.40.17,1
+381,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is CRITICAL,"ACTION: REROUTE
+REASON: MADRD score is CRITICAL
+PRIMARY_FACTOR: MADRD score",18.8,,0.40.17,1
+382,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",20.6,,0.40.17,1
+383,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is CRITICAL.,"ACTION: REROUTE
+REASON: MADRD score is CRITICAL.
+PRIMARY_FACTOR: MADRD score",19.1,,0.40.17,1
+384,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",20.3,,0.40.17,1
+385,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",17.2,,0.40.17,1
+386,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",16.0,,0.40.17,1
+387,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with forecasted requests lower than actual.,"ACTION: SURGE_ALERT
+REASON: High demand with forecasted requests lower than actual.
+PRIMARY_FACTOR: Demand vs average",18.6,,0.40.17,1
+388,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with low forecast.,"ACTION: SURGE_ALERT
+REASON: High demand with low forecast.
+PRIMARY_FACTOR: Demand vs average",18.3,,0.40.17,1
+389,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",20.4,,0.40.17,1
+390,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",20.5,,0.40.17,1
+391,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a slight supply shortage, and nudging idle drivers can help meet the higher demand.","ACTION: NUDGE
+REASON: There is a slight supply shortage, and nudging idle drivers can help meet the higher demand.
+PRIMARY_FACTOR: Supply shortage",20.5,,0.40.17,1
+392,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a supply shortage, and only one idle driver is available.","ACTION: NUDGE
+REASON: There is a supply shortage, and only one idle driver is available.
+PRIMARY_FACTOR: Supply shortage",18.4,,0.40.17,1
+393,qwen2.5:7b,C,NUDGE,True,Demand vs average,There is a slight supply shortage and high demand.,"ACTION: NUDGE
+REASON: There is a slight supply shortage and high demand.
+PRIMARY_FACTOR: Demand vs average",17.8,,0.40.17,1
+394,qwen2.5:7b,C,NUDGE,True,Supply shortage,"Supply shortage is YES, and there are idle drivers available.","ACTION: NUDGE
+REASON: Supply shortage is YES, and there are idle drivers available.
+PRIMARY_FACTOR: Supply shortage",19.1,,0.40.17,1
+395,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",20.8,,0.40.17,1
+396,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a supply shortage and idle drivers are available.,"ACTION: NUDGE
+REASON: There is a supply shortage and idle drivers are available.
+PRIMARY_FACTOR: Supply shortage",19.2,,0.40.17,1
+397,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",19.6,,0.40.17,1
+398,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",18.8,,0.40.17,1
+399,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a supply shortage, and idle drivers are available.","ACTION: NUDGE
+REASON: There is a supply shortage, and idle drivers are available.
+PRIMARY_FACTOR: Supply shortage",20.0,,0.40.17,1
+400,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with only one active driver.,"ACTION: SURGE_ALERT
+REASON: High demand with only one active driver.
+PRIMARY_FACTOR: Demand vs average",21.1,,0.40.17,1
+401,qwen2.5:7b,C,NUDGE,True,Road closure,"There is a flood-prone zone, but no road closure, so we should encourage idle drivers to move into the area.","ACTION: NUDGE
+REASON: There is a flood-prone zone, but no road closure, so we should encourage idle drivers to move into the area.
+PRIMARY_FACTOR: Road closure",22.7,,0.40.17,1
+402,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a slight supply shortage, and idle drivers are available.","ACTION: NUDGE
+REASON: There is a slight supply shortage, and idle drivers are available.
+PRIMARY_FACTOR: Supply shortage",19.8,,0.40.17,1
+403,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a slight supply shortage with only 6 idle drivers.,"ACTION: NUDGE
+REASON: There is a slight supply shortage with only 6 idle drivers.
+PRIMARY_FACTOR: Supply shortage",19.0,,0.40.17,1
+404,qwen2.5:7b,C,NUDGE,True,Supply shortage,"Supply shortage is YES, and demand is lower than average.","ACTION: NUDGE
+REASON: Supply shortage is YES, and demand is lower than average.
+PRIMARY_FACTOR: Supply shortage",18.6,,0.40.17,1
+405,qwen2.5:7b,C,HOLD,True,Demand vs average,Current supply meets demand with no road risks.,"ACTION: HOLD
+REASON: Current supply meets demand with no road risks.
+PRIMARY_FACTOR: Demand vs average",16.5,,0.40.17,1
+406,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with low forecast.,"ACTION: SURGE_ALERT
+REASON: High demand with low forecast.
+PRIMARY_FACTOR: Demand vs average",16.5,,0.40.17,1
+407,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is CRITICAL at 0.84.,"ACTION: REROUTE
+REASON: MADRD score is CRITICAL at 0.84.
+PRIMARY_FACTOR: MADRD score",19.7,,0.40.17,1
+408,qwen2.5:7b,C,NUDGE,True,Road closure,"There is a flood-prone zone, but no road closure, so we should encourage idle drivers to move into the area.","ACTION: NUDGE
+REASON: There is a flood-prone zone, but no road closure, so we should encourage idle drivers to move into the area.
+PRIMARY_FACTOR: Road closure",21.2,,0.40.17,1
+409,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",17.9,,0.40.17,1
+410,qwen2.5:7b,C,REROUTE,True,MADRD score,"MADRD score is above 0.60, and the road safety report indicates a critical situation.","ACTION: REROUTE
+REASON: MADRD score is above 0.60, and the road safety report indicates a critical situation.
+PRIMARY_FACTOR: MADRD score",21.7,,0.40.17,1
+411,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a slight supply shortage with 9 idle drivers available.,"ACTION: NUDGE
+REASON: There is a slight supply shortage with 9 idle drivers available.
+PRIMARY_FACTOR: Supply shortage",19.4,,0.40.17,1
+412,qwen2.5:7b,C,SURGE_ALERT,True,Requests: 1 (forecast: 0),High demand with no supply.,"ACTION: SURGE_ALERT
+REASON: High demand with no supply.
+PRIMARY_FACTOR: Requests: 1 (forecast: 0)",19.8,,0.40.17,1
+413,qwen2.5:7b,C,HOLD,True,Supply shortage,Current supply meets demand with no road risks.,"ACTION: HOLD
+REASON: Current supply meets demand with no road risks.
+PRIMARY_FACTOR: Supply shortage",18.3,,0.40.17,1
+414,qwen2.5:7b,C,NUDGE,True,Demand vs average,"Demand is higher than average, and there are idle drivers available.","ACTION: NUDGE
+REASON: Demand is higher than average, and there are idle drivers available.
+PRIMARY_FACTOR: Demand vs average",271.8,,0.40.17,1
+415,qwen2.5:7b,C,REROUTE,True,MADRD alert,"The MADRD score is CRITICAL, indicating high risk.","ACTION: REROUTE
+REASON: The MADRD score is CRITICAL, indicating high risk.
+PRIMARY_FACTOR: MADRD alert",86.9,,0.40.17,1
+416,qwen2.5:7b,C,REROUTE,True,MADRD alert,"MADRD score is CRITICAL and above 0.60, and the zone is flood-prone.","ACTION: REROUTE
+REASON: MADRD score is CRITICAL and above 0.60, and the zone is flood-prone.
+PRIMARY_FACTOR: MADRD alert",25.1,,0.40.17,1
+417,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a slight supply shortage with 21 active drivers and 11 idle drivers.,"ACTION: NUDGE
+REASON: There is a slight supply shortage with 21 active drivers and 11 idle drivers.
+PRIMARY_FACTOR: Supply shortage",23.9,,0.40.17,1
+418,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a slight supply shortage with 9 idle drivers available.,"ACTION: NUDGE
+REASON: There is a slight supply shortage with 9 idle drivers available.
+PRIMARY_FACTOR: Supply shortage",22.0,,0.40.17,1
+419,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",23.2,,0.40.17,1
+420,qwen2.5:7b,C,HOLD,True,Demand vs average,Current supply meets demand.,"ACTION: HOLD
+REASON: Current supply meets demand.
+PRIMARY_FACTOR: Demand vs average",19.8,,0.40.17,1
+421,qwen2.5:7b,C,REROUTE,True,MADRD score,"MADRD score is CRITICAL and above 0.60, indicating high risk.","ACTION: REROUTE
+REASON: MADRD score is CRITICAL and above 0.60, indicating high risk.
+PRIMARY_FACTOR: MADRD score",23.6,,0.40.17,1
+422,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is above 0.60 and the zone is flood-prone.,"ACTION: REROUTE
+REASON: MADRD score is above 0.60 and the zone is flood-prone.
+PRIMARY_FACTOR: MADRD score",23.8,,0.40.17,1
+423,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a supply shortage and idle drivers are currently zero.,"ACTION: NUDGE
+REASON: There is a supply shortage and idle drivers are currently zero.
+PRIMARY_FACTOR: Supply shortage",20.6,,0.40.17,1
+424,qwen2.5:7b,C,NUDGE,True,Road closure,"There is a flood-prone zone, but no road closure, so we should encourage idle drivers to move into the area.","ACTION: NUDGE
+REASON: There is a flood-prone zone, but no road closure, so we should encourage idle drivers to move into the area.
+PRIMARY_FACTOR: Road closure",22.6,,0.40.17,1
+425,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a slight supply shortage, and idle drivers are available.","ACTION: NUDGE
+REASON: There is a slight supply shortage, and idle drivers are available.
+PRIMARY_FACTOR: Supply shortage",19.7,,0.40.17,1
+426,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with a forecasted shortage.,"ACTION: SURGE_ALERT
+REASON: High demand with a forecasted shortage.
+PRIMARY_FACTOR: Demand vs average",21.2,,0.40.17,1
+427,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",22.8,,0.40.17,1
+428,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, which poses a risk.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, which poses a risk.
+PRIMARY_FACTOR: Road closure: No",22.9,,0.40.17,1
+429,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a supply shortage and idle drivers are currently unavailable.,"ACTION: NUDGE
+REASON: There is a supply shortage and idle drivers are currently unavailable.
+PRIMARY_FACTOR: Supply shortage",22.5,,0.40.17,1
+430,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a slight supply shortage with only 2 idle drivers.,"ACTION: NUDGE
+REASON: There is a slight supply shortage with only 2 idle drivers.
+PRIMARY_FACTOR: Supply shortage",22.0,,0.40.17,1
+431,qwen2.5:7b,C,NUDGE,True,Road closure,"There is a flood-prone zone, but no road closure, and the MADRD score is below the threshold.","ACTION: NUDGE
+REASON: There is a flood-prone zone, but no road closure, and the MADRD score is below the threshold.
+PRIMARY_FACTOR: Road closure",24.4,,0.40.17,1
+432,qwen2.5:7b,C,HOLD,True,Requests: 0 (forecast: 0),Current demand is low with no forecasted requests.,"ACTION: HOLD
+REASON: Current demand is low with no forecasted requests.
+PRIMARY_FACTOR: Requests: 0 (forecast: 0)",23.4,,0.40.17,1
+433,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a slight supply shortage, and idle drivers can be encouraged to move to the area.","ACTION: NUDGE
+REASON: There is a slight supply shortage, and idle drivers can be encouraged to move to the area.
+PRIMARY_FACTOR: Supply shortage",23.0,,0.40.17,1
+434,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a supply shortage and idle drivers are available.,"ACTION: NUDGE
+REASON: There is a supply shortage and idle drivers are available.
+PRIMARY_FACTOR: Supply shortage",20.8,,0.40.17,1
+435,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is CRITICAL,"ACTION: REROUTE
+REASON: MADRD score is CRITICAL
+PRIMARY_FACTOR: MADRD score",21.4,,0.40.17,1
+436,qwen2.5:7b,C,NUDGE,True,Road closure,"There is a flood-prone zone, but no road closure, so we should encourage idle drivers to move into the area.","ACTION: NUDGE
+REASON: There is a flood-prone zone, but no road closure, so we should encourage idle drivers to move into the area.
+PRIMARY_FACTOR: Road closure",23.3,,0.40.17,1
+437,qwen2.5:7b,C,NUDGE,True,Demand vs average,There is a supply shortage and the demand is higher than average.,"ACTION: NUDGE
+REASON: There is a supply shortage and the demand is higher than average.
+PRIMARY_FACTOR: Demand vs average",22.0,,0.40.17,1
+438,qwen2.5:7b,C,REROUTE,True,MADRD score,The MADRD score is above 0.60 and the zone is flood-prone.,"ACTION: REROUTE
+REASON: The MADRD score is above 0.60 and the zone is flood-prone.
+PRIMARY_FACTOR: MADRD score",22.2,,0.40.17,1
+441,qwen2.5:7b,C,REROUTE,True,MADRD score,The MADRD score is above 0.60 and the zone is a flood-prone area.,"ACTION: REROUTE
+REASON: The MADRD score is above 0.60 and the zone is a flood-prone area.
+PRIMARY_FACTOR: MADRD score",39.1,,0.40.17,1
+442,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",17.8,,0.40.17,1
+443,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",20.0,,0.40.17,1
+444,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a slight supply shortage, and nudging idle drivers can help meet the higher demand.","ACTION: NUDGE
+REASON: There is a slight supply shortage, and nudging idle drivers can help meet the higher demand.
+PRIMARY_FACTOR: Supply shortage",20.2,,0.40.17,1
+445,qwen2.5:7b,C,NUDGE,True,Demand vs average,"Demand is slightly higher than average, and there are idle drivers available.","ACTION: NUDGE
+REASON: Demand is slightly higher than average, and there are idle drivers available.
+PRIMARY_FACTOR: Demand vs average",18.1,,0.40.17,1
+446,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",18.3,,0.40.17,1
+447,qwen2.5:7b,C,NUDGE,True,Idle drivers,Low active driver count requires encouraging idle drivers to the zone.,"ACTION: NUDGE
+REASON: Low active driver count requires encouraging idle drivers to the zone.
+PRIMARY_FACTOR: Idle drivers",16.7,,0.40.17,1
+448,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is above 0.60 and the zone is flood-prone.,"ACTION: REROUTE
+REASON: MADRD score is above 0.60 and the zone is flood-prone.
+PRIMARY_FACTOR: MADRD score",19.4,,0.40.17,1
+449,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",19.5,,0.40.17,1
+450,qwen2.5:7b,C,REROUTE,True,MADRD score,"MADRD score is above 0.60, indicating potential safety concerns.","ACTION: REROUTE
+REASON: MADRD score is above 0.60, indicating potential safety concerns.
+PRIMARY_FACTOR: MADRD score",19.6,,0.40.17,1
+451,qwen2.5:7b,C,NUDGE,True,Road closure,"There is a flood-prone zone, but no road closure, so we should encourage idle drivers to move into the area.","ACTION: NUDGE
+REASON: There is a flood-prone zone, but no road closure, so we should encourage idle drivers to move into the area.
+PRIMARY_FACTOR: Road closure",21.1,,0.40.17,1
+452,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with limited supply.,"ACTION: SURGE_ALERT
+REASON: High demand with limited supply.
+PRIMARY_FACTOR: Demand vs average",16.3,,0.40.17,1
+453,qwen2.5:7b,C,NUDGE,True,Supply shortage,Low number of active and idle drivers indicates supply shortage.,"ACTION: NUDGE
+REASON: Low number of active and idle drivers indicates supply shortage.
+PRIMARY_FACTOR: Supply shortage",17.0,,0.40.17,1
+454,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with only one active driver.,"ACTION: SURGE_ALERT
+REASON: High demand with only one active driver.
+PRIMARY_FACTOR: Demand vs average",17.8,,0.40.17,1
+455,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a supply shortage and idle drivers are currently zero.,"ACTION: NUDGE
+REASON: There is a supply shortage and idle drivers are currently zero.
+PRIMARY_FACTOR: Supply shortage",18.4,,0.40.17,1
+456,qwen2.5:7b,C,NUDGE,True,Idle drivers,There are active drivers but no idle drivers to meet the demand.,"ACTION: NUDGE
+REASON: There are active drivers but no idle drivers to meet the demand.
+PRIMARY_FACTOR: Idle drivers",18.1,,0.40.17,1
+457,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",16.9,,0.40.17,1
+458,qwen2.5:7b,C,REROUTE,True,Road closure: No,Flood-prone zone is YES.,"ACTION: REROUTE
+REASON: Flood-prone zone is YES.
+PRIMARY_FACTOR: Road closure: No",18.3,,0.40.17,1
+459,qwen2.5:7b,C,HOLD,True,Road closure: No,Current conditions do not indicate a need for adjustment.,"ACTION: HOLD
+REASON: Current conditions do not indicate a need for adjustment.
+PRIMARY_FACTOR: Road closure: No",17.3,,0.40.17,1
+460,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a slight supply shortage with only 8 active drivers.,"ACTION: NUDGE
+REASON: There is a slight supply shortage with only 8 active drivers.
+PRIMARY_FACTOR: Supply shortage",18.5,,0.40.17,1
+461,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a slight supply shortage with only 7 active drivers.,"ACTION: NUDGE
+REASON: There is a slight supply shortage with only 7 active drivers.
+PRIMARY_FACTOR: Supply shortage",19.1,,0.40.17,1
+462,qwen2.5:7b,C,NUDGE,True,Idle drivers,Low supply of active and idle drivers requires additional drivers in the zone.,"ACTION: NUDGE
+REASON: Low supply of active and idle drivers requires additional drivers in the zone.
+PRIMARY_FACTOR: Idle drivers",18.2,,0.40.17,1
+463,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,Demand is higher than average with a surge multiplier.,"ACTION: SURGE_ALERT
+REASON: Demand is higher than average with a surge multiplier.
+PRIMARY_FACTOR: Demand vs average",19.1,,0.40.17,1
+464,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",19.3,,0.40.17,1
+465,qwen2.5:7b,C,NUDGE,True,Idle drivers,Low active driver count requires encouraging idle drivers to the area.,"ACTION: NUDGE
+REASON: Low active driver count requires encouraging idle drivers to the area.
+PRIMARY_FACTOR: Idle drivers",21.4,,0.40.17,1
+466,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",20.1,,0.40.17,1
+467,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a supply shortage and idle drivers are currently zero.,"ACTION: NUDGE
+REASON: There is a supply shortage and idle drivers are currently zero.
+PRIMARY_FACTOR: Supply shortage",21.0,,0.40.17,1
+468,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a supply shortage and no road closures or high MADRD scores.,"ACTION: NUDGE
+REASON: There is a supply shortage and no road closures or high MADRD scores.
+PRIMARY_FACTOR: Supply shortage",21.8,,0.40.17,1
+469,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",20.3,,0.40.17,1
+470,qwen2.5:7b,C,NUDGE,True,Idle drivers,Low supply of active drivers requires encouraging idle drivers to become active.,"ACTION: NUDGE
+REASON: Low supply of active drivers requires encouraging idle drivers to become active.
+PRIMARY_FACTOR: Idle drivers",22.1,,0.40.17,1
+471,qwen2.5:7b,C,NUDGE,True,Road closure,"There is a flood-prone zone, but no road closure, so we should encourage idle drivers to move into the area.","ACTION: NUDGE
+REASON: There is a flood-prone zone, but no road closure, so we should encourage idle drivers to move into the area.
+PRIMARY_FACTOR: Road closure",24.2,,0.40.17,1
+472,qwen2.5:7b,C,HOLD,True,Road closure: No,Current conditions do not indicate a need for adjustment.,"ACTION: HOLD
+REASON: Current conditions do not indicate a need for adjustment.
+PRIMARY_FACTOR: Road closure: No",21.6,,0.40.17,1
+473,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a supply shortage, and idle drivers are available.","ACTION: NUDGE
+REASON: There is a supply shortage, and idle drivers are available.
+PRIMARY_FACTOR: Supply shortage",21.3,,0.40.17,1
+474,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with a surge multiplier indicates rider demand is high.,"ACTION: SURGE_ALERT
+REASON: High demand with a surge multiplier indicates rider demand is high.
+PRIMARY_FACTOR: Demand vs average",21.8,,0.40.17,1
+475,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is CRITICAL,"ACTION: REROUTE
+REASON: MADRD score is CRITICAL
+PRIMARY_FACTOR: MADRD score",21.1,,0.40.17,1
+476,qwen2.5:7b,C,REROUTE,True,MADRD score,The MADRD score is above 0.60 and the zone is flood-prone.,"ACTION: REROUTE
+REASON: The MADRD score is above 0.60 and the zone is flood-prone.
+PRIMARY_FACTOR: MADRD score",24.0,,0.40.17,1
+477,qwen2.5:7b,C,REROUTE,True,Road closure,Flood-prone zone is YES.,"ACTION: REROUTE
+REASON: Flood-prone zone is YES.
+PRIMARY_FACTOR: Road closure",20.9,,0.40.17,1
+478,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a supply shortage and no idle drivers to move in.,"ACTION: NUDGE
+REASON: There is a supply shortage and no idle drivers to move in.
+PRIMARY_FACTOR: Supply shortage",20.9,,0.40.17,1
+479,qwen2.5:7b,C,NUDGE,True,Idle drivers,There are active drivers but no idle drivers to meet the high demand.,"ACTION: NUDGE
+REASON: There are active drivers but no idle drivers to meet the high demand.
+PRIMARY_FACTOR: Idle drivers",22.6,,0.40.17,1
+480,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with no supply shortage.,"ACTION: SURGE_ALERT
+REASON: High demand with no supply shortage.
+PRIMARY_FACTOR: Demand vs average",21.1,,0.40.17,1
+481,qwen2.5:7b,C,HOLD,True,Demand vs average,Current demand is low and there are active drivers present.,"ACTION: HOLD
+REASON: Current demand is low and there are active drivers present.
+PRIMARY_FACTOR: Demand vs average",20.8,,0.40.17,1
+482,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with a surge multiplier indicates rider demand is high.,"ACTION: SURGE_ALERT
+REASON: High demand with a surge multiplier indicates rider demand is high.
+PRIMARY_FACTOR: Demand vs average",22.4,,0.40.17,1
+483,qwen2.5:7b,C,REROUTE,True,MADRD score,"MADRD score is above 0.60, indicating potential safety concerns.","ACTION: REROUTE
+REASON: MADRD score is above 0.60, indicating potential safety concerns.
+PRIMARY_FACTOR: MADRD score",21.6,,0.40.17,1
+484,qwen2.5:7b,C,REROUTE,True,MADRD alert,MADRD score is CRITICAL,"ACTION: REROUTE
+REASON: MADRD score is CRITICAL
+PRIMARY_FACTOR: MADRD alert",17.6,,0.40.17,1
+485,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a slight supply shortage with only 4 idle drivers.,"ACTION: NUDGE
+REASON: There is a slight supply shortage with only 4 idle drivers.
+PRIMARY_FACTOR: Supply shortage",18.9,,0.40.17,1
+486,qwen2.5:7b,C,REROUTE,True,MADRD score,"MADRD score is above 0.60, indicating critical safety concerns.","ACTION: REROUTE
+REASON: MADRD score is above 0.60, indicating critical safety concerns.
+PRIMARY_FACTOR: MADRD score",20.2,,0.40.17,1
+487,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",18.0,,0.40.17,1
+488,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with only one active driver.,"ACTION: SURGE_ALERT
+REASON: High demand with only one active driver.
+PRIMARY_FACTOR: Demand vs average",17.2,,0.40.17,1
+489,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",19.9,,0.40.17,1
+490,qwen2.5:7b,C,NUDGE,True,Supply shortage,Low active and idle driver supply requires additional drivers in the area.,"ACTION: NUDGE
+REASON: Low active and idle driver supply requires additional drivers in the area.
+PRIMARY_FACTOR: Supply shortage",18.4,,0.40.17,1
+491,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is above 0.60.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is above 0.60.
+PRIMARY_FACTOR: Road closure: No",20.5,,0.40.17,1
+492,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with forecasted requests lower than actuals.,"ACTION: SURGE_ALERT
+REASON: High demand with forecasted requests lower than actuals.
+PRIMARY_FACTOR: Demand vs average",19.9,,0.40.17,1
+493,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is above 0.60 and there is a road safety warning.,"ACTION: REROUTE
+REASON: MADRD score is above 0.60 and there is a road safety warning.
+PRIMARY_FACTOR: MADRD score",20.1,,0.40.17,1
+494,qwen2.5:7b,C,NUDGE,True,Supply shortage,Low active driver count and supply shortage.,"ACTION: NUDGE
+REASON: Low active driver count and supply shortage.
+PRIMARY_FACTOR: Supply shortage",17.6,,0.40.17,1
+495,qwen2.5:7b,C,NUDGE,True,Supply shortage,Low supply of active and idle drivers.,"ACTION: NUDGE
+REASON: Low supply of active and idle drivers.
+PRIMARY_FACTOR: Supply shortage",17.6,,0.40.17,1
+496,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a supply shortage and idle drivers are available.,"ACTION: NUDGE
+REASON: There is a supply shortage and idle drivers are available.
+PRIMARY_FACTOR: Supply shortage",17.9,,0.40.17,1
+497,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a supply shortage and idle drivers are available.,"ACTION: NUDGE
+REASON: There is a supply shortage and idle drivers are available.
+PRIMARY_FACTOR: Supply shortage",18.9,,0.40.17,1
+498,qwen2.5:7b,C,NUDGE,True,Supply shortage,"Supply shortage is YES, and there are idle drivers available.","ACTION: NUDGE
+REASON: Supply shortage is YES, and there are idle drivers available.
+PRIMARY_FACTOR: Supply shortage",19.2,,0.40.17,1
+499,qwen2.5:7b,C,NUDGE,True,Idle drivers,Low active driver count requires encouraging idle drivers to the area.,"ACTION: NUDGE
+REASON: Low active driver count requires encouraging idle drivers to the area.
+PRIMARY_FACTOR: Idle drivers",23.2,,0.40.17,1
+500,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",26.2,,0.40.17,1
+501,qwen2.5:7b,C,HOLD,True,Road closure: No,Current conditions do not indicate a need for adjustment.,"ACTION: HOLD
+REASON: Current conditions do not indicate a need for adjustment.
+PRIMARY_FACTOR: Road closure: No",23.6,,0.40.17,1
+502,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",21.6,,0.40.17,1
+503,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is CRITICAL,"ACTION: REROUTE
+REASON: MADRD score is CRITICAL
+PRIMARY_FACTOR: MADRD score",23.2,,0.40.17,1
+504,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with a surge multiplier indicates rider demand is high.,"ACTION: SURGE_ALERT
+REASON: High demand with a surge multiplier indicates rider demand is high.
+PRIMARY_FACTOR: Demand vs average",22.7,,0.40.17,1
+505,qwen2.5:7b,C,HOLD,True,Demand vs average,Current supply meets demand with no road risks.,"ACTION: HOLD
+REASON: Current supply meets demand with no road risks.
+PRIMARY_FACTOR: Demand vs average",20.1,,0.40.17,1
+506,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",19.5,,0.40.17,1
+507,qwen2.5:7b,C,HOLD,True,Supply shortage,Current supply meets demand with no road risks.,"ACTION: HOLD
+REASON: Current supply meets demand with no road risks.
+PRIMARY_FACTOR: Supply shortage",17.1,,0.40.17,1
+508,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",19.2,,0.40.17,1
+509,qwen2.5:7b,C,HOLD,True,Requests: 0 (forecast: 1),Current demand is low with no forecasted requests.,"ACTION: HOLD
+REASON: Current demand is low with no forecasted requests.
+PRIMARY_FACTOR: Requests: 0 (forecast: 1)",22.2,,0.40.17,1
+510,qwen2.5:7b,C,REROUTE,True,Flood-prone zone,"Flood-prone zone is YES, triggering the SAFETY RULE.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, triggering the SAFETY RULE.
+PRIMARY_FACTOR: Flood-prone zone",23.2,,0.40.17,1
+511,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with no supply shortage.,"ACTION: SURGE_ALERT
+REASON: High demand with no supply shortage.
+PRIMARY_FACTOR: Demand vs average",19.8,,0.40.17,1
+512,qwen2.5:7b,C,HOLD,True,Requests: 0 (forecast: 1),Current demand is low with no forecasted requests.,"ACTION: HOLD
+REASON: Current demand is low with no forecasted requests.
+PRIMARY_FACTOR: Requests: 0 (forecast: 1)",23.2,,0.40.17,1
+513,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",21.1,,0.40.17,1
+514,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure and flood-prone zone are present.,"ACTION: REROUTE
+REASON: Road closure and flood-prone zone are present.
+PRIMARY_FACTOR: Road closure",18.8,,0.40.17,1
+515,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with low supply.,"ACTION: SURGE_ALERT
+REASON: High demand with low supply.
+PRIMARY_FACTOR: Demand vs average",19.3,,0.40.17,1
+516,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",19.2,,0.40.17,1
+517,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",18.3,,0.40.17,1
+518,qwen2.5:7b,C,NUDGE,True,Road closure,"There is a flood-prone zone, but no road closure, so we should encourage idle drivers to move into the area.","ACTION: NUDGE
+REASON: There is a flood-prone zone, but no road closure, so we should encourage idle drivers to move into the area.
+PRIMARY_FACTOR: Road closure",21.4,,0.40.17,1
+519,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a slight supply shortage, and idle drivers can be encouraged to move to the zone.","ACTION: NUDGE
+REASON: There is a slight supply shortage, and idle drivers can be encouraged to move to the zone.
+PRIMARY_FACTOR: Supply shortage",19.6,,0.40.17,1
+520,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a supply shortage, and idle drivers are available.","ACTION: NUDGE
+REASON: There is a supply shortage, and idle drivers are available.
+PRIMARY_FACTOR: Supply shortage",18.5,,0.40.17,1
+521,qwen2.5:7b,C,REROUTE,True,Road closure,Road closure is YES.,"ACTION: REROUTE
+REASON: Road closure is YES.
+PRIMARY_FACTOR: Road closure",17.9,,0.40.17,1
+522,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is CRITICAL,"ACTION: REROUTE
+REASON: MADRD score is CRITICAL
+PRIMARY_FACTOR: MADRD score",17.9,,0.40.17,1
+523,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a supply shortage and idle drivers are available.,"ACTION: NUDGE
+REASON: There is a supply shortage and idle drivers are available.
+PRIMARY_FACTOR: Supply shortage",18.4,,0.40.17,1
+524,qwen2.5:7b,C,NUDGE,True,Road closure,"There is a flood-prone zone, but no road closure, so we should encourage idle drivers to move into the area.","ACTION: NUDGE
+REASON: There is a flood-prone zone, but no road closure, so we should encourage idle drivers to move into the area.
+PRIMARY_FACTOR: Road closure",20.2,,0.40.17,1
+525,qwen2.5:7b,C,REROUTE,True,MADRD score,"MADRD score is above 0.60, indicating potential safety concerns.","ACTION: REROUTE
+REASON: MADRD score is above 0.60, indicating potential safety concerns.
+PRIMARY_FACTOR: MADRD score",17.7,,0.40.17,1
+526,qwen2.5:7b,C,HOLD,True,Requests: 0 (forecast: 1),Current demand is low with no forecasted requests.,"ACTION: HOLD
+REASON: Current demand is low with no forecasted requests.
+PRIMARY_FACTOR: Requests: 0 (forecast: 1)",16.9,,0.40.17,1
+527,qwen2.5:7b,C,NUDGE,True,Idle drivers,Low supply of idle drivers requires encouraging them to move into the zone.,"ACTION: NUDGE
+REASON: Low supply of idle drivers requires encouraging them to move into the zone.
+PRIMARY_FACTOR: Idle drivers",16.0,,0.40.17,1
+528,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is CRITICAL,"ACTION: REROUTE
+REASON: MADRD score is CRITICAL
+PRIMARY_FACTOR: MADRD score",16.4,,0.40.17,1
+529,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,Demand is higher than average with a surge multiplier.,"ACTION: SURGE_ALERT
+REASON: Demand is higher than average with a surge multiplier.
+PRIMARY_FACTOR: Demand vs average",17.1,,0.40.17,1
+530,qwen2.5:7b,C,REROUTE,True,Road closure,Flood-prone zone is YES.,"ACTION: REROUTE
+REASON: Flood-prone zone is YES.
+PRIMARY_FACTOR: Road closure",17.4,,0.40.17,1
+531,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a slight supply shortage with only 2 idle drivers.,"ACTION: NUDGE
+REASON: There is a slight supply shortage with only 2 idle drivers.
+PRIMARY_FACTOR: Supply shortage",17.7,,0.40.17,1
+532,qwen2.5:7b,C,NUDGE,True,Supply shortage,"Supply shortage is YES, and there are idle drivers available.","ACTION: NUDGE
+REASON: Supply shortage is YES, and there are idle drivers available.
+PRIMARY_FACTOR: Supply shortage",16.5,,0.40.17,1
+533,qwen2.5:7b,C,NUDGE,True,Supply shortage,"There is a slight supply shortage, and nudging idle drivers can help meet the demand.","ACTION: NUDGE
+REASON: There is a slight supply shortage, and nudging idle drivers can help meet the demand.
+PRIMARY_FACTOR: Supply shortage",18.7,,0.40.17,1
+534,qwen2.5:7b,C,REROUTE,True,Road closure,Flood-prone zone is YES.,"ACTION: REROUTE
+REASON: Flood-prone zone is YES.
+PRIMARY_FACTOR: Road closure",16.1,,0.40.17,1
+535,qwen2.5:7b,C,HOLD,True,Road closure: No,Current conditions do not indicate a need for adjustment.,"ACTION: HOLD
+REASON: Current conditions do not indicate a need for adjustment.
+PRIMARY_FACTOR: Road closure: No",17.2,,0.40.17,1
+536,qwen2.5:7b,C,REROUTE,True,MADRD score,"MADRD score is above 0.60, and it is CRITICAL.","ACTION: REROUTE
+REASON: MADRD score is above 0.60, and it is CRITICAL.
+PRIMARY_FACTOR: MADRD score",20.2,,0.40.17,1
+537,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",19.7,,0.40.17,1
+538,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,High demand with forecasted requests lower than actual.,"ACTION: SURGE_ALERT
+REASON: High demand with forecasted requests lower than actual.
+PRIMARY_FACTOR: Demand vs average",17.8,,0.40.17,1
+539,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is CRITICAL at 0.88.,"ACTION: REROUTE
+REASON: MADRD score is CRITICAL at 0.88.
+PRIMARY_FACTOR: MADRD score",17.3,,0.40.17,1
+540,qwen2.5:7b,C,HOLD,True,Road closure: No,Current conditions do not indicate a need for adjustment.,"ACTION: HOLD
+REASON: Current conditions do not indicate a need for adjustment.
+PRIMARY_FACTOR: Road closure: No",18.0,,0.40.17,1
+541,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a slight supply shortage with no road risks.,"ACTION: NUDGE
+REASON: There is a slight supply shortage with no road risks.
+PRIMARY_FACTOR: Supply shortage",14.3,,0.40.17,1
+542,qwen2.5:7b,C,SURGE_ALERT,True,Demand vs average,"Demand is higher than average with a surge multiplier, indicating high rider demand.","ACTION: SURGE_ALERT
+REASON: Demand is higher than average with a surge multiplier, indicating high rider demand.
+PRIMARY_FACTOR: Demand vs average",19.2,,0.40.17,1
+543,qwen2.5:7b,C,NUDGE,True,Idle drivers,Low supply of idle drivers requires encouraging them to move to the zone.,"ACTION: NUDGE
+REASON: Low supply of idle drivers requires encouraging them to move to the zone.
+PRIMARY_FACTOR: Idle drivers",18.6,,0.40.17,1
+544,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",19.6,,0.40.17,1
+545,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",18.8,,0.40.17,1
+546,qwen2.5:7b,C,REROUTE,True,MADRD score,"MADRD score is above 0.60, indicating critical safety concerns.","ACTION: REROUTE
+REASON: MADRD score is above 0.60, indicating critical safety concerns.
+PRIMARY_FACTOR: MADRD score",18.2,,0.40.17,1
+547,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",18.4,,0.40.17,1
+548,qwen2.5:7b,C,HOLD,True,Supply shortage,Current supply meets demand with no road risks.,"ACTION: HOLD
+REASON: Current supply meets demand with no road risks.
+PRIMARY_FACTOR: Supply shortage",15.8,,0.40.17,1
+549,qwen2.5:7b,C,NUDGE,True,Supply shortage,There is a supply shortage and idle drivers are available.,"ACTION: NUDGE
+REASON: There is a supply shortage and idle drivers are available.
+PRIMARY_FACTOR: Supply shortage",18.9,,0.40.17,1
+550,qwen2.5:7b,C,REROUTE,True,Road closure: No,"Flood-prone zone is YES, and MADRD score is CRITICAL.","ACTION: REROUTE
+REASON: Flood-prone zone is YES, and MADRD score is CRITICAL.
+PRIMARY_FACTOR: Road closure: No",20.2,,0.40.17,1
+439,qwen2.5:7b,C,REROUTE,True,MADRD score,MADRD score is CRITICAL.,"ACTION: REROUTE
+REASON: MADRD score is CRITICAL.
+PRIMARY_FACTOR: MADRD score",48.3,,0.40.19,1
+440,qwen2.5:7b,C,REROUTE,True,MADRD score,"MADRD score is above 0.60, indicating critical safety concerns.","ACTION: REROUTE
+REASON: MADRD score is above 0.60, indicating critical safety concerns.
+PRIMARY_FACTOR: MADRD score",20.7,,0.40.19,1
